@@ -32,7 +32,7 @@ export function HomeHubClient({ site, classMap, totalChapters }: HomeHubClientPr
   // Home Tuition Trial Form State
   const [studentName, setStudentName] = useState('');
   const [tuitionClass, setTuitionClass] = useState('Class 10');
-  const [tuitionMode, setTuitionMode] = useState('Home Visit');
+  const [tuitionMode, setTuitionMode] = useState('Home Visit (Sadiq Nagar / South Delhi)');
   const [studentPhone, setStudentPhone] = useState('');
   const [whatsappLink, setWhatsappLink] = useState<string | null>(null);
 
@@ -125,13 +125,17 @@ export function HomeHubClient({ site, classMap, totalChapters }: HomeHubClientPr
 
   function handleTuitionSubmit(e: React.FormEvent) {
     e.preventDefault();
+    const firstName = site.teacher.name.split(' ')[0];
     const message = [
-      `Namaste ${site.teacher.name} Sir,`,
-      `I would like to book a Home Tuition / Trial Class via ${site.brand.name}.`,
-      `• Student / Parent Name: ${studentName.trim()}`,
-      `• CBSE Class: ${tuitionClass}`,
-      `• Preferred Mode: ${tuitionMode}`,
-      `• Phone / WhatsApp: ${studentPhone.trim()}`,
+      `Namaste ${firstName} Sir,`,
+      `I’d like to book a Maths trial class via ${site.brand.name}.`,
+      '',
+      `*Name:* ${studentName.trim()}`,
+      `*Class:* ${tuitionClass}`,
+      `*Mode:* ${tuitionMode}`,
+      `*Phone:* ${studentPhone.trim()}`,
+      '',
+      'Please share your available trial slots.',
     ].join('\n');
 
     const waUrl = `https://wa.me/${site.teacher.whatsappNumber}?text=${encodeURIComponent(message)}`;
@@ -806,9 +810,9 @@ export function HomeHubClient({ site, classMap, totalChapters }: HomeHubClientPr
                         onChange={(e) => setTuitionMode(e.target.value)}
                         className="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-0"
                       >
-                        <option value="Home Visit">Home Visit (Sadiq Nagar / South Delhi)</option>
-                        <option value="Online Live">Online 1-on-1</option>
-                        <option value="Small Batch">Small Group Batch</option>
+                        <option value="Home Visit (Sadiq Nagar / South Delhi)">Home Visit (Sadiq Nagar / South Delhi)</option>
+                        <option value="Online 1-on-1">Online 1-on-1</option>
+                        <option value="Small Group Batch">Small Group Batch</option>
                       </select>
                     </div>
                   </div>
