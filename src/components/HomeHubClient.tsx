@@ -713,21 +713,23 @@ export function HomeHubClient({ site, classMap, totalChapters }: HomeHubClientPr
                 </div>
 
                 {/* Parent & Student Testimonials (configured in content/config/site.json) */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
-                  {site.sampleTestimonials.map((t, idx) => (
-                    <blockquote
-                      key={idx}
-                      className="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs"
-                    >
-                      <p className="font-body text-body-sm text-light-on-surface text-pretty">
-                        “{t.quote}”
-                      </p>
-                      <footer className="font-body text-label-md text-light-on-surface-variant">
-                        {t.author}
-                      </footer>
-                    </blockquote>
-                  ))}
-                </div>
+                {site.sampleTestimonials.length > 0 && (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                    {site.sampleTestimonials.map((t, idx) => (
+                      <blockquote
+                        key={idx}
+                        className="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs"
+                      >
+                        <p className="font-body text-body-sm text-light-on-surface text-pretty">
+                          “{t.quote}”
+                        </p>
+                        <footer className="font-body text-label-md text-light-on-surface-variant">
+                          {t.author}
+                        </footer>
+                      </blockquote>
+                    ))}
+                  </div>
+                )}
               </div>
 
               {/* Home Tuition Enquiry Card */}

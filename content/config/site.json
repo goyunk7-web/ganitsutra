@@ -20,18 +20,18 @@
     "whatsappNumber": "919717463533",
     "photoPath": "/images/shivam-barik.png"
   },
-  "_beforeLaunchNote": "Replace sampleMetrics and sampleTestimonials below with verified student stats and parent reviews before public launch.",
+  "_beforeLaunchNote": "Add verified parent/student reviews to sampleTestimonials once collected.",
   "sampleMetrics": [
     {
-      "isSample": true,
-      "value": "180+",
-      "label": "CBSE Students Mentored (6–12)",
+      "isSample": false,
+      "value": "5+",
+      "label": "CBSE Students Taught (6–12)",
       "accent": "primary"
     },
     {
-      "isSample": true,
-      "value": "96%",
-      "label": "Scored 90+ in Board Exams",
+      "isSample": false,
+      "value": "2 Years",
+      "label": "Maths Teaching Experience",
       "accent": "secondary"
     },
     {
@@ -41,16 +41,5 @@
       "accent": "tertiary"
     }
   ],
-  "sampleTestimonials": [
-    {
-      "isSample": true,
-      "quote": "Shivam Sir’s weekly PYQ tests took my son from 64% in pre-boards to 94 in Class 10 Standard Maths.",
-      "author": "Mrs. Anjali Deshmukh • Parent, Class 10"
-    },
-    {
-      "isSample": true,
-      "quote": "Calculus and 3D Geometry felt effortless with his handwritten notes and step-marking checks.",
-      "author": "Rohan Verma • Class 12 CBSE (97/100)"
-    }
-  ]
+  "sampleTestimonials": []
 }
