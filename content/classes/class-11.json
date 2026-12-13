@@ -1,0 +1,746 @@
+{
+  "classId": "11",
+  "badge": "Senior Secondary",
+  "isBoard": false,
+  "subtitle": "14 NCERT Chapters • Half-Yearly & Annual Papers • 8 Model Test Papers",
+  "formulaSheet": {
+    "title": "Class 11 Complete Formula Sheet",
+    "eyebrow": "QUICK REVISION • ALL CHAPTERS",
+    "summary": "Set theory laws, trigonometric compound/multiple angle identities, PnC formulas, straight lines, conics, and standard limits.",
+    "points": [
+      "n(A ∪ B) = n(A) + n(B) - n(A ∩ B) | (A ∪ B)' = A' ∩ B'",
+      "sin 2x = 2 sin x cos x | cos 2x = cos²x - sin²x = 2cos²x - 1 = 1 - 2sin²x",
+      "ⁿPᵣ = n! / (n - r)! | ⁿCᵣ = n! / [r!(n - r)!]",
+      "lim(x→0) (sin x)/x = 1 | d/dx(xⁿ) = n xⁿ⁻¹"
+    ]
+  },
+  "notes": [
+    {
+      "slug": "sets-relations-functions",
+      "code": "CH. 01",
+      "unit": "Sets & Functions",
+      "marks": "10 Marks",
+      "title": "Sets, Relations & Functions",
+      "desc": "Venn diagrams, De Morgan’s laws, domain & range of real functions, and modulus/signum graphs.",
+      "pages": "14 Pages",
+      "points": [
+        "n(A ∪ B) = n(A) + n(B) - n(A ∩ B)",
+        "(A ∪ B)′ = A′ ∩ B′ (De Morgan’s Law)",
+        "Domain of √(a² - x²) is [-a, a]"
+      ],
+      "quickFormulas": [
+        "Subsets of a set with n elements = 2ⁿ",
+        "n(A ∪ B) = n(A) + n(B) - n(A ∩ B)",
+        "n(A × B) = n(A) × n(B); Relations = 2^(mn)"
+      ],
+      "conceptSection": {
+        "heading": "1. Sets, Venn Diagrams & Domain/Range",
+        "badge": "CONCEPT",
+        "intro": "Sets and Functions form the foundation for Class 12 Calculus. Pay special attention to finding the domain (valid x values) and range (output f(x) values) of square-root and rational functions.",
+        "boxes": [
+          {
+            "title": "Domain Rules",
+            "tone": "success",
+            "items": [
+              "1 / f(x) → denominator f(x) ≠ 0",
+              "√f(x) → inside expression f(x) ≥ 0",
+              "1 / √f(x) → f(x) > 0 strictly"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Every function is a relation, but not every relation is a function",
+              "Modulus function |x| has domain ℝ and range [0, ∞)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Set Operations & Cardinality",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "De Morgan's Laws & Union Formula",
+        "calloutFormula": "(A ∪ B)' = A' ∩ B'   |   n(A ∪ B) = n(A) + n(B) - n(A ∩ B)",
+        "calloutNote": "Power set P(A) of a set with n elements has 2ⁿ elements.",
+        "table": {
+          "headers": ["Function", "Domain", "Range"],
+          "rows": [
+            ["Modulus f(x) = |x|", "ℝ", "[0, ∞)"],
+            ["Signum f(x) = |x|/x (x≠0), 0 (x=0)", "ℝ", "{-1, 0, 1}"],
+            ["Greatest Integer [x]", "ℝ", "ℤ (Integers)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c11-ch1-ex1",
+          "tag": "EXAMPLE 1 • DOMAIN & RANGE",
+          "marks": "3 Marks",
+          "question": "Find the domain and range of the real function f(x) = √(9 - x²).",
+          "steps": [
+            "Step 1 (Domain): 9 - x² ≥ 0 → x² ≤ 9 → -3 ≤ x ≤ 3 → Domain = [-3, 3]",
+            "Step 2 (Range): For x ∈ [-3, 3], 0 ≤ 9 - x² ≤ 9 → 0 ≤ √(9 - x²) ≤ 3",
+            "Step 3: Range = [0, 3]"
+          ],
+          "answer": "Domain = [-3, 3], Range = [0, 3]",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c11-ch1-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Find the domain and range of f(x) = |x - 1|.",
+          "hint": "Absolute value is defined for all real x and is always ≥ 0.",
+          "steps": ["Domain = ℝ", "Since |x - 1| ≥ 0 for all x, Range = [0, ∞)"],
+          "answer": "Domain = ℝ, Range = [0, ∞)"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c11-ch1-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If set A has 3 elements and set B = {3, 4, 5}, then the number of elements in (A × B) is:",
+          "options": ["3", "6", "9", "27"],
+          "correctIndex": 2,
+          "explanation": "n(A × B) = n(A) × n(B) = 3 × 3 = 9."
+        },
+        {
+          "id": "c11-ch1-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "If A = {1, 2, 3}, B = {3, 4}, C = {4, 5, 6}, find A × (B ∩ C).",
+          "hint": "First find B ∩ C = {4}.",
+          "steps": ["B ∩ C = {4}", "A × (B ∩ C) = {(1, 4), (2, 4), (3, 4)}"],
+          "answer": "{(1, 4), (2, 4), (3, 4)}"
+        }
+      ]
+    },
+    {
+      "slug": "trigonometric-functions",
+      "code": "CH. 03",
+      "unit": "Trigonometry",
+      "marks": "13 Marks",
+      "title": "Trigonometric Functions",
+      "desc": "Radian measure, sum/difference formulas, sin 2x / cos 2x identities, and principal values.",
+      "pages": "18 Pages",
+      "points": [
+        "π radians = 180°; l = rθ",
+        "cos(x + y) = cos x cos y - sin x sin y",
+        "sin 2x = 2 sin x cos x; cos 2x = 2cos²x - 1 = 1 - 2sin²x"
+      ],
+      "quickFormulas": [
+        "180° = π radians | l = rθ",
+        "sin(x ± y) = sin x cos y ± cos x sin y",
+        "cos(x ± y) = cos x cos y ∓ sin x sin y",
+        "tan(x + y) = (tan x + tan y)/(1 - tan x tan y)"
+      ],
+      "conceptSection": {
+        "heading": "1. ASTC Quadrant Rule & Compound Angles",
+        "badge": "CONCEPT",
+        "intro": "Remember 'After School To College' (ASTC): Quadrant I all positive, Quadrant II sin/cosec positive, Quadrant III tan/cot positive, Quadrant IV cos/sec positive.",
+        "boxes": [
+          {
+            "title": "Sign & Reduction Rules",
+            "tone": "success",
+            "items": [
+              "Angles with π ± x, 2π ± x keep the SAME trig function",
+              "Angles with π/2 ± x, 3π/2 ± x change sin ↔ cos, tan ↔ cot, sec ↔ cosec"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "In l = rθ, θ MUST be in radians, never degrees!",
+              "cos(-x) = +cos x, whereas sin(-x) = -sin x"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Multiple Angle & CD Identities",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Essential Double-Angle Identities (Used Heavily in Class 12)",
+        "calloutFormula": "1 + cos 2x = 2cos²x   |   1 - cos 2x = 2sin²x   |   sin 2x = 2sin x cos x",
+        "calloutNote": "Memorising 1 ± cos 2x saves massive time in Class 11 & 12 integration!",
+        "table": {
+          "headers": ["Identity", "Formula"],
+          "rows": [
+            ["sin C + sin D", "2 sin((C+D)/2) cos((C-D)/2)"],
+            ["cos C + cos D", "2 cos((C+D)/2) cos((C-D)/2)"],
+            ["cos C - cos D", "-2 sin((C+D)/2) sin((C-D)/2)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c11-ch3-ex1",
+          "tag": "EXAMPLE 1 • COMPOUND ANGLE",
+          "marks": "3 Marks",
+          "question": "Find the value of tan(π/8) or sin 15°.",
+          "steps": [
+            "Step 1: sin 15° = sin(45° - 30°)",
+            "Step 2: sin 45° cos 30° - cos 45° sin 30°",
+            "Step 3: (1/√2)(√3/2) - (1/√2)(1/2) = (√3 - 1) / (2√2)"
+          ],
+          "answer": "(√3 - 1) / (2√2)",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c11-ch3-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "4 Marks",
+          "question": "Prove that: (sin 5x + sin 3x) / (cos 5x + cos 3x) = tan 4x",
+          "hint": "Apply sin C + sin D and cos C + cos D.",
+          "steps": [
+            "Numerator = 2 sin 4x cos x",
+            "Denominator = 2 cos 4x cos x",
+            "Ratio = sin 4x / cos 4x = tan 4x"
+          ],
+          "answer": "Proved = tan 4x"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c11-ch3-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Convert 240° into radian measure:",
+          "options": ["2π/3", "4π/3", "5π/3", "3π/4"],
+          "correctIndex": 1,
+          "explanation": "240 × (π/180) = 4π/3 radians."
+        },
+        {
+          "id": "c11-ch3-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "If cos x = -3/5 and x lies in the third quadrant, find sin x and tan x.",
+          "hint": "In Quadrant III, sin x < 0 and tan x > 0.",
+          "steps": [
+            "sin²x = 1 - 9/25 = 16/25 → sin x = -4/5 (Quadrant III)",
+            "tan x = sin x / cos x = (-4/5) / (-3/5) = 4/3"
+          ],
+          "answer": "sin x = -4/5, tan x = 4/3"
+        }
+      ]
+    },
+    {
+      "slug": "permutations-and-combinations",
+      "code": "CH. 06",
+      "unit": "Algebra",
+      "marks": "12 Marks",
+      "title": "Permutations & Combinations",
+      "desc": "Fundamental principle of counting, nPr, nCr properties, and word/committee problems.",
+      "pages": "13 Pages",
+      "points": [
+        "ⁿPᵣ = n! / (n - r)! and ⁿCᵣ = n! / [r!(n - r)!]",
+        "ⁿCᵣ = ⁿCₙ₋ᵣ and ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ",
+        "Arrangements with repetition: n! / (p! q! r!)"
+      ],
+      "quickFormulas": [
+        "ⁿPᵣ = n! / (n - r)!",
+        "ⁿCᵣ = n! / [r!(n - r)!]",
+        "ⁿCₐ = ⁿC_b ⟹ a = b or a + b = n"
+      ],
+      "conceptSection": {
+        "heading": "1. Permutation (Order Matters) vs Combination (Selection)",
+        "badge": "CONCEPT",
+        "intro": "Use Permutations when arranging letters, digits, or people in a line. Use Combinations when choosing a team, committee, or chord of a circle where order doesn't matter.",
+        "boxes": [
+          {
+            "title": "Standard Word Problems",
+            "tone": "success",
+            "items": [
+              "Vowels always together → Tie all vowels into 1 single block, then multiply by internal vowel arrangements",
+              "Vowels never together → Total arrangements - (Vowels together)"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "0! = 1 (not 0!)",
+              "Divide by p! q! for repeated identical letters (e.g., MISSISSIPPI)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Key Factorial & Combination Properties",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Equal Combinations Property",
+        "calloutFormula": "ⁿCₐ = ⁿC_b   ⟹   a = b   OR   a + b = n",
+        "calloutNote": "Example: If ⁿC₈ = ⁿC₂, then n = 8 + 2 = 10, so ⁿC₂ = ¹⁰C₂ = 45.",
+        "table": {
+          "headers": ["Formula", "Meaning"],
+          "rows": [
+            ["ⁿPᵣ = r! × ⁿCᵣ", "First select r items, then arrange them in r! ways"],
+            ["ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ", "Pascal's Identity"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c11-ch6-ex1",
+          "tag": "EXAMPLE 1 • MISSISSIPPI",
+          "marks": "3 Marks",
+          "question": "Find the number of distinct permutations of the letters of the word MISSISSIPPI.",
+          "steps": [
+            "Step 1: Total letters = 11 (M:1, I:4, S:4, P:2)",
+            "Step 2: Permutations = 11! / (4! × 4! × 2!) = 34,650"
+          ],
+          "answer": "34,650",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c11-ch6-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "A committee of 3 persons is to be constituted from a group of 2 men and 3 women. In how many ways can this be done so that the committee consists of 1 man and 2 women?",
+          "hint": "²C₁ × ³C₂.",
+          "steps": ["Ways = ²C₁ × ³C₂ = 2 × 3 = 6"],
+          "answer": "6 ways"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c11-ch6-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If ⁿC₉ = ⁿC₈, then the value of n is:",
+          "options": ["1", "8", "9", "17"],
+          "correctIndex": 3,
+          "explanation": "n = 9 + 8 = 17."
+        },
+        {
+          "id": "c11-ch6-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "How many 3-digit even numbers can be formed from the digits 1, 2, 3, 4, 5, 6 if the digits can be repeated?",
+          "hint": "Units place must be 2, 4, or 6 (3 choices).",
+          "steps": [
+            "Units place: 3 choices (2, 4, 6)",
+            "Tens place: 6 choices; Hundreds place: 6 choices",
+            "Total = 6 × 6 × 3 = 108"
+          ],
+          "answer": "108 even numbers"
+        }
+      ]
+    },
+    {
+      "slug": "straight-lines",
+      "code": "CH. 09",
+      "unit": "Coordinate",
+      "marks": "12 Marks",
+      "title": "Straight Lines",
+      "desc": "Slope-intercept, point-slope, normal form, angle between lines, and distance of a point from a line.",
+      "pages": "15 Pages",
+      "points": [
+        "tan θ = |(m₂ - m₁) / (1 + m₁m₂)|",
+        "Perpendicular distance d = |Ax₁ + By₁ + C| / √(A² + B²)",
+        "Parallel lines: m₁ = m₂; Perpendicular lines: m₁m₂ = -1"
+      ],
+      "quickFormulas": [
+        "Slope m = (y₂ - y₁)/(x₂ - x₁) = -A/B",
+        "Point-Slope: y - y₁ = m(x - x₁)",
+        "Intercept Form: x/a + y/b = 1",
+        "Point-to-Line Dist: |Ax₁ + By₁ + C| / √(A² + B²)"
+      ],
+      "conceptSection": {
+        "heading": "1. Slope & Equations of a Line",
+        "badge": "CONCEPT",
+        "intro": "Every first-degree equation Ax + By + C = 0 represents a straight line with slope m = -A/B.",
+        "boxes": [
+          {
+            "title": "Parallel & Perpendicular",
+            "tone": "success",
+            "items": [
+              "Parallel: m₁ = m₂ (same x, y coefficients: Ax + By + k = 0)",
+              "Perpendicular: m₁ · m₂ = -1 (swap coefficients & flip sign: Bx - Ay + k = 0)"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Distance between two parallel lines Ax + By + C₁ = 0 and Ax + By + C₂ = 0 requires IDENTICAL A and B first!"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Distance & Angle Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Perpendicular Distance of (x₁, y₁) from Ax + By + C = 0",
+        "calloutFormula": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+        "calloutNote": "Distance between parallel lines = |C₁ - C₂| / √(A² + B²).",
+        "table": {
+          "headers": ["Form", "Equation"],
+          "rows": [
+            ["Slope-Intercept", "y = mx + c"],
+            ["Point-Slope", "y - y₁ = m(x - x₁)"],
+            ["Intercept Form", "x/a + y/b = 1"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c11-ch9-ex1",
+          "tag": "EXAMPLE 1 • PERPENDICULAR LINE",
+          "marks": "3 Marks",
+          "question": "Find the equation of the line perpendicular to x - 2y + 3 = 0 and passing through (1, -2).",
+          "steps": [
+            "Step 1: Slope of given line m₁ = 1/2",
+            "Step 2: Perpendicular slope m₂ = -2",
+            "Step 3: y - (-2) = -2(x - 1) → 2x + y = 0"
+          ],
+          "answer": "2x + y = 0",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c11-ch9-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Find the distance between parallel lines 3x - 4y + 7 = 0 and 3x - 4y + 5 = 0.",
+          "hint": "d = |7 - 5| / √(3² + (-4)²).",
+          "steps": ["d = |7 - 5| / √(9 + 16) = 2/5"],
+          "answer": "2/5 units"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c11-ch9-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The slope of a line parallel to the y-axis is:",
+          "options": ["0", "1", "-1", "Not defined"],
+          "correctIndex": 3,
+          "explanation": "tan 90° is not defined."
+        },
+        {
+          "id": "c11-ch9-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "Find the distance of the point (3, -5) from the line 3x - 4y - 26 = 0.",
+          "hint": "Use |Ax₁ + By₁ + C| / √(A² + B²).",
+          "steps": ["d = |3(3) - 4(-5) - 26| / √(9 + 16) = |9 + 20 - 26| / 5 = 3/5"],
+          "answer": "3/5 units"
+        }
+      ]
+    },
+    {
+      "slug": "conic-sections",
+      "code": "CH. 10",
+      "unit": "Coordinate",
+      "marks": "10 Marks",
+      "title": "Conic Sections",
+      "desc": "Standard equations of Circle, Parabola, Ellipse, and Hyperbola with focus & latus rectum.",
+      "pages": "16 Pages",
+      "points": [
+        "Circle: (x - h)² + (y - k)² = r²",
+        "Parabola y² = 4ax → Focus (a, 0), Latus Rectum = 4a",
+        "Ellipse x²/a² + y²/b² = 1 → Eccentricity e = √(1 - b²/a²)"
+      ],
+      "quickFormulas": [
+        "Circle: (x - h)² + (y - k)² = r²",
+        "Parabola y² = 4ax: Focus (a,0), Directrix x = -a, LR = 4a",
+        "Ellipse: c² = a² - b², e = c/a, LR = 2b²/a",
+        "Hyperbola: c² = a² + b², e = c/a, LR = 2b²/a"
+      ],
+      "conceptSection": {
+        "heading": "1. Circle, Parabola, Ellipse & Hyperbola",
+        "badge": "CONCEPT",
+        "intro": "Memorise the relation between a, b, c for Ellipse vs Hyperbola — in Ellipse c < a (c² = a² - b²), while in Hyperbola c > a (c² = a² + b²).",
+        "boxes": [
+          {
+            "title": "Quick Identification",
+            "tone": "success",
+            "items": [
+              "Ellipse: Larger denominator decides the major axis!",
+              "Hyperbola: Positive term decides the transverse axis!"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "For Circle x² + y² + 2gx + 2fy + c = 0, Centre = (-g, -f), Radius = √(g² + f² - c)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Conics Comparison Table",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Eccentricity (e) Values",
+        "calloutFormula": "Circle: e = 0  |  Parabola: e = 1  |  Ellipse: 0 < e < 1  |  Hyperbola: e > 1",
+        "calloutNote": "Latus Rectum length of both Ellipse and Hyperbola is 2b²/a.",
+        "table": {
+          "headers": ["Conic", "Standard Equation", "Latus Rectum"],
+          "rows": [
+            ["Parabola", "y² = 4ax", "4a"],
+            ["Ellipse (a > b)", "x²/a² + y²/b² = 1", "2b²/a"],
+            ["Hyperbola", "x²/a² - y²/b² = 1", "2b²/a"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c11-ch10-ex1",
+          "tag": "EXAMPLE 1 • CIRCLE",
+          "marks": "3 Marks",
+          "question": "Find the centre and radius of the circle x² + y² - 8x + 10y - 12 = 0.",
+          "steps": [
+            "Step 1: Complete squares: (x² - 8x + 16) + (y² + 10y + 25) = 12 + 16 + 25",
+            "Step 2: (x - 4)² + (y + 5)² = 53"
+          ],
+          "answer": "Centre = (4, -5), Radius = √53",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c11-ch10-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Find the coordinates of foci, eccentricity, and length of latus rectum of the ellipse x²/25 + y²/9 = 1.",
+          "hint": "a = 5, b = 3 → c = √(25 - 9) = 4.",
+          "steps": [
+            "a = 5, b = 3 → c = √(25 - 9) = 4",
+            "Foci = (±4, 0), e = c/a = 4/5, LR = 2b²/a = 18/5"
+          ],
+          "answer": "Foci (±4, 0), e = 4/5, LR = 18/5"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c11-ch10-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The length of the latus rectum of the parabola x² = -16y is:",
+          "options": ["4", "8", "16", "-16"],
+          "correctIndex": 2,
+          "explanation": "Length of latus rectum = 4a = 16 (always positive)."
+        },
+        {
+          "id": "c11-ch10-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "Find the equation of the parabola with focus (6, 0) and directrix x = -6.",
+          "hint": "a = 6, opens right: y² = 4ax.",
+          "steps": ["a = 6 → y² = 4(6)x = 24x"],
+          "answer": "y² = 24x"
+        }
+      ]
+    },
+    {
+      "slug": "limits-and-derivatives",
+      "code": "CH. 12",
+      "unit": "Calculus",
+      "marks": "8 Marks",
+      "title": "Limits and Derivatives",
+      "desc": "Standard trigonometric/algebraic limits, first principle of derivatives, and quotient rule.",
+      "pages": "14 Pages",
+      "points": [
+        "lim(x→0) (sin x)/x = 1 and lim(x→a) (xⁿ - aⁿ)/(x - a) = n aⁿ⁻¹",
+        "Product rule: (uv)′ = u′v + uv′",
+        "Quotient rule: (u/v)′ = (u′v - uv′) / v²"
+      ],
+      "quickFormulas": [
+        "lim(x→a) (xⁿ - aⁿ)/(x - a) = n·aⁿ⁻¹",
+        "lim(x→0) (sin x)/x = 1",
+        "d/dx(xⁿ) = n·xⁿ⁻¹ | d/dx(sin x) = cos x | d/dx(cos x) = -sin x"
+      ],
+      "conceptSection": {
+        "heading": "1. Standard Limits & Derivative Rules",
+        "badge": "CONCEPT",
+        "intro": "Limits describe what value f(x) approaches near x = a. When direct substitution gives 0/0 (indeterminate form), factorise, rationalise, or apply standard limit theorems.",
+        "boxes": [
+          {
+            "title": "Standard Derivatives",
+            "tone": "success",
+            "items": [
+              "d/dx(tan x) = sec²x",
+              "d/dx(constant) = 0",
+              "(u · v)' = u'v + uv'"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "In Quotient Rule (u/v)' = (u'v - uv') / v², numerator order is u'v FIRST, NOT uv'!",
+              "In lim(x→0) (sin ax)/x, answer is a (multiply & divide by a)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Master Limits & Differentiation Table",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "First Principle of Derivative",
+        "calloutFormula": "f'(x) = lim(h→0) [ f(x + h) - f(x) ] / h",
+        "calloutNote": "A 4-mark question on finding the derivative by First Principle appears in almost every Class 11 final exam.",
+        "table": {
+          "headers": ["Rule", "Formula"],
+          "rows": [
+            ["Algebraic Limit", "lim(x→a) (xⁿ - aⁿ)/(x - a) = n aⁿ⁻¹"],
+            ["Trig Limit", "lim(x→0) (sin x)/x = 1; lim(x→0) (tan x)/x = 1"],
+            ["Quotient Rule", "(u/v)' = (u'v - uv') / v²"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c11-ch12-ex1",
+          "tag": "EXAMPLE 1 • TRIG LIMIT",
+          "marks": "3 Marks",
+          "question": "Evaluate: lim(x→0) (1 - cos x) / x²",
+          "steps": [
+            "Step 1: Use 1 - cos x = 2 sin²(x/2)",
+            "Step 2: lim(x→0) 2 [sin(x/2) / (x/2)]² × (1/4)",
+            "Step 3: 2 × 1² × (1/4) = 1/2"
+          ],
+          "answer": "1/2",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c11-ch12-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Find the derivative of f(x) = (x² + 1) cos x.",
+          "hint": "Use Product Rule: (uv)' = u'v + uv'.",
+          "steps": [
+            "f'(x) = d/dx(x² + 1) · cos x + (x² + 1) · d/dx(cos x)",
+            "= 2x cos x - (x² + 1) sin x"
+          ],
+          "answer": "2x cos x - (x² + 1) sin x"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c11-ch12-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Evaluate lim(x→0) (sin 4x) / (sin 2x):",
+          "options": ["1", "2", "4", "1/2"],
+          "correctIndex": 1,
+          "explanation": "[(sin 4x)/(4x)] × 4x ÷ ([(sin 2x)/(2x)] × 2x) = 4/2 = 2."
+        },
+        {
+          "id": "c11-ch12-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "Find the derivative of f(x) = (ax + b) / (cx + d) using Quotient Rule.",
+          "hint": "u = ax + b, v = cx + d.",
+          "steps": [
+            "f'(x) = [a(cx + d) - (ax + b)c] / (cx + d)²",
+            "= (ad - bc) / (cx + d)²"
+          ],
+          "answer": "(ad - bc) / (cx + d)²"
+        }
+      ]
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "c11-pyq-2025",
+      "code": "2025 • ANNUAL",
+      "unit": "CBSE Pattern",
+      "marks": "80 Marks",
+      "title": "Class 11 Annual Maths Paper 2025",
+      "desc": "Complete 80-mark annual paper covering Trigonometry, Conics, and Limits.",
+      "pages": "Set A + Key",
+      "points": [
+        "Full 38-question CBSE pattern",
+        "Includes Case Studies on Permutations & Straight Lines"
+      ]
+    },
+    {
+      "id": "c11-pyq-2024",
+      "code": "2024 • ANNUAL",
+      "unit": "CBSE Pattern",
+      "marks": "80 Marks",
+      "title": "Class 11 Annual Maths Paper 2024",
+      "desc": "Solved annual exam paper with case-study questions from Statistics & Probability.",
+      "pages": "Set B + Key",
+      "points": [
+        "Step-by-step solutions for Trigonometry proofs & First Principle derivatives"
+      ]
+    },
+    {
+      "id": "c11-pyq-2024-t1",
+      "code": "2024 • TERM 1",
+      "unit": "Half-Yearly",
+      "marks": "80 Marks",
+      "title": "Class 11 Half-Yearly Paper 2024",
+      "desc": "Covers Sets, Relations, Trigonometry, Complex Numbers, and Linear Inequalities.",
+      "pages": "With Solutions",
+      "points": [
+        "Ideal Term 1 preparation with answer key"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "c11-mod-1",
+      "code": "MODEL 01",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 11 Full Syllabus Mock 1",
+      "desc": "CBSE 38-question pattern model paper with detailed solutions.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "80 Marks | 3 Hours | NCERT 2025–26 pattern"
+      ]
+    },
+    {
+      "id": "c11-mod-2",
+      "code": "MODEL 02",
+      "unit": "Calculus + Conics",
+      "marks": "40 Marks • 90 Mins",
+      "title": "Coordinate & Limits Unit Test",
+      "desc": "Focused test on Straight Lines, Circles, Parabola, and Derivatives.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "High-weightage Class 12 bridge topics"
+      ]
+    },
+    {
+      "id": "c11-mod-3",
+      "code": "MODEL 03",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 11 Full Syllabus Mock 2",
+      "desc": "Final exam rehearsal paper with marking scheme.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Complete worked solution guide"
+      ]
+    }
+  ]
+}

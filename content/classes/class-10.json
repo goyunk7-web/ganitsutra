@@ -1,0 +1,1116 @@
+{
+  "classId": "10",
+  "badge": "CBSE Board Exam",
+  "isBoard": true,
+  "subtitle": "14 NCERT Chapters • Standard & Basic Maths • 10 Years PYQs • 8 Model Test Papers",
+  "formulaSheet": {
+    "title": "Class 10 Complete Formula Sheet",
+    "eyebrow": "QUICK REVISION • ALL CHAPTERS",
+    "summary": "Key identities, quadratic formula, AP terms, trigonometric ratios, coordinate geometry, and statistics formulas condensed for board revision.",
+    "points": [
+      "(a + b)² = a² + 2ab + b² and Quadratic Formula: x = (-b ± √(b² - 4ac)) / 2a",
+      "Trigonometry: sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ",
+      "AP nth term: aₙ = a + (n - 1)d | Sum of n terms: Sₙ = (n/2)[2a + (n - 1)d]",
+      "Empirical Statistics: 3 Median = Mode + 2 Mean"
+    ]
+  },
+  "notes": [
+    {
+      "slug": "real-numbers",
+      "code": "CH. 01",
+      "unit": "Number System",
+      "marks": "6 Marks",
+      "title": "Real Numbers",
+      "desc": "Fundamental Theorem of Arithmetic, HCF × LCM relation, and irrationality proofs (√2, √3, √5).",
+      "pages": "10 Pages",
+      "points": [
+        "HCF(a, b) × LCM(a, b) = a × b for two positive integers",
+        "Every composite number can be expressed uniquely as a product of primes",
+        "Proof by contradiction for irrationality of √p"
+      ],
+      "quickFormulas": [
+        "HCF(a, b) × LCM(a, b) = a × b",
+        "HCF = Product of smallest powers of common primes",
+        "LCM = Product of greatest powers of all primes"
+      ],
+      "conceptSection": {
+        "heading": "1. Fundamental Theorem of Arithmetic",
+        "badge": "CONCEPT",
+        "intro": "Every composite number can be factorised as a product of primes, and this factorisation is unique apart from the order in which the prime factors occur.",
+        "boxes": [
+          {
+            "title": "Board Exam Checklist",
+            "tone": "success",
+            "items": [
+              "For a number 6ⁿ to end with 0, its prime factorisation must contain both 2 and 5",
+              "Use HCF × LCM = a × b only for TWO numbers (not three!)"
+            ]
+          },
+          {
+            "title": "Watch Out in MCQs",
+            "tone": "error",
+            "items": [
+              "HCF(a, b, c) × LCM(a, b, c) ≠ a × b × c in general",
+              "Smallest prime number is 2; smallest composite number is 4"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. HCF, LCM & Irrationality Proofs",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Two-Number HCF & LCM Relation",
+        "calloutFormula": "HCF(a, b) × LCM(a, b) = a × b",
+        "calloutNote": "Proof that √2, √3, or √5 is irrational is a guaranteed 3-mark CBSE Board question.",
+        "table": {
+          "headers": ["Concept", "Rule", "Board Tip"],
+          "rows": [
+            ["Irrationality Proof", "Assume √p = a/b (coprime) → contradiction", "State 'a and b are coprime' clearly"],
+            ["Composite Check", "Factor out common prime + 1", "e.g. 7×11×13 + 13 = 13(77 + 1)"],
+            ["Ending in 0", "Must have 2 × 5 as factors", "Show 6ⁿ = (2×3)ⁿ lacks factor 5"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c10-ch1-ex1",
+          "tag": "EXAMPLE 1 • IRRATIONALITY",
+          "marks": "3 Marks",
+          "question": "Prove that 3 + 2√5 is irrational, given that √5 is irrational.",
+          "steps": [
+            "Step 1: Assume 3 + 2√5 is rational, so 3 + 2√5 = a/b (a, b integers, b ≠ 0)",
+            "Step 2: Isolate √5 → 2√5 = (a/b) - 3 → √5 = (a - 3b) / (2b)",
+            "Step 3: RHS is rational, which contradicts that √5 is irrational"
+          ],
+          "answer": "Hence, 3 + 2√5 is irrational.",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch1-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "2 Marks",
+          "question": "Given that HCF(306, 657) = 9, find LCM(306, 657).",
+          "hint": "LCM = (306 × 657) / 9.",
+          "steps": [
+            "LCM = (306 × 657) / 9 = 34 × 657 = 22,338"
+          ],
+          "answer": "22,338"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch1-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The HCF of the smallest prime number and the smallest composite number is:",
+          "options": ["1", "2", "4", "8"],
+          "correctIndex": 1,
+          "explanation": "Smallest prime = 2, smallest composite = 4. HCF(2, 4) = 2."
+        },
+        {
+          "id": "c10-ch1-p2",
+          "type": "mcq",
+          "difficulty": "Board Level",
+          "marks": "1 Mark",
+          "question": "If two positive integers p and q can be expressed as p = ab² and q = a³b (a, b prime), then LCM(p, q) is:",
+          "options": ["ab", "a²b²", "a³b²", "a³b³"],
+          "correctIndex": 2,
+          "explanation": "LCM takes the highest power of each prime: a³ and b² → a³b²."
+        },
+        {
+          "id": "c10-ch1-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Prove that √3 is an irrational number.",
+          "hint": "Assume √3 = a/b with coprime a, b; show 3 divides both a and b.",
+          "steps": [
+            "Let √3 = a/b (coprime, b ≠ 0) → 3b² = a² → 3 divides a",
+            "Put a = 3c → 3b² = 9c² → b² = 3c² → 3 divides b",
+            "Contradicts coprime assumption → √3 is irrational"
+          ],
+          "answer": "Proved √3 is irrational."
+        }
+      ]
+    },
+    {
+      "slug": "polynomials",
+      "code": "CH. 02",
+      "unit": "Algebra",
+      "marks": "5 Marks",
+      "title": "Polynomials",
+      "desc": "Geometrical meaning of zeroes, relationship between zeroes and coefficients of a quadratic polynomial.",
+      "pages": "9 Pages",
+      "points": [
+        "Sum of zeroes α + β = -b/a; Product of zeroes αβ = c/a",
+        "Quadratic polynomial with zeroes α, β: k[x² - (α + β)x + αβ]",
+        "Number of zeroes = number of intersections with x-axis"
+      ],
+      "quickFormulas": [
+        "α + β = -b / a",
+        "αβ = c / a",
+        "p(x) = k[x² - (α + β)x + αβ]"
+      ],
+      "conceptSection": {
+        "heading": "1. Zeroes & Coefficients Relationship",
+        "badge": "CONCEPT",
+        "intro": "For a quadratic polynomial p(x) = ax² + bx + c (a ≠ 0), its graph is a parabola. The zeroes are the x-coordinates where the parabola cuts the x-axis.",
+        "boxes": [
+          {
+            "title": "Key Algebraic Tricks",
+            "tone": "success",
+            "items": [
+              "α² + β² = (α + β)² - 2αβ",
+              "1/α + 1/β = (α + β) / (αβ)"
+            ]
+          },
+          {
+            "title": "Watch Out in MCQs",
+            "tone": "error",
+            "items": [
+              "Sign mistake: α + β is -b/a (negative!), while αβ is +c/a",
+              "Do not count y-axis intersections as zeroes!"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Forming a Quadratic Polynomial",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Sum & Product Formula",
+        "calloutFormula": "p(x) = k [ x² - (Sum of zeroes)x + (Product of zeroes) ]",
+        "calloutNote": "Choose k = denominator of fractions to get clean integer coefficients.",
+        "table": {
+          "headers": ["Expression", "Rewrite Using α+β and αβ"],
+          "rows": [
+            ["α² + β²", "(α + β)² - 2αβ"],
+            ["α³ + β³", "(α + β)³ - 3αβ(α + β)"],
+            ["(α - β)²", "(α + β)² - 4αβ"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c10-ch2-ex1",
+          "tag": "EXAMPLE 1 • ZEROES",
+          "marks": "3 Marks",
+          "question": "Find a quadratic polynomial whose sum and product of zeroes are 1/4 and -1 respectively.",
+          "steps": [
+            "Step 1: α + β = 1/4, αβ = -1",
+            "Step 2: p(x) = k[x² - (1/4)x + (-1)]",
+            "Step 3: Take k = 4 → p(x) = 4x² - x - 4"
+          ],
+          "answer": "4x² - x - 4",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch2-pyq1",
+          "yearTag": "CBSE 2024 • SET 2",
+          "marks": "3 Marks",
+          "question": "If α and β are zeroes of x² - 5x + 6, find the value of α² + β² - 3αβ.",
+          "hint": "α + β = 5, αβ = 6. Use α² + β² = (α+β)² - 2αβ.",
+          "steps": [
+            "α + β = 5, αβ = 6",
+            "α² + β² - 3αβ = (α + β)² - 5αβ = 25 - 30 = -5"
+          ],
+          "answer": "-5"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch2-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If one zero of the quadratic polynomial x² + 3x + k is 2, then the value of k is:",
+          "options": ["10", "-10", "5", "-5"],
+          "correctIndex": 1,
+          "explanation": "Put x = 2: 2² + 3(2) + k = 0 → 4 + 6 + k = 0 → k = -10."
+        },
+        {
+          "id": "c10-ch2-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "Find the zeroes of 6x² - 3 - 7x and verify the relationship between zeroes and coefficients.",
+          "hint": "Reorder as 6x² - 7x - 3 first!",
+          "steps": [
+            "6x² - 7x - 3 = (3x + 1)(2x - 3) → zeroes are -1/3 and 3/2",
+            "Sum = -1/3 + 3/2 = 7/6 = -(-7)/6 = -b/a",
+            "Product = (-1/3)(3/2) = -1/2 = -3/6 = c/a"
+          ],
+          "answer": "Zeroes: -1/3, 3/2 (Verified)"
+        }
+      ]
+    },
+    {
+      "slug": "pair-of-linear-equations",
+      "code": "CH. 03",
+      "unit": "Algebra",
+      "marks": "8 Marks",
+      "title": "Pair of Linear Equations",
+      "desc": "Graphical consistency conditions, substitution, and elimination methods with word problems.",
+      "pages": "14 Pages",
+      "points": [
+        "a₁/a₂ ≠ b₁/b₂ → Unique solution (intersecting lines)",
+        "a₁/a₂ = b₁/b₂ = c₁/c₂ → Infinitely many solutions (coincident)",
+        "a₁/a₂ = b₁/b₂ ≠ c₁/c₂ → No solution (parallel lines)"
+      ],
+      "quickFormulas": [
+        "Unique (Intersecting): a₁/a₂ ≠ b₁/b₂",
+        "Infinite (Coincident): a₁/a₂ = b₁/b₂ = c₁/c₂",
+        "No Solution (Parallel): a₁/a₂ = b₁/b₂ ≠ c₁/c₂"
+      ],
+      "conceptSection": {
+        "heading": "1. Consistency & Graphical Conditions",
+        "badge": "CONCEPT",
+        "intro": "A pair of linear equations a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 represents two straight lines in a plane.",
+        "boxes": [
+          {
+            "title": "Consistent vs Inconsistent",
+            "tone": "success",
+            "items": [
+              "Consistent: Has at least one solution (Intersecting OR Coincident)",
+              "Inconsistent: Has NO solution (Parallel lines)"
+            ]
+          },
+          {
+            "title": "Watch Out in Exams",
+            "tone": "error",
+            "items": [
+              "Bring constants to the SAME side before comparing c₁/c₂",
+              "For symmetrical equations like 99x + 101y = 499 and 101x + 99y = 501, ADD and SUBTRACT the two equations!"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Algebraic Methods & Conditions Table",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Elimination vs Substitution",
+        "calloutFormula": "a₁/a₂ ≠ b₁/b₂ (Unique)  |  a₁/a₂ = b₁/b₂ = c₁/c₂ (Infinite)  |  a₁/a₂ = b₁/b₂ ≠ c₁/c₂ (Parallel)",
+        "calloutNote": "Elimination is fastest for two-digit, fraction, and fixed-charge word problems.",
+        "table": {
+          "headers": ["Condition", "Lines", "Solutions", "Status"],
+          "rows": [
+            ["a₁/a₂ ≠ b₁/b₂", "Intersecting", "Exactly 1", "Consistent"],
+            ["a₁/a₂ = b₁/b₂ = c₁/c₂", "Coincident", "Infinitely many", "Consistent (Dependent)"],
+            ["a₁/a₂ = b₁/b₂ ≠ c₁/c₂", "Parallel", "None", "Inconsistent"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c10-ch3-ex1",
+          "tag": "EXAMPLE 1 • TWO-DIGIT NUMBER",
+          "marks": "3 Marks",
+          "question": "The sum of the digits of a two-digit number is 9. Also, nine times this number is twice the number obtained by reversing the order of the digits. Find the number.",
+          "steps": [
+            "Step 1: Let tens digit = x, units = y → number = 10x + y",
+            "Step 2: x + y = 9 and 9(10x + y) = 2(10y + x) → 88x - 11y = 0 → y = 8x",
+            "Step 3: x + 8x = 9 → x = 1, y = 8 → Number = 18"
+          ],
+          "answer": "18",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch3-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "3 Marks",
+          "question": "Find the value of k for which the pair of equations kx + 3y = k - 3 and 12x + ky = k has infinitely many solutions.",
+          "hint": "Set k/12 = 3/k = (k-3)/k.",
+          "steps": [
+            "k/12 = 3/k → k² = 36 → k = ±6",
+            "Check with 3/k = (k-3)/k → k - 3 = 3 → k = 6"
+          ],
+          "answer": "k = 6"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch3-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The pair of equations x = 4 and y = -3 graphically represents lines which are:",
+          "options": ["Parallel", "Intersecting at (4, -3)", "Intersecting at (-3, 4)", "Coincident"],
+          "correctIndex": 1,
+          "explanation": "x = 4 is a vertical line and y = -3 is horizontal; they intersect at (4, -3)."
+        },
+        {
+          "id": "c10-ch3-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Solve for x and y: 2x + 3y = 11 and 2x - 4y = -24, and hence find m for which y = mx + 3.",
+          "hint": "Subtract the two equations to eliminate 2x.",
+          "steps": [
+            "Subtract: 7y = 35 → y = 5",
+            "2x + 15 = 11 → x = -2",
+            "5 = m(-2) + 3 → -2m = 2 → m = -1"
+          ],
+          "answer": "x = -2, y = 5, m = -1"
+        }
+      ]
+    },
+    {
+      "slug": "quadratic-equations",
+      "code": "CH. 04",
+      "unit": "Algebra",
+      "marks": "8 Marks",
+      "title": "Quadratic Equations",
+      "desc": "Factorisation, quadratic formula, discriminant nature of roots, and 18 solved CBSE board questions.",
+      "pages": "12 Pages",
+      "points": [
+        "Quadratic Formula: x = (-b ± √(b² - 4ac)) / 2a",
+        "D = b² - 4ac > 0 → Two distinct real roots; D = 0 → Equal real roots",
+        "D < 0 → No real roots"
+      ],
+      "quickFormulas": [
+        "ax² + bx + c = 0 (a ≠ 0)",
+        "D = b² - 4ac",
+        "x = (-b ± √D) / 2a"
+      ],
+      "conceptSection": {
+        "heading": "1. Standard Form of a Quadratic Equation",
+        "badge": "CONCEPT",
+        "intro": "Any equation of the form ax² + bx + c = 0, where a, b, c are real numbers and a ≠ 0, is called a quadratic equation in variable x.",
+        "boxes": [
+          {
+            "title": "Valid Quadratic Equations",
+            "tone": "success",
+            "items": [
+              "2x² - 5x + 3 = 0 (a = 2)",
+              "x² - 9 = 0 (b = 0, c = -9)",
+              "4x² + 7x = 0 (c = 0)"
+            ]
+          },
+          {
+            "title": "Not Quadratic (Watch Out in MCQs)",
+            "tone": "error",
+            "items": [
+              "0x² + 3x - 4 = 0 (a = 0 → Linear)",
+              "x³ - x² = 2 (Degree is 3 → Cubic)",
+              "x + 1/x = x² (Simplifies to cubic)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Quadratic Formula & Nature of Roots",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Shridharacharya’s Quadratic Formula",
+        "calloutFormula": "x = [ -b ± √(b² - 4ac) ] / 2a",
+        "calloutNote": "Here, D = b² - 4ac is called the Discriminant. Always calculate D first in board exams to earn step marks.",
+        "table": {
+          "headers": ["Discriminant (D)", "Nature of Roots", "Board Exam Tip"],
+          "rows": [
+            ["D > 0", "Two distinct real roots", "Roots are (-b + √D)/2a and (-b - √D)/2a"],
+            ["D = 0", "Two equal real roots", "Most common 2-mark question: “Find k for equal roots”"],
+            ["D < 0", "No real roots", "Stop here and write “No real roots exist”"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "sol-1",
+          "tag": "EXAMPLE 1 • FACTORISATION",
+          "marks": "2 Marks",
+          "question": "Find the roots of 6x² - x - 2 = 0 by factorisation.",
+          "steps": [
+            "Step 1: Product = 6 × (-2) = -12; Sum = -1 → Split as -4x + 3x",
+            "Step 2: 6x² - 4x + 3x - 2 = 0",
+            "Step 3: 2x(3x - 2) + 1(3x - 2) = 0 → (3x - 2)(2x + 1) = 0"
+          ],
+          "answer": "Answer: x = 2/3 or x = -1/2",
+          "defaultOpen": true
+        },
+        {
+          "id": "sol-2",
+          "tag": "EXAMPLE 2 • EQUAL ROOTS",
+          "marks": "3 Marks",
+          "question": "Find the value of k if kx(x - 2) + 6 = 0 has two equal real roots.",
+          "steps": [
+            "Step 1: Rewrite in standard form: kx² - 2kx + 6 = 0",
+            "Step 2: Here a = k, b = -2k, c = 6. For equal roots, D = 0",
+            "Step 3: (-2k)² - 4(k)(6) = 0 → 4k² - 24k = 0 → 4k(k - 6) = 0"
+          ],
+          "answer": "Answer: k = 6 (since k ≠ 0 for a quadratic equation)",
+          "defaultOpen": false
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch4-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "5 Marks",
+          "question": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
+          "hint": "Hint: 360/x - 360/(x + 5) = 1 → x² + 5x - 1800 = 0 → Answer: 40 km/h",
+          "steps": [
+            "Let uniform speed = x km/h",
+            "360/x - 360/(x + 5) = 1",
+            "360(x + 5 - x) = x(x + 5) → x² + 5x - 1800 = 0",
+            "(x + 45)(x - 40) = 0 → x = 40 (speed cannot be negative)"
+          ],
+          "answer": "40 km/h"
+        },
+        {
+          "id": "c10-ch4-pyq2",
+          "yearTag": "CBSE 2023 • ALL INDIA",
+          "marks": "3 Marks",
+          "question": "Solve for x: 1/(x + 4) - 1/(x - 7) = 11/30, where x ≠ -4, 7.",
+          "hint": "Hint: Reduces to x² - 3x + 2 = 0 → Answer: x = 1, 2",
+          "steps": [
+            "[(x - 7) - (x + 4)] / [(x + 4)(x - 7)] = 11/30",
+            "-11 / (x² - 3x - 28) = 11/30 → x² - 3x - 28 = -30",
+            "x² - 3x + 2 = 0 → (x - 1)(x - 2) = 0"
+          ],
+          "answer": "x = 1, 2"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch4-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "What is the discriminant of the quadratic equation 2x² - 4x + 3 = 0?",
+          "options": ["8", "-8", "40", "0"],
+          "correctIndex": 1,
+          "explanation": "D = b² - 4ac = (-4)² - 4(2)(3) = 16 - 24 = -8 (no real roots)."
+        },
+        {
+          "id": "c10-ch4-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "If the equation x² + 4x + k = 0 has real and distinct roots, then:",
+          "options": ["k < 4", "k > 4", "k ≥ 4", "k ≤ 4"],
+          "correctIndex": 0,
+          "explanation": "For distinct real roots, D > 0 → 4² - 4(1)(k) > 0 → 16 - 4k > 0 → k < 4."
+        },
+        {
+          "id": "c10-ch4-p3",
+          "type": "mcq",
+          "difficulty": "Board Level",
+          "marks": "1 Mark",
+          "question": "If 1/2 is a root of the equation x² + kx - 5/4 = 0, then the value of k is:",
+          "options": ["2", "-2", "1/4", "1/2"],
+          "correctIndex": 0,
+          "explanation": "Substitute x = 1/2: (1/4) + k/2 - 5/4 = 0 → k/2 - 1 = 0 → k = 2."
+        },
+        {
+          "id": "c10-ch4-p4",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "Find two consecutive positive integers, sum of whose squares is 365.",
+          "hint": "Let integers be x and x + 1. Form x² + (x + 1)² = 365.",
+          "steps": [
+            "x² + x² + 2x + 1 = 365 → 2x² + 2x - 364 = 0",
+            "Divide by 2: x² + x - 182 = 0",
+            "(x + 14)(x - 13) = 0 → x = 13 (positive)"
+          ],
+          "answer": "13 and 14"
+        },
+        {
+          "id": "c10-ch4-p5",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "5 Marks",
+          "question": "Two water taps together can fill a tank in 9 3/8 hours. The tap of larger diameter takes 10 hours less than the smaller one to fill the tank separately. Find the time in which each tap can separately fill the tank.",
+          "hint": "1/x + 1/(x - 10) = 8/75.",
+          "steps": [
+            "Let smaller tap take x hours; larger tap takes (x - 10) hours",
+            "1/x + 1/(x - 10) = 8/75 → (2x - 10) / (x² - 10x) = 8/75",
+            "4x² - 115x + 375 = 0 → (4x - 15)(x - 25) = 0",
+            "x = 25 (x = 15/4 makes x - 10 negative, rejected)"
+          ],
+          "answer": "Smaller tap: 25 hours; Larger tap: 15 hours"
+        }
+      ]
+    },
+    {
+      "slug": "arithmetic-progressions",
+      "code": "CH. 05",
+      "unit": "Algebra",
+      "marks": "6 Marks",
+      "title": "Arithmetic Progressions",
+      "desc": "nth term from start and end, sum of first n terms, and real-life word problems.",
+      "pages": "11 Pages",
+      "points": [
+        "nth term: aₙ = a + (n - 1)d",
+        "Sum of n terms: Sₙ = (n/2)[2a + (n - 1)d] = (n/2)(a + l)",
+        "aₙ = Sₙ - Sₙ₋₁"
+      ],
+      "quickFormulas": [
+        "aₙ = a + (n - 1)d",
+        "Sₙ = (n/2)[2a + (n - 1)d]",
+        "Sₙ = (n/2)(a + l)",
+        "nth term from end = l - (n - 1)d"
+      ],
+      "conceptSection": {
+        "heading": "1. Common Difference & nth Term",
+        "badge": "CONCEPT",
+        "intro": "An Arithmetic Progression (AP) is a list of numbers in which each term is obtained by adding a fixed number d (common difference) to the preceding term.",
+        "boxes": [
+          {
+            "title": "Smart AP Selection",
+            "tone": "success",
+            "items": [
+              "3 numbers in AP: (a - d), a, (a + d)",
+              "Check if a list is AP by verifying a₂ - a₁ = a₃ - a₂"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "n (number of terms) MUST be a positive integer",
+              "Common difference d = a₂ - a₁ (not a₁ - a₂!)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Sum & Term Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "nth Term & Sum of n Terms",
+        "calloutFormula": "aₙ = a + (n - 1)d   |   Sₙ = (n/2)[2a + (n - 1)d]",
+        "calloutNote": "If a, b, c are in AP, then 2b = a + c.",
+        "table": {
+          "headers": ["Formula", "Usage"],
+          "rows": [
+            ["aₙ = a + (n - 1)d", "Find any term or number of terms n"],
+            ["Sₙ = (n/2)(a + l)", "Fast sum when first & last term are known"],
+            ["aₙ = Sₙ - Sₙ₋₁", "Find nth term directly from Sₙ formula"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c10-ch5-ex1",
+          "tag": "EXAMPLE 1 • MULTIPLE CHECK",
+          "marks": "3 Marks",
+          "question": "How many two-digit numbers are divisible by 3?",
+          "steps": [
+            "Step 1: AP is 12, 15, 18, ..., 99 (a = 12, d = 3, aₙ = 99)",
+            "Step 2: 99 = 12 + (n - 1)3 → 87 = 3(n - 1)",
+            "Step 3: n - 1 = 29 → n = 30"
+          ],
+          "answer": "30 numbers",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch5-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "3 Marks",
+          "question": "Find the sum of first 22 terms of an AP in which d = 7 and 22nd term is 149.",
+          "hint": "Find a using a₂₂ = a + 21d = 149, then S₂₂ = (22/2)(a + 149).",
+          "steps": [
+            "a + 21(7) = 149 → a + 147 = 149 → a = 2",
+            "S₂₂ = 11 × (2 + 149) = 11 × 151 = 1661"
+          ],
+          "answer": "1661"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch5-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The 10th term of the AP: 2, 7, 12, ... is:",
+          "options": ["45", "47", "50", "52"],
+          "correctIndex": 1,
+          "explanation": "a = 2, d = 5. a₁₀ = 2 + 9(5) = 47."
+        },
+        {
+          "id": "c10-ch5-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Which term of the AP: 3, 8, 13, 18, ... is 78?",
+          "hint": "Set aₙ = 78 with a = 3, d = 5.",
+          "steps": ["3 + (n - 1)5 = 78 → (n - 1)5 = 75 → n - 1 = 15 → n = 16"],
+          "answer": "16th term"
+        }
+      ]
+    },
+    {
+      "slug": "triangles-bpt-similarity",
+      "code": "CH. 06",
+      "unit": "Geometry",
+      "marks": "10 Marks",
+      "title": "Triangles (BPT & Similarity)",
+      "desc": "Basic Proportionality Theorem (Thales) proof, AA/SAS/SSS similarity criteria, and board riders.",
+      "pages": "16 Pages",
+      "points": [
+        "BPT: A line parallel to one side divides the other two sides in the same ratio",
+        "AA, SAS, and SSS similarity criteria for triangles",
+        "Corresponding sides of similar triangles are proportional"
+      ],
+      "quickFormulas": [
+        "BPT: If DE || BC, then AD/DB = AE/EC",
+        "Similarity: △ABC ~ △PQR → AB/PQ = BC/QR = AC/PR",
+        "Perimeter ratio = Side ratio"
+      ],
+      "conceptSection": {
+        "heading": "1. Basic Proportionality Theorem (Thales)",
+        "badge": "CONCEPT",
+        "intro": "BPT is the single most important theorem proof in Class 10 Board exams — asked almost every alternate year for 5 marks!",
+        "boxes": [
+          {
+            "title": "BPT Corollaries",
+            "tone": "success",
+            "items": [
+              "AD/DB = AE/EC",
+              "AD/AB = AE/AC and DB/AB = EC/AC"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Correspondence matters: if △ABC ~ △RPQ, then ∠A = ∠R, ∠B = ∠P, ∠C = ∠Q",
+              "Area ratio theorem is deleted in NCERT 2025–26, focus on BPT + AA/SAS/SSS"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Similarity Criteria",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Basic Proportionality Theorem (Theorem 6.1)",
+        "calloutFormula": "In △ABC, DE || BC   ⟹   AD / DB = AE / EC",
+        "calloutNote": "For the 5-mark proof, drop perpendiculars from D to AC and E to AB, and join BE & CD.",
+        "table": {
+          "headers": ["Criterion", "Condition"],
+          "rows": [
+            ["AA / AAA", "Two corresponding angles are equal"],
+            ["SSS", "All three pairs of corresponding sides are in the same ratio"],
+            ["SAS", "One angle equal and sides including that angle are proportional"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c10-ch6-ex1",
+          "tag": "EXAMPLE 1 • SHADOW PROBLEM",
+          "marks": "3 Marks",
+          "question": "A vertical pole of length 6 m casts a shadow 4 m long on the ground and at the same time a tower casts a shadow 28 m long. Find the height of the tower.",
+          "steps": [
+            "Step 1: Sun's elevation is equal at the same time → both right triangles are similar by AA",
+            "Step 2: Height of tower / 6 = 28 / 4",
+            "Step 3: Height = 6 × 7 = 42 m"
+          ],
+          "answer": "42 m",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch6-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "5 Marks",
+          "question": "State and prove Basic Proportionality Theorem (Thales Theorem).",
+          "hint": "Use Ratio of Areas of △ADE & △BDE = AD/DB and △ADE & △CDE = AE/EC, then ar(△BDE) = ar(△CDE).",
+          "steps": [
+            "Statement: If a line is drawn parallel to one side of a triangle intersecting the other two sides, it divides them in the same ratio.",
+            "Join BE, CD and draw DM ⊥ AC, EN ⊥ AB",
+            "ar(△ADE)/ar(△BDE) = AD/DB and ar(△ADE)/ar(△CDE) = AE/EC",
+            "Since △BDE & △CDE lie on same base DE between parallels DE || BC, their areas are equal → AD/DB = AE/EC"
+          ],
+          "answer": "Proved AD/DB = AE/EC"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch6-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "In △ABC, DE || BC. If AD = 1.5 cm, DB = 3 cm, and AE = 1 cm, then EC is:",
+          "options": ["1.5 cm", "2 cm", "3 cm", "4.5 cm"],
+          "correctIndex": 1,
+          "explanation": "By BPT: 1.5/3 = 1/EC → 1/2 = 1/EC → EC = 2 cm."
+        },
+        {
+          "id": "c10-ch6-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Diagonals AC and BD of a trapezium ABCD with AB || DC intersect each other at O. Using similarity criterion, show that OA/OC = OB/OD.",
+          "hint": "Prove △AOB ~ △COD using AA (vertically opposite + alternate interior angles).",
+          "steps": [
+            "In △AOB and △COD: ∠AOB = ∠COD (vertically opposite)",
+            "∠OAB = ∠OCD (alternate interior angles since AB || DC)",
+            "By AA, △AOB ~ △COD → OA/OC = OB/OD"
+          ],
+          "answer": "Proved OA/OC = OB/OD"
+        }
+      ]
+    },
+    {
+      "slug": "introduction-to-trigonometry",
+      "code": "CH. 08",
+      "unit": "Trigonometry",
+      "marks": "12 Marks",
+      "title": "Introduction to Trigonometry",
+      "desc": "Trigonometric ratios table (0°–90°), fundamental identities, and prove-that board questions.",
+      "pages": "15 Pages",
+      "points": [
+        "sin²θ + cos²θ = 1 | 1 + tan²θ = sec²θ | 1 + cot²θ = cosec²θ",
+        "sin θ = Perpendicular / Hypotenuse; tan θ = sin θ / cos θ",
+        "Standard angle values for 0°, 30°, 45°, 60°, 90°"
+      ],
+      "quickFormulas": [
+        "sin²θ + cos²θ = 1",
+        "sec²θ - tan²θ = 1",
+        "cosec²θ - cot²θ = 1",
+        "tan θ = sin θ / cos θ"
+      ],
+      "conceptSection": {
+        "heading": "1. Ratios & Standard Angle Table",
+        "badge": "CONCEPT",
+        "intro": "Trigonometry relates the angles of a right triangle to the ratios of its sides. Always remember: Perpendicular is the side OPPOSITE to the reference angle θ!",
+        "boxes": [
+          {
+            "title": "Pandit Badri Prasad Shortcut",
+            "tone": "success",
+            "items": [
+              "sin θ = P/H, cos θ = B/H, tan θ = P/B",
+              "Reciprocals: cosec θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ"
+            ]
+          },
+          {
+            "title": "Watch Out in Prove-That Sums",
+            "tone": "error",
+            "items": [
+              "Never cross-multiply across '=' in 'Prove LHS = RHS' questions — simplify LHS independently",
+              "When stuck on sec/tan/cosec/cot, convert everything to sin θ and cos θ"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Three Fundamental Identities & Angle Values",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Pythagorean Identities",
+        "calloutFormula": "sin²θ + cos²θ = 1  |  1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ",
+        "calloutNote": "Also remember: sec θ - tan θ = 1 / (sec θ + tan θ) and cosec θ - cot θ = 1 / (cosec θ + cot θ).",
+        "table": {
+          "headers": ["θ", "0°", "30°", "45°", "60°", "90°"],
+          "rows": [
+            ["sin θ", "0", "1/2", "1/√2", "√3/2", "1"],
+            ["cos θ", "1", "√3/2", "1/√2", "1/2", "0"],
+            ["tan θ", "0", "1/√3", "1", "√3", "Not defined"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c10-ch8-ex1",
+          "tag": "EXAMPLE 1 • BOARD CLASSIC",
+          "marks": "3 Marks",
+          "question": "If sin(A - B) = 1/2 and cos(A + B) = 1/2, 0° < A + B ≤ 90°, A > B, find A and B.",
+          "steps": [
+            "Step 1: sin(A - B) = 1/2 = sin 30° → A - B = 30°",
+            "Step 2: cos(A + B) = 1/2 = cos 60° → A + B = 60°",
+            "Step 3: Adding both: 2A = 90° → A = 45°, so B = 15°"
+          ],
+          "answer": "A = 45°, B = 15°",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch8-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "4 Marks",
+          "question": "Prove that: √[(1 + sin A) / (1 - sin A)] = sec A + tan A",
+          "hint": "Rationalise inside the square root by multiplying numerator & denominator by (1 + sin A).",
+          "steps": [
+            "LHS = √[(1 + sin A)² / (1 - sin²A)] = √[(1 + sin A)² / cos²A]",
+            "= (1 + sin A) / cos A = 1/cos A + sin A/cos A = sec A + tan A = RHS"
+          ],
+          "answer": "Proved LHS = RHS"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch8-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The value of 9 sec²A - 9 tan²A is:",
+          "options": ["1", "9", "8", "0"],
+          "correctIndex": 1,
+          "explanation": "9(sec²A - tan²A) = 9(1) = 9."
+        },
+        {
+          "id": "c10-ch8-p2",
+          "type": "mcq",
+          "difficulty": "Board Level",
+          "marks": "1 Mark",
+          "question": "If sin θ = a/b, then cos θ is equal to:",
+          "options": ["b/√(b²-a²)", "b/a", "√(b²-a²)/b", "a/√(b²-a²)"],
+          "correctIndex": 2,
+          "explanation": "cos θ = √(1 - sin²θ) = √(1 - a²/b²) = √(b² - a²) / b."
+        },
+        {
+          "id": "c10-ch8-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Prove that: (sec A + tan A)(1 - sin A) = cos A",
+          "hint": "Convert sec A = 1/cos A and tan A = sin A/cos A.",
+          "steps": [
+            "LHS = (1/cos A + sin A/cos A)(1 - sin A)",
+            "= [(1 + sin A)(1 - sin A)] / cos A = (1 - sin²A) / cos A = cos²A / cos A = cos A"
+          ],
+          "answer": "Proved LHS = RHS"
+        }
+      ]
+    },
+    {
+      "slug": "statistics-and-probability",
+      "code": "CH. 13",
+      "unit": "Statistics",
+      "marks": "11 Marks",
+      "title": "Statistics & Probability",
+      "desc": "Mean (Assumed Mean & Step Deviation), Median, Mode of grouped data, and card/dice probability.",
+      "pages": "14 Pages",
+      "points": [
+        "Empirical relation: 3 Median = Mode + 2 Mean",
+        "Mode = l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × h",
+        "P(E) + P(not E) = 1; 0 ≤ P(E) ≤ 1"
+      ],
+      "quickFormulas": [
+        "Mean x̄ = a + (Σfᵢdᵢ / Σfᵢ)",
+        "Mode = l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × h",
+        "Median = l + [(n/2 - cf) / f] × h",
+        "3 Median = Mode + 2 Mean"
+      ],
+      "conceptSection": {
+        "heading": "1. Grouped Data & Empirical Formula",
+        "badge": "CONCEPT",
+        "intro": "Chapter 13 & 14 carry 11 direct, high-scoring marks in Class 10 Boards. Always verify that class intervals are continuous (e.g., 10–20, 20–30) before computing Median or Mode!",
+        "boxes": [
+          {
+            "title": "Deck of 52 Cards Quick Breakdown",
+            "tone": "success",
+            "items": [
+              "26 Red (13 Hearts, 13 Diamonds) + 26 Black (13 Spades, 13 Clubs)",
+              "12 Face Cards (4 Kings, 4 Queens, 4 Jacks); 4 Aces (NOT face cards!)"
+            ]
+          },
+          {
+            "title": "Watch Out in Exams",
+            "tone": "error",
+            "items": [
+              "Probability of an event can NEVER be negative or > 1",
+              "In 'Less than' cumulative frequency tables, convert to normal class intervals first"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Central Tendency Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Empirical Relation (Guaranteed 1-Mark MCQ)",
+        "calloutFormula": "3 Median = Mode + 2 Mean",
+        "calloutNote": "Check units and round answers to 2 decimal places cleanly.",
+        "table": {
+          "headers": ["Measure", "Formula"],
+          "rows": [
+            ["Direct Mean", "x̄ = Σ(fᵢxᵢ) / Σfᵢ"],
+            ["Mode", "l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × h"],
+            ["Median", "l + [(n/2 - cf) / f] × h"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c10-ch13-ex1",
+          "tag": "EXAMPLE 1 • TWO DICE",
+          "marks": "3 Marks",
+          "question": "Two dice are thrown at the same time. Find the probability that the sum of the two numbers appearing on the top of the dice is 8.",
+          "steps": [
+            "Step 1: Total possible outcomes = 6 × 6 = 36",
+            "Step 2: Favourable outcomes for sum 8: (2,6), (3,5), (4,4), (5,3), (6,2) → 5 outcomes",
+            "Step 3: P(sum = 8) = 5/36"
+          ],
+          "answer": "5/36",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c10-ch13-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "2 Marks",
+          "question": "If the mean and median of a data are 12 and 15 respectively, find its mode.",
+          "hint": "Use 3 Median = Mode + 2 Mean.",
+          "steps": ["Mode = 3(15) - 2(12) = 45 - 24 = 21"],
+          "answer": "21"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c10-ch13-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Which of the following CANNOT be the probability of an event?",
+          "options": ["2/3", "15%", "0.7", "-1.5"],
+          "correctIndex": 3,
+          "explanation": "Probability always lies between 0 and 1 inclusive; it cannot be negative."
+        },
+        {
+          "id": "c10-ch13-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: (i) a king of red colour (ii) a face card.",
+          "hint": "There are 2 red kings and 12 face cards in 52 cards.",
+          "steps": [
+            "(i) P(red king) = 2/52 = 1/26",
+            "(ii) P(face card) = 12/52 = 3/13"
+          ],
+          "answer": "(i) 1/26, (ii) 3/13"
+        }
+      ]
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "c10-pyq-2025",
+      "code": "2025 • SET 1-3",
+      "unit": "Standard Maths (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 10 Board Paper 2025",
+      "desc": "All India & Delhi sets with official CBSE Marking Scheme and topper answer excerpts.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "Includes Sets 1, 2, 3 (Delhi & Outside Delhi)",
+        "Official CBSE step-marking breakdown for 2M, 3M, 5M & Case Studies",
+        "High focus on Quadratic Equations, BPT, Trigonometry & Surface Areas"
+      ]
+    },
+    {
+      "id": "c10-pyq-2024",
+      "code": "2024 • SET 1-3",
+      "unit": "Standard Maths (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 10 Board Paper 2024",
+      "desc": "Complete 2024 Board question paper with step-by-step solutions and case studies.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "All 38 questions solved with clear board presentation steps",
+        "Includes all 3 Case-Study questions from Section E"
+      ]
+    },
+    {
+      "id": "c10-pyq-2024-basic",
+      "code": "2024 • BASIC",
+      "unit": "Basic Maths (241)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 10 Basic Maths 2024",
+      "desc": "Official Basic Mathematics board paper with NCERT-focused marking scheme.",
+      "pages": "Set 1 + Key",
+      "points": [
+        "Designed specifically for Basic Maths (Code 241) students",
+        "Direct NCERT exercise & example aligned questions"
+      ]
+    },
+    {
+      "id": "c10-pyq-2023",
+      "code": "2023 • SET 1-3",
+      "unit": "Standard Maths (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 10 Board Paper 2023",
+      "desc": "Delhi & Outside Delhi board papers with detailed trigonometry and triangle proofs.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "Detailed proofs for Triangles & Circles theorems",
+        "Step-marking scheme included"
+      ]
+    },
+    {
+      "id": "c10-pyq-2022",
+      "code": "2022 • TERM 2",
+      "unit": "Standard Maths (041)",
+      "marks": "40 Marks",
+      "title": "CBSE Class 10 Term 2 Paper 2022",
+      "desc": "Subjective Term 2 paper covering Quadratic Equations, AP, Circles, and Heights & Distances.",
+      "pages": "With Solutions",
+      "points": [
+        "14 purely subjective questions — great for writing practice"
+      ]
+    },
+    {
+      "id": "c10-pyq-2020",
+      "code": "2020 • SET 1-3",
+      "unit": "Standard Maths (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 10 Board Paper 2020",
+      "desc": "Pre-pandemic full-length board paper great for tough 4-mark practice.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "Contains classic high-difficulty board riders for 95+ aspirants"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "c10-mod-1",
+      "code": "SAMPLE 2025-26",
+      "unit": "Official Pattern",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "CBSE 2026 Board Model Paper 1",
+      "desc": "Section A (20 MCQs), B (5×2M), C (6×3M), D (4×5M), E (3 Case Studies) with full solutions.",
+      "pages": "PDF + Marking Key",
+      "points": [
+        "Section A: 18 MCQs + 2 Assertion-Reason questions (1 mark each)",
+        "Section B & C: 5 Very Short Answer (2 marks) + 6 Short Answer (3 marks)",
+        "Section D & E: 4 Long Answer (5 marks) + 3 Case-Study Questions (4 marks each)"
+      ]
+    },
+    {
+      "id": "c10-mod-2",
+      "code": "SAMPLE 2025-26",
+      "unit": "Basic Maths (241)",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 10 Basic Maths Model Paper",
+      "desc": "Designed for Basic Maths (241) students following latest CBSE competency weightage.",
+      "pages": "PDF + Marking Key",
+      "points": [
+        "50% competency-based + 50% direct NCERT concept questions",
+        "Complete worked solution key"
+      ]
+    },
+    {
+      "id": "c10-mod-3",
+      "code": "HIGH WEIGHTAGE",
+      "unit": "Pre-Board",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Pre-Board Full Syllabus Mock 2",
+      "desc": "Curated from frequently repeated CBSE board PYQ patterns from 2018–2025.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Handpicked by Shivam Barik from 8 years of board trends",
+        "Includes step-marking tips to avoid silly mistakes"
+      ]
+    }
+  ]
+}

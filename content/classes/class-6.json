@@ -1,0 +1,855 @@
+{
+  "classId": "6",
+  "badge": "Middle School",
+  "isBoard": false,
+  "subtitle": "12 NCERT Chapters • Term 1 & 2 Papers • 6 Model Test Papers",
+  "formulaSheet": {
+    "title": "Class 6 Complete Formula Sheet",
+    "eyebrow": "QUICK REVISION • ALL CHAPTERS",
+    "summary": "Core number system rules, perimeter & area formulas, fraction operations, and ratio basics condensed for quick revision.",
+    "points": [
+      "1 Lakh = 100 Thousands (1,00,000); 1 Crore = 10 Millions (1,00,00,000)",
+      "Perimeter of Rectangle = 2 × (l + b) | Area = l × b",
+      "Perimeter of Square = 4 × side | Area = side × side",
+      "Proportion check: a : b = c : d iff a × d = b × c"
+    ]
+  },
+  "notes": [
+    {
+      "slug": "knowing-our-numbers",
+      "code": "CH. 01",
+      "unit": "Number System",
+      "marks": "10 Marks",
+      "title": "Knowing Our Numbers",
+      "desc": "Place value, Indian & International systems, estimation, and Roman numerals with solved exercises.",
+      "pages": "10 Pages",
+      "points": [
+        "1 Lakh = 100 Thousands; 1 Crore = 10 Millions",
+        "Round off to nearest tens, hundreds, thousands",
+        "BODMAS order of operations in brackets"
+      ],
+      "quickFormulas": [
+        "1 Lakh = 1,00,000 = 100 Thousands",
+        "1 Crore = 1,00,00,000 = 10 Million",
+        "1 km = 1000 m = 1,00,000 cm",
+        "Roman: I=1, V=5, X=10, L=50, C=100, D=500, M=1000"
+      ],
+      "conceptSection": {
+        "heading": "1. Indian & International Place Value Systems",
+        "badge": "CONCEPT",
+        "intro": "Large numbers are grouped using commas to read them easily. The Indian system groups 3 digits from the right and then 2 digits each, whereas the International system groups every 3 digits.",
+        "boxes": [
+          {
+            "title": "Indian System Comma Placement",
+            "tone": "success",
+            "items": [
+              "5,08,01,592 → Five crore eight lakh one thousand five hundred ninety-two",
+              "Periods: Ones (3), Thousands (2), Lakhs (2), Crores (2)",
+              "1 Crore = 100 Lakhs = 10,000 Thousands"
+            ]
+          },
+          {
+            "title": "Common Mistakes to Avoid",
+            "tone": "error",
+            "items": [
+              "Do not mix Lakh with Million (1 Million = 10 Lakhs)",
+              "In Roman numerals, V, L, D are never repeated or subtracted",
+              "I can be subtracted only from V and X; X only from L, M, C"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Estimation & Unit Conversions",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Rounding Off Rule (Nearest 10, 100, 1000)",
+        "calloutFormula": "Look at the digit to the right: < 5 → round down | ≥ 5 → round up",
+        "calloutNote": "For quick product/sum estimation, round each number to its greatest place value first.",
+        "table": {
+          "headers": ["Unit Type", "Conversion Formula", "Exam Application"],
+          "rows": [
+            ["Length", "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm", "Road distance and cloth word problems"],
+            ["Mass", "1 kg = 1000 g; 1 g = 1000 mg", "Medicine tablet & grain sack weight sums"],
+            ["Capacity", "1 litre = 1000 ml", "Vessel filling & distribution questions"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c6-ch1-ex1",
+          "tag": "EXAMPLE 1 • PLACE VALUE",
+          "marks": "2 Marks",
+          "question": "Insert commas suitably and write 78921092 in both Indian and International systems.",
+          "steps": [
+            "Step 1 (Indian): Group 3 digits from right, then 2s → 7,89,21,092",
+            "Step 2 (Indian Name): Seven crore eighty-nine lakh twenty-one thousand ninety-two",
+            "Step 3 (International): Group 3 digits from right → 78,921,092"
+          ],
+          "answer": "78,921,092 = Seventy-eight million nine hundred twenty-one thousand ninety-two",
+          "defaultOpen": true
+        },
+        {
+          "id": "c6-ch1-ex2",
+          "tag": "EXAMPLE 2 • WORD PROBLEM",
+          "marks": "3 Marks",
+          "question": "A vessel has 4 litres and 500 ml of curd. In how many glasses, each of 25 ml capacity, can it be filled?",
+          "steps": [
+            "Step 1: Convert total curd into ml → 4 × 1000 + 500 = 4500 ml",
+            "Step 2: Capacity of 1 glass = 25 ml",
+            "Step 3: Number of glasses = 4500 ÷ 25 = 180"
+          ],
+          "answer": "180 glasses can be filled.",
+          "defaultOpen": false
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c6-ch1-pyq1",
+          "yearTag": "CBSE SCHOOL EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Find the difference between the greatest and the least 5-digit number that can be written using the digits 6, 2, 7, 4, 3 each only once.",
+          "hint": "Greatest = 76432, Least = 23467 → Subtract them.",
+          "steps": [
+            "Greatest 5-digit number = 76432",
+            "Least 5-digit number = 23467",
+            "Difference = 76432 - 23467 = 52965"
+          ],
+          "answer": "52,965"
+        },
+        {
+          "id": "c6-ch1-pyq2",
+          "yearTag": "CBSE TERM 1 • 2023",
+          "marks": "2 Marks",
+          "question": "Estimate the product 578 × 161 using the general rule (nearest hundreds).",
+          "hint": "578 rounds to 600 and 161 rounds to 200.",
+          "steps": [
+            "578 rounded to nearest hundred = 600",
+            "161 rounded to nearest hundred = 200",
+            "Estimated product = 600 × 200 = 1,20,000"
+          ],
+          "answer": "1,20,000"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c6-ch1-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "How many thousands make 1 lakh?",
+          "options": ["10", "100", "1000", "10000"],
+          "correctIndex": 1,
+          "explanation": "1 lakh = 1,00,000 = 100 × 1,000. Therefore, 100 thousands make 1 lakh."
+        },
+        {
+          "id": "c6-ch1-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "Which of the following Roman numerals is meaningless?",
+          "options": ["XC", "LXX", "VX", "XL"],
+          "correctIndex": 2,
+          "explanation": "V (5) is never subtracted from another numeral, so VX is invalid."
+        },
+        {
+          "id": "c6-ch1-p3",
+          "type": "mcq",
+          "difficulty": "Board Level",
+          "marks": "1 Mark",
+          "question": "What is 69,482 rounded off to the nearest thousand?",
+          "options": ["69,000", "70,000", "69,500", "68,000"],
+          "correctIndex": 0,
+          "explanation": "The hundreds digit is 4 (< 5), so we round down to 69,000."
+        },
+        {
+          "id": "c6-ch1-p4",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "A student multiplied 7236 by 65 instead of multiplying by 56. By how much was his answer greater than the correct answer?",
+          "hint": "Use distributive property: 7236 × (65 - 56) = 7236 × 9.",
+          "steps": [
+            "Difference in multipliers = 65 - 56 = 9",
+            "Required difference = 7236 × 9",
+            "7236 × 9 = 65,124"
+          ],
+          "answer": "65,124 greater"
+        }
+      ]
+    },
+    {
+      "slug": "basic-geometrical-ideas",
+      "code": "CH. 04",
+      "unit": "Geometry",
+      "marks": "8 Marks",
+      "title": "Basic Geometrical Ideas",
+      "desc": "Points, line segments, rays, intersecting and parallel lines, polygons, and circles explained visually.",
+      "pages": "9 Pages",
+      "points": [
+        "A line extends endlessly in both directions; a ray has one endpoint",
+        "Simple closed curves made of line segments are polygons",
+        "Chord, diameter, sector, and segment of a circle"
+      ],
+      "quickFormulas": [
+        "Line Segment: 2 endpoints (fixed length)",
+        "Ray: 1 endpoint, extends endlessly one way",
+        "Diameter = 2 × Radius (longest chord)",
+        "Polygon: closed curve of ≥ 3 line segments"
+      ],
+      "conceptSection": {
+        "heading": "1. Points, Lines, Rays & Curves",
+        "badge": "CONCEPT",
+        "intro": "Geometry begins with a point (exact location), line segment (shortest distance between two points), line (infinite in both directions), and ray (starts at a fixed point and goes endlessly in one direction).",
+        "boxes": [
+          {
+            "title": "Key Definitions",
+            "tone": "success",
+            "items": [
+              "Intersecting lines meet at exactly one common point",
+              "Parallel lines never meet even when extended infinitely",
+              "A polygon has sides, vertices, and diagonals"
+            ]
+          },
+          {
+            "title": "Watch Out in Diagrams",
+            "tone": "error",
+            "items": [
+              "Ray AB ≠ Ray BA (direction matters!)",
+              "A circle is NOT a polygon because it has no line segments",
+              "Every diameter is a chord, but not every chord is a diameter"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Parts of a Circle & Angles",
+        "badge": "CORE GEOMETRY",
+        "calloutTitle": "Sector vs Segment of a Circle",
+        "calloutFormula": "Sector = region bounded by 2 radii + arc | Segment = region bounded by chord + arc",
+        "calloutNote": "Always shade carefully and label centre O in school exam diagrams.",
+        "table": {
+          "headers": ["Part", "Boundary", "Key Property"],
+          "rows": [
+            ["Radius (r)", "Centre to any point on circle", "All radii of a circle are equal"],
+            ["Chord", "Any two points on circle", "Diameter is the longest chord"],
+            ["Circumference", "Outer boundary of circle", "Full distance around the circle"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c6-ch4-ex1",
+          "tag": "EXAMPLE 1 • CIRCLE PARTS",
+          "marks": "2 Marks",
+          "question": "If the radius of a circle is 6.5 cm, find the length of its longest chord.",
+          "steps": [
+            "Step 1: The longest chord of a circle is its diameter.",
+            "Step 2: Diameter = 2 × radius = 2 × 6.5 cm"
+          ],
+          "answer": "13 cm",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c6-ch4-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "State whether true or false: (a) Two diameters of a circle will necessarily intersect. (b) The centre of a circle is always in its interior.",
+          "hint": "Every diameter passes through the centre.",
+          "steps": [
+            "(a) True — all diameters pass through the common centre.",
+            "(b) True — the centre lies strictly inside the circle."
+          ],
+          "answer": "Both (a) and (b) are True."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c6-ch4-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "How many lines can pass through two given distinct points?",
+          "options": ["Zero", "One and only one", "Two", "Infinitely many"],
+          "correctIndex": 1,
+          "explanation": "Through two distinct points, one and only one straight line can be drawn."
+        },
+        {
+          "id": "c6-ch4-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "The minimum number of line segments required to form a closed polygon is:",
+          "options": ["2", "3", "4", "5"],
+          "correctIndex": 1,
+          "explanation": "A triangle (3 line segments) is the polygon with the fewest sides."
+        },
+        {
+          "id": "c6-ch4-p3",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "In a quadrilateral PQRS, name the two diagonals and two pairs of opposite angles.",
+          "hint": "Diagonals join non-adjacent vertices.",
+          "steps": [
+            "Diagonals: PR and QS",
+            "Opposite angles: (∠P, ∠R) and (∠Q, ∠S)"
+          ],
+          "answer": "Diagonals PR, QS; Opposite angles (∠P, ∠R) and (∠Q, ∠S)"
+        }
+      ]
+    },
+    {
+      "slug": "fractions-and-decimals",
+      "code": "CH. 07",
+      "unit": "Arithmetic",
+      "marks": "12 Marks",
+      "title": "Fractions & Decimals",
+      "desc": "Proper, improper, and mixed fractions, number line representation, and equivalent fractions.",
+      "pages": "14 Pages",
+      "points": [
+        "Equivalent fractions maintain value when multiplied/divided by same non-zero number",
+        "Like fractions share the same denominator for direct addition",
+        "Convert fractions to simplest form using HCF"
+      ],
+      "quickFormulas": [
+        "Proper fraction: Numerator < Denominator (< 1)",
+        "Improper → Mixed: Quotient (Remainder / Divisor)",
+        "0.1 = 1/10, 0.01 = 1/100, 0.001 = 1/1000"
+      ],
+      "conceptSection": {
+        "heading": "1. Types of Fractions & Simplest Form",
+        "badge": "CONCEPT",
+        "intro": "A fraction represents part of a whole. Converting unlike fractions to like fractions using LCM of denominators allows quick addition, subtraction, and comparison.",
+        "boxes": [
+          {
+            "title": "Fraction Rules",
+            "tone": "success",
+            "items": [
+              "Proper fraction has value less than 1 (e.g., 3/5)",
+              "Mixed fraction = Whole number + Proper fraction (e.g., 2 1/4 = 9/4)",
+              "Divide both numerator and denominator by their HCF for simplest form"
+            ]
+          },
+          {
+            "title": "Watch Out in Exams",
+            "tone": "error",
+            "items": [
+              "Never add denominators directly: 1/2 + 1/3 ≠ 2/5",
+              "Align decimal points vertically before adding or subtracting decimals"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Comparing Fractions & Decimals",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Cross-Multiplication Comparison",
+        "calloutFormula": "a/b > c/d  iff  a × d > b × c",
+        "calloutNote": "Fastest method in MCQs to compare two fractions without finding LCM.",
+        "table": {
+          "headers": ["Decimal Place", "Fraction Value", "Example"],
+          "rows": [
+            ["Tenths", "1/10 = 0.1", "3/10 = 0.3"],
+            ["Hundredths", "1/100 = 0.01", "25 paise = ₹0.25"],
+            ["Thousandths", "1/1000 = 0.001", "5 g = 0.005 kg"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c6-ch7-ex1",
+          "tag": "EXAMPLE 1 • ADDITION",
+          "marks": "2 Marks",
+          "question": "Solve: 2/3 + 3/4 + 1/2",
+          "steps": [
+            "Step 1: LCM of 3, 4, 2 is 12",
+            "Step 2: Convert to like fractions: 8/12 + 9/12 + 6/12",
+            "Step 3: Add numerators: (8 + 9 + 6)/12 = 23/12"
+          ],
+          "answer": "23/12 = 1 11/12",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c6-ch7-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Naina was given 1 1/2 piece of cake and Najma was given 1 1/3 piece of cake. Find the total amount of cake given to both.",
+          "hint": "Convert mixed fractions to improper fractions: 3/2 + 4/3.",
+          "steps": [
+            "3/2 + 4/3 = 9/6 + 8/6 = 17/6",
+            "Convert to mixed: 2 5/6"
+          ],
+          "answer": "2 5/6 pieces of cake"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c6-ch7-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Which of the following fractions is equivalent to 3/5?",
+          "options": ["6/15", "9/15", "12/25", "15/20"],
+          "correctIndex": 1,
+          "explanation": "Multiplying numerator and denominator of 3/5 by 3 gives 9/15."
+        },
+        {
+          "id": "c6-ch7-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "Express 3 km 5 m in km using decimals:",
+          "options": ["3.5 km", "3.05 km", "3.005 km", "30.5 km"],
+          "correctIndex": 2,
+          "explanation": "1 m = 1/1000 km = 0.001 km, so 3 km + 5/1000 km = 3.005 km."
+        },
+        {
+          "id": "c6-ch7-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Subtract 18.25 m from 20.75 m and write the result in centimetres as well.",
+          "hint": "Subtract vertically, then multiply by 100 for cm.",
+          "steps": [
+            "20.75 - 18.25 = 2.50 m",
+            "In cm: 2.50 × 100 = 250 cm"
+          ],
+          "answer": "2.5 m or 250 cm"
+        }
+      ]
+    },
+    {
+      "slug": "mensuration",
+      "code": "CH. 10",
+      "unit": "Mensuration",
+      "marks": "10 Marks",
+      "title": "Mensuration",
+      "desc": "Perimeter and area of rectangles, squares, and regular polygons with real-world word problems.",
+      "pages": "11 Pages",
+      "points": [
+        "Perimeter of rectangle = 2 × (length + breadth)",
+        "Perimeter of square = 4 × side; Area = side × side",
+        "1 sq. m = 10,000 sq. cm"
+      ],
+      "quickFormulas": [
+        "Perimeter of Rectangle = 2(l + b)",
+        "Area of Rectangle = l × b",
+        "Perimeter of Square = 4 × a | Area = a²",
+        "Perimeter of Regular n-gon = n × side"
+      ],
+      "conceptSection": {
+        "heading": "1. Perimeter vs Area",
+        "badge": "CONCEPT",
+        "intro": "Perimeter is the total boundary length around a closed figure (used for fencing, frames). Area is the surface enclosed inside the figure (used for tiling, painting, carpeting).",
+        "boxes": [
+          {
+            "title": "When to Use Which",
+            "tone": "success",
+            "items": [
+              "Fencing a park or running around a track → Perimeter (units: m, cm)",
+              "Flooring tiles or sowing grass → Area (units: sq. m, sq. cm)"
+            ]
+          },
+          {
+            "title": "Common Exam Traps",
+            "tone": "error",
+            "items": [
+              "Check units! Convert metres and centimetres to the same unit first",
+              "Never forget 'sq. units' for area answers"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Standard Perimeter & Area Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Core Mensuration Identities",
+        "calloutFormula": "Rectangle: P = 2(l + b), A = l × b  |  Square: P = 4s, A = s²",
+        "calloutNote": "If area and one side of a rectangle are given, Breadth = Area ÷ Length.",
+        "table": {
+          "headers": ["Shape", "Perimeter", "Area"],
+          "rows": [
+            ["Rectangle", "2 × (l + b)", "l × b"],
+            ["Square", "4 × side", "side × side"],
+            ["Equilateral Triangle", "3 × side", "— (Class 6 uses perimeter only)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c6-ch10-ex1",
+          "tag": "EXAMPLE 1 • TILING PROBLEM",
+          "marks": "3 Marks",
+          "question": "How many tiles whose length and breadth are 12 cm and 5 cm respectively will be needed to fit in a rectangular region of length 100 cm and breadth 144 cm?",
+          "steps": [
+            "Step 1: Area of region = 100 × 144 = 14,400 sq. cm",
+            "Step 2: Area of 1 tile = 12 × 5 = 60 sq. cm",
+            "Step 3: Number of tiles = 14,400 ÷ 60 = 240"
+          ],
+          "answer": "240 tiles",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c6-ch10-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Find the cost of fencing a rectangular park of length 175 m and breadth 125 m at the rate of ₹12 per metre.",
+          "hint": "Fencing uses Perimeter = 2(l + b).",
+          "steps": [
+            "Perimeter = 2 × (175 + 125) = 2 × 300 = 600 m",
+            "Cost = 600 × 12 = ₹7,200"
+          ],
+          "answer": "₹7,200"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c6-ch10-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The perimeter of a regular pentagon of side 8 cm is:",
+          "options": ["32 cm", "40 cm", "48 cm", "64 cm"],
+          "correctIndex": 1,
+          "explanation": "A regular pentagon has 5 equal sides, so Perimeter = 5 × 8 = 40 cm."
+        },
+        {
+          "id": "c6-ch10-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "If the side of a square is doubled, its area becomes:",
+          "options": ["2 times", "3 times", "4 times", "8 times"],
+          "correctIndex": 2,
+          "explanation": "New area = (2s) × (2s) = 4s², which is 4 times the original area."
+        },
+        {
+          "id": "c6-ch10-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Bob wants to cover the floor of a room 3 m wide and 4 m long by squared tiles. If each square tile is of side 0.5 m, find the number of tiles required.",
+          "hint": "Number of tiles = Room Area ÷ Area of 1 tile.",
+          "steps": [
+            "Area of room = 3 × 4 = 12 sq. m",
+            "Area of 1 tile = 0.5 × 0.5 = 0.25 sq. m",
+            "Number of tiles = 12 ÷ 0.25 = 48"
+          ],
+          "answer": "48 tiles"
+        }
+      ]
+    },
+    {
+      "slug": "algebra-foundations",
+      "code": "CH. 11",
+      "unit": "Algebra",
+      "marks": "8 Marks",
+      "title": "Algebra Foundations",
+      "desc": "Matchstick patterns, variables, algebraic expressions, and simple linear equations.",
+      "pages": "8 Pages",
+      "points": [
+        "Variables represent unknown numbers using letters like x, y, n",
+        "Equation has an equality (=) sign balancing LHS and RHS",
+        "Trial and error method to solve simple equations"
+      ],
+      "quickFormulas": [
+        "Variable: value is not fixed (x, y, n)",
+        "Expression: 2n + 1 (no '=' sign)",
+        "Equation: LHS = RHS (has '=' sign)"
+      ],
+      "conceptSection": {
+        "heading": "1. Variables, Expressions & Equations",
+        "badge": "CONCEPT",
+        "intro": "Algebra uses letters (variables) to express general rules and patterns cleanly.",
+        "boxes": [
+          {
+            "title": "Translating Words to Algebra",
+            "tone": "success",
+            "items": [
+              "5 added to y → y + 5",
+              "7 subtracted from p → p - 7",
+              "3 times x minus 2 → 3x - 2"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "\"x subtracted from 10\" is 10 - x, NOT x - 10",
+              "2x + 3 is an expression; 2x + 3 = 11 is an equation"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. General Rules Using Variables",
+        "badge": "RULES",
+        "calloutTitle": "Matchstick Pattern Rule",
+        "calloutFormula": "Letter L = 2n | Letter C = 3n | Letter F = 4n (where n = number of letters)",
+        "calloutNote": "Commutative property in algebra: a + b = b + a and a × b = b × a.",
+        "table": {
+          "headers": ["Statement", "Algebraic Form", "Type"],
+          "rows": [
+            ["Perimeter of square of side l", "4l", "Formula"],
+            ["Age of Sarita 5 years hence if present age is y", "y + 5", "Expression"],
+            ["Twice a number equals 14", "2x = 14", "Equation"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c6-ch11-ex1",
+          "tag": "EXAMPLE 1 • EQUATION",
+          "marks": "2 Marks",
+          "question": "Check whether x = 4 is a solution of the equation 3x - 2 = 10.",
+          "steps": [
+            "Step 1: Substitute x = 4 into LHS = 3(4) - 2",
+            "Step 2: 12 - 2 = 10 = RHS"
+          ],
+          "answer": "Yes, x = 4 is a solution.",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c6-ch11-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "2 Marks",
+          "question": "If Sarita's present age is y years, write expressions for: (a) Her grandfather's age who is 6 times her age. (b) Her father's age who is 5 years more than 3 times her age.",
+          "hint": "6 times y = 6y; 5 more than 3y = 3y + 5.",
+          "steps": ["(a) 6y years", "(b) (3y + 5) years"],
+          "answer": "(a) 6y, (b) 3y + 5"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c6-ch11-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Which of the following is an equation with a variable?",
+          "options": ["2x + 5", "4 + 3 = 7", "3x - 1 = 8", "5y > 10"],
+          "correctIndex": 2,
+          "explanation": "An equation must contain both an equality (=) sign and a variable, which 3x - 1 = 8 satisfies."
+        },
+        {
+          "id": "c6-ch11-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "Find the solution of x + 7 = 15 by inspection / trial.",
+          "hint": "What added to 7 gives 15?",
+          "steps": ["Try x = 8: LHS = 8 + 7 = 15 = RHS"],
+          "answer": "x = 8"
+        }
+      ]
+    },
+    {
+      "slug": "ratio-and-proportion",
+      "code": "CH. 12",
+      "unit": "Commercial",
+      "marks": "8 Marks",
+      "title": "Ratio and Proportion",
+      "desc": "Comparing quantities using ratios, equivalent ratios, unitary method, and proportion checks.",
+      "pages": "10 Pages",
+      "points": [
+        "Ratio requires both quantities in the same unit",
+        "Four numbers a, b, c, d are in proportion if a:b = c:d",
+        "Unitary method: find value of 1 unit first, then multiply"
+      ],
+      "quickFormulas": [
+        "Ratio of a to b = a / b = a : b (same units!)",
+        "Proportion a : b :: c : d → ad = bc",
+        "Unitary Method: 1 unit = Total ÷ n"
+      ],
+      "conceptSection": {
+        "heading": "1. Ratio, Proportion & Unitary Method",
+        "badge": "CONCEPT",
+        "intro": "A ratio compares two quantities of the same kind by division. When two ratios are equal, the four numbers are said to be in proportion.",
+        "boxes": [
+          {
+            "title": "Essential Checklist",
+            "tone": "success",
+            "items": [
+              "Always convert units first (e.g., ₹2 to 50 paise = 200 : 50 = 4 : 1)",
+              "Ratio has no unit of its own",
+              "Product of extremes = Product of means (a × d = b × c)"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Order matters: ratio of boys to girls ≠ girls to boys",
+              "Do not simplify before making units identical"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Proportion & Unitary Rule",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Extremes & Means Property",
+        "calloutFormula": "a : b :: c : d   ⟺   a × d = b × c",
+        "calloutNote": "In 15 : 45 :: 40 : 120, extremes are 15 and 120; means are 45 and 40.",
+        "table": {
+          "headers": ["Method", "Steps", "When to Use"],
+          "rows": [
+            ["Simplest Ratio", "Convert units → Divide by HCF", "Comparing lengths, money, weights"],
+            ["Unitary Method", "Find cost of 1 item → Multiply by required items", "Shopping, travel speed, wages"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c6-ch12-ex1",
+          "tag": "EXAMPLE 1 • UNITARY METHOD",
+          "marks": "3 Marks",
+          "question": "If the cost of 7 m of cloth is ₹1470, find the cost of 5 m of cloth.",
+          "steps": [
+            "Step 1: Cost of 7 m cloth = ₹1470",
+            "Step 2: Cost of 1 m cloth = 1470 ÷ 7 = ₹210",
+            "Step 3: Cost of 5 m cloth = 210 × 5 = ₹1050"
+          ],
+          "answer": "₹1050",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c6-ch12-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Divide ₹60 in the ratio 1 : 2 between Kriti and Kiran.",
+          "hint": "Total parts = 1 + 2 = 3.",
+          "steps": [
+            "Total parts = 1 + 2 = 3",
+            "Kriti's share = (1/3) × 60 = ₹20",
+            "Kiran's share = (2/3) × 60 = ₹40"
+          ],
+          "answer": "Kriti gets ₹20, Kiran gets ₹40."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c6-ch12-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The ratio of 30 minutes to 1.5 hours is:",
+          "options": ["20 : 1", "1 : 3", "1 : 5", "3 : 1"],
+          "correctIndex": 1,
+          "explanation": "1.5 hours = 90 minutes. Ratio = 30 : 90 = 1 : 3."
+        },
+        {
+          "id": "c6-ch12-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "Determine if 15, 45, 40, 120 are in proportion.",
+          "hint": "Check if Product of extremes = Product of means.",
+          "steps": [
+            "Product of extremes = 15 × 120 = 1800",
+            "Product of means = 45 × 40 = 1800",
+            "Since both are equal, they are in proportion."
+          ],
+          "answer": "Yes, they are in proportion."
+        }
+      ]
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "c6-pyq-2025-t2",
+      "code": "2025 • TERM 2",
+      "unit": "Annual Exam",
+      "marks": "80 Marks",
+      "title": "CBSE Class 6 Annual Paper 2025",
+      "desc": "Complete 3-hour school annual exam paper covering Fractions, Mensuration, and Algebra.",
+      "pages": "Set A + Key",
+      "points": [
+        "Section A: 20 Objective MCQs & Assertion-Reason (1 mark each)",
+        "Section B & C: Fractions, Decimals, Ratio & Mensuration short answers",
+        "Section D & E: 5-mark Geometry/Mensuration problems & Case Studies"
+      ]
+    },
+    {
+      "id": "c6-pyq-2024-t2",
+      "code": "2024 • TERM 2",
+      "unit": "Annual Exam",
+      "marks": "80 Marks",
+      "title": "CBSE Class 6 Annual Paper 2024",
+      "desc": "Solved question paper with step-marking guidelines for parents and students.",
+      "pages": "Set B + Key",
+      "points": [
+        "Includes full CBSE step-marking breakdown for word problems",
+        "High weightage on Ratio & Proportion and Perimeter/Area",
+        "Ready-to-print revision key included"
+      ]
+    },
+    {
+      "id": "c6-pyq-2024-t1",
+      "code": "2024 • TERM 1",
+      "unit": "Half-Yearly",
+      "marks": "80 Marks",
+      "title": "CBSE Class 6 Half-Yearly 2024",
+      "desc": "Chapters 1 to 6 assessment paper with MCQ, short-answer, and case-study sections.",
+      "pages": "With Solutions",
+      "points": [
+        "Covers Knowing Our Numbers, Whole Numbers, Playing with Numbers, Basic Geometry, Integers",
+        "2 Case-Study questions based on Indian place value & geometry",
+        "Complete solution steps provided"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "c6-mod-1",
+      "code": "MODEL 01",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 6 Full Syllabus Mock 1",
+      "desc": "Balanced practice paper following NCERT 2025–26 blueprint with 20 MCQs and word problems.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Time: 3 Hours | Maximum Marks: 80",
+        "Covers all 12 NCERT chapters per 2025–26 weightage",
+        "Includes step-by-step teacher marking hints"
+      ]
+    },
+    {
+      "id": "c6-mod-2",
+      "code": "MODEL 02",
+      "unit": "Mensuration + Algebra",
+      "marks": "40 Marks • 90 Mins",
+      "title": "Term 2 Focused Unit Test",
+      "desc": "Timed unit test targeting high-scoring geometry, mensuration, and ratio questions.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Ideal for 90-minute weekend self-assessment",
+        "Focuses on Mensuration tiling problems, Ratio & Algebra",
+        "Includes common error warnings"
+      ]
+    },
+    {
+      "id": "c6-mod-3",
+      "code": "MODEL 03",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 6 Full Syllabus Mock 2",
+      "desc": "Competency-based questions with visual geometry diagrams and step-by-step answers.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Competency & real-life word problems across Number System & Geometry",
+        "Full answer key with step marks",
+        "Zero login required — print & practice"
+      ]
+    }
+  ]
+}

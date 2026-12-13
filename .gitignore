@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Original reference HTML exports
+stitch_cbse_maths_hub/
+stitch_cbse_maths_hub (1)/

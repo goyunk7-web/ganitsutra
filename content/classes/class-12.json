@@ -1,0 +1,803 @@
+{
+  "classId": "12",
+  "badge": "CBSE Board Exam",
+  "isBoard": true,
+  "subtitle": "13 NCERT Chapters • Core & Applied Maths • 10 Years PYQs • 10 Model Test Papers",
+  "formulaSheet": {
+    "title": "Class 12 Complete Formula Sheet",
+    "eyebrow": "QUICK REVISION • ALL CHAPTERS",
+    "summary": "Matrices & determinants, differentiation rules, King's property & standard integrals, linear DEs, vectors & 3D shortest distance, and Bayes' Theorem.",
+    "points": [
+      "A⁻¹ = adj(A) / |A| (|A| ≠ 0) | |adj(A)| = |A|ⁿ⁻¹",
+      "∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx | ∫ eˣ[f(x) + f'(x)] dx = eˣf(x) + C",
+      "Linear DE dy/dx + Py = Q → IF = e^(∫P dx); y·IF = ∫ Q·IF dx + C",
+      "Shortest Distance: d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|"
+    ]
+  },
+  "notes": [
+    {
+      "slug": "matrices-and-determinants",
+      "code": "CH. 03-04",
+      "unit": "Algebra",
+      "marks": "10 Marks",
+      "title": "Matrices & Determinants",
+      "desc": "Matrix multiplication, transpose, adjoint, inverse A⁻¹, and solving linear systems AX = B.",
+      "pages": "16 Pages",
+      "points": [
+        "A⁻¹ = adj(A) / |A| provided |A| ≠ 0 (non-singular)",
+        "A(adj A) = (adj A)A = |A|I; |adj A| = |A|ⁿ⁻¹",
+        "Consistent system: X = A⁻¹B"
+      ],
+      "quickFormulas": [
+        "A⁻¹ = adj(A) / |A| (|A| ≠ 0)",
+        "|kA| = kⁿ|A| (n × n matrix)",
+        "|adj A| = |A|ⁿ⁻¹",
+        "(AB)⁻¹ = B⁻¹A⁻¹ | (AB)' = B'A'"
+      ],
+      "conceptSection": {
+        "heading": "1. Symmetric, Skew-Symmetric & Matrix Inverse",
+        "badge": "CONCEPT",
+        "intro": "Matrices & Determinants carry 10 assured marks in Class 12 Boards, including one 5-mark Matrix Method (AX = B) question.",
+        "boxes": [
+          {
+            "title": "Key Matrix Properties",
+            "tone": "success",
+            "items": [
+              "Every square matrix A = ½(A + A') + ½(A - A') (Symmetric + Skew-Symmetric)",
+              "Diagonal elements of a skew-symmetric matrix are always 0"
+            ]
+          },
+          {
+            "title": "Watch Out in MCQs",
+            "tone": "error",
+            "items": [
+              "|kA| = kⁿ |A| where n is order of matrix (e.g. for 3×3 matrix, |2A| = 8|A|)",
+              "Matrix multiplication is NOT commutative: AB ≠ BA in general"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Determinant & Adjoint Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Solving Linear Systems AX = B",
+        "calloutFormula": "|A| ≠ 0  ⟹  Unique Solution: X = A⁻¹B = [adj(A) · B] / |A|",
+        "calloutNote": "Always check |A| ≠ 0 first! Also remember area of triangle = ½ |det| (always take positive absolute value).",
+        "table": {
+          "headers": ["Property", "Formula (n × n)"],
+          "rows": [
+            ["Inverse", "A⁻¹ = adj(A) / |A|"],
+            ["Determinant of Adjoint", "|adj(A)| = |A|ⁿ⁻¹"],
+            ["Determinant of Inverse", "|A⁻¹| = 1 / |A|"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c12-ch3-ex1",
+          "tag": "EXAMPLE 1 • DETERMINANT PROPERTY",
+          "marks": "2 Marks",
+          "question": "If A is a square matrix of order 3 such that |A| = 4, find |adj(A)| and |3A|.",
+          "steps": [
+            "Step 1: |adj(A)| = |A|³⁻¹ = 4² = 16",
+            "Step 2: |3A| = 3³ |A| = 27 × 4 = 108"
+          ],
+          "answer": "|adj(A)| = 16; |3A| = 108",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c12-ch3-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "5 Marks",
+          "question": "Use matrix method to solve the system of equations: 2x + 3y + 3z = 5; x - 2y + z = -4; 3x - y - 2z = 3.",
+          "hint": "Find |A| = 40, compute adj(A), then X = A⁻¹B.",
+          "steps": [
+            "Write AX = B with |A| = 2(5) - 3(-5) + 3(5) = 40 ≠ 0",
+            "Compute cofactors & adj(A)",
+            "X = (1/40) adj(A) B → x = 1, y = 2, z = -1"
+          ],
+          "answer": "x = 1, y = 2, z = -1"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c12-ch3-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If A is a 3×3 matrix and |adj A| = 64, then |A| is:",
+          "options": ["±4", "±8", "16", "64"],
+          "correctIndex": 1,
+          "explanation": "|adj A| = |A|² = 64 → |A| = ±8."
+        },
+        {
+          "id": "c12-ch3-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Find the value of k if the area of the triangle with vertices (k, 0), (4, 0), (0, 2) is 4 sq. units.",
+          "hint": "½ |k(0-2) - 0 + 1(8)| = 4 → |-2k + 8| = 8.",
+          "steps": [
+            "½ |det| = 4 → |-2k + 8| = 8",
+            "-2k + 8 = 8 → k = 0 OR -2k + 8 = -8 → k = 8"
+          ],
+          "answer": "k = 0 or k = 8"
+        }
+      ]
+    },
+    {
+      "slug": "continuity-and-differentiability",
+      "code": "CH. 05",
+      "unit": "Calculus",
+      "marks": "10 Marks",
+      "title": "Continuity & Differentiability",
+      "desc": "LHL = RHL = f(a), chain rule, implicit/parametric differentiation, and second-order derivatives.",
+      "pages": "18 Pages",
+      "points": [
+        "d/dx(sin⁻¹x) = 1/√(1 - x²); d/dx(tan⁻¹x) = 1/(1 + x²)",
+        "Logarithmic differentiation for u(x)^v(x)",
+        "Parametric: dy/dx = (dy/dt) / (dx/dt)"
+      ],
+      "quickFormulas": [
+        "Continuous at c: LHL = RHL = f(c)",
+        "d/dx(sin⁻¹x) = 1/√(1 - x²)",
+        "d/dx(tan⁻¹x) = 1/(1 + x²)",
+        "d²y/dx² = d/dt(dy/dx) ÷ (dx/dt)"
+      ],
+      "conceptSection": {
+        "heading": "1. Continuity & Logarithmic Differentiation",
+        "badge": "CONCEPT",
+        "intro": "Whenever you see a function in the form [f(x)]^g(x) (variable raised to variable power), take natural log on BOTH sides first before differentiating.",
+        "boxes": [
+          {
+            "title": "Board Exam Must-Knows",
+            "tone": "success",
+            "items": [
+              "If y = u + v where u = xˣ, differentiate u and v SEPARATELY (never take log of a sum!)",
+              "Parametric second derivative: d²y/dx² = [d/dt(dy/dx)] / (dx/dt)"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "log(u + v) ≠ log u + log v!",
+              "Do not forget to multiply by 1/(dx/dt) when finding parametric d²y/dx²"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Inverse Trig & Exponential Derivatives",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Continuity Condition at x = a",
+        "calloutFormula": "lim(x→a⁻) f(x) = lim(x→a⁺) f(x) = f(a)",
+        "calloutNote": "Standard 3-mark question: 'Find k so that f(x) is continuous at x = π/2'.",
+        "table": {
+          "headers": ["Function", "Derivative"],
+          "rows": [
+            ["aˣ", "aˣ log a"],
+            ["sin⁻¹x", "1 / √(1 - x²)"],
+            ["tan⁻¹x", "1 / (1 + x²)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c12-ch5-ex1",
+          "tag": "EXAMPLE 1 • SECOND ORDER DERIVATIVE",
+          "marks": "3 Marks",
+          "question": "If y = (tan⁻¹x)², show that (x² + 1)² y₂ + 2x(x² + 1)y₁ = 2.",
+          "steps": [
+            "Step 1: y₁ = 2 tan⁻¹x · 1/(1 + x²) → (1 + x²)y₁ = 2 tan⁻¹x",
+            "Step 2: Differentiate both sides w.r.t. x: (1 + x²)y₂ + 2x y₁ = 2/(1 + x²)",
+            "Step 3: Multiply by (1 + x²) → (1 + x²)² y₂ + 2x(1 + x²)y₁ = 2"
+          ],
+          "answer": "Proved!",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c12-ch5-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "3 Marks",
+          "question": "Differentiate x^(sin x) + (sin x)^(cos x) with respect to x.",
+          "hint": "Let u = x^(sin x) and v = (sin x)^(cos x). Find du/dx and dv/dx separately using log.",
+          "steps": [
+            "log u = sin x · log x → du/dx = x^(sin x)[(sin x)/x + cos x log x]",
+            "log v = cos x · log(sin x) → dv/dx = (sin x)^(cos x)[cos x cot x - sin x log(sin x)]",
+            "dy/dx = du/dx + dv/dx"
+          ],
+          "answer": "x^(sin x)[sin x/x + cos x log x] + (sin x)^(cos x)[cos x cot x - sin x log(sin x)]"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c12-ch5-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If y = e^(log x), then dy/dx is:",
+          "options": ["1", "1/x", "e^x", "log x"],
+          "correctIndex": 0,
+          "explanation": "e^(log x) = x (for x > 0), and d/dx(x) = 1."
+        },
+        {
+          "id": "c12-ch5-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Find k if f(x) = (k cos x)/(π - 2x) for x ≠ π/2, and f(π/2) = 3, is continuous at x = π/2.",
+          "hint": "Put x = π/2 + h as h → 0.",
+          "steps": [
+            "lim(h→0) [k cos(π/2 + h)] / (-2h) = lim(h→0) [-k sin h] / (-2h) = k/2",
+            "k/2 = f(π/2) = 3 → k = 6"
+          ],
+          "answer": "k = 6"
+        }
+      ]
+    },
+    {
+      "slug": "integrals",
+      "code": "CH. 07",
+      "unit": "Calculus",
+      "marks": "14 Marks",
+      "title": "Integrals",
+      "desc": "Substitution, partial fractions, integration by parts, and definite integral properties (King’s rule).",
+      "pages": "22 Pages",
+      "points": [
+        "∫ u v dx = u ∫ v dx - ∫ (u′ ∫ v dx) dx (ILATE rule)",
+        "∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx (most tested board property)",
+        "∫ eˣ[f(x) + f′(x)] dx = eˣ f(x) + C"
+      ],
+      "quickFormulas": [
+        "∫₀ᵃ f(x)dx = ∫₀ᵃ f(a - x)dx (King's Rule)",
+        "∫ eˣ[f(x) + f'(x)]dx = eˣf(x) + C",
+        "∫ dx/(x² + a²) = (1/a) tan⁻¹(x/a) + C",
+        "∫ dx/√(a² - x²) = sin⁻¹(x/a) + C"
+      ],
+      "conceptSection": {
+        "heading": "1. Integration Techniques & ILATE Rule",
+        "badge": "CONCEPT",
+        "intro": "Integrals carry the highest single-chapter weightage in Class 12 Boards. Spot the structure first: Substitution, Partial Fractions, By Parts (ILATE), or Special 9 Formulas.",
+        "boxes": [
+          {
+            "title": "Definite Integral Shortcuts",
+            "tone": "success",
+            "items": [
+              "King's Property: ∫ₐᵇ f(x)dx = ∫ₐᵇ f(a + b - x)dx",
+              "Even/Odd on [-a, a]: Odd function → 0 directly; Even → 2 ∫₀ᵃ f(x)dx"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Always write '+ C' in indefinite integrals (0.5 mark deduction if missed!)",
+              "Check for modulus splits in ∫ |x - a| dx"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Most-Tested Board Definite Properties",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "King's Property (Property P4)",
+        "calloutFormula": "∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx",
+        "calloutNote": "Used in ∫₀^(π/2) sinⁿx / (sinⁿx + cosⁿx) dx = π/4 (add I + I = 2I).",
+        "table": {
+          "headers": ["Standard Form", "Integral"],
+          "rows": [
+            ["∫ dx / (x² - a²)", "(1/2a) log |(x - a)/(x + a)| + C"],
+            ["∫ dx / √(x² ± a²)", "log |x + √(x² ± a²)| + C"],
+            ["∫ eˣ[f(x) + f'(x)]dx", "eˣ f(x) + C"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c12-ch7-ex1",
+          "tag": "EXAMPLE 1 • KING'S PROPERTY",
+          "marks": "3 Marks",
+          "question": "Evaluate: I = ∫₀^(π/2) [√sin x / (√sin x + √cos x)] dx",
+          "steps": [
+            "Step 1: Replace x by (π/2 - x): I = ∫₀^(π/2) [√cos x / (√cos x + √sin x)] dx",
+            "Step 2: Add both equations: 2I = ∫₀^(π/2) 1 dx = π/2",
+            "Step 3: I = π/4"
+          ],
+          "answer": "π/4",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c12-ch7-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "3 Marks",
+          "question": "Evaluate: ∫ eˣ [ (x - 3) / (x - 1)³ ] dx",
+          "hint": "Rewrite (x - 3) = (x - 1) - 2 and split into f(x) + f'(x)!",
+          "steps": [
+            "(x - 3)/(x - 1)³ = 1/(x - 1)² - 2/(x - 1)³",
+            "Notice d/dx [1/(x - 1)²] = -2/(x - 1)³",
+            "By ∫ eˣ[f(x) + f'(x)]dx = eˣ/(x - 1)² + C"
+          ],
+          "answer": "eˣ / (x - 1)² + C"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c12-ch7-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The value of ∫₋₁¹ x³ cos⁴x dx is:",
+          "options": ["2", "1", "0", "π/2"],
+          "correctIndex": 2,
+          "explanation": "f(-x) = (-x)³ cos⁴(-x) = -f(x), which is an odd function on [-1, 1], so integral is 0."
+        },
+        {
+          "id": "c12-ch7-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Evaluate: ∫ [1 / (x(xⁿ + 1))] dx",
+          "hint": "Multiply numerator and denominator by xⁿ⁻¹ and substitute t = xⁿ + 1.",
+          "steps": [
+            "∫ xⁿ⁻¹ / [xⁿ(xⁿ + 1)] dx; let xⁿ = t → n xⁿ⁻¹ dx = dt",
+            "= (1/n) ∫ [1/t - 1/(t + 1)] dt = (1/n) log |xⁿ / (xⁿ + 1)| + C"
+          ],
+          "answer": "(1/n) log |xⁿ / (xⁿ + 1)| + C"
+        }
+      ]
+    },
+    {
+      "slug": "differential-equations",
+      "code": "CH. 09",
+      "unit": "Calculus",
+      "marks": "8 Marks",
+      "title": "Differential Equations",
+      "desc": "Order & degree, variable separable, homogeneous DEs, and linear DEs with integrating factor.",
+      "pages": "14 Pages",
+      "points": [
+        "Linear DE: dy/dx + Py = Q → IF = e^(∫P dx)",
+        "Solution: y · (IF) = ∫ Q · (IF) dx + C",
+        "Homogeneous DE: substitute y = vx"
+      ],
+      "quickFormulas": [
+        "Linear DE (dy/dx + Py = Q): IF = e^(∫P dx)",
+        "Solution: y · IF = ∫ Q · IF dx + C",
+        "Linear DE (dx/dy + Px = Q): IF = e^(∫P dy)"
+      ],
+      "conceptSection": {
+        "heading": "1. Order, Degree & Three Solving Methods",
+        "badge": "CONCEPT",
+        "intro": "Order is the highest derivative present. Degree is the power of the highest order derivative, provided the DE is a polynomial in derivatives.",
+        "boxes": [
+          {
+            "title": "Method Picker",
+            "tone": "success",
+            "items": [
+              "Variable Separable: Move all y to dy and all x to dx",
+              "Homogeneous: Every term has same total degree → put y = vx",
+              "Linear DE: Write as dy/dx + Py = Q and find IF"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Degree is NOT defined if a derivative is inside sin(dy/dx), log(y'), or e^(y'')",
+              "For particular solution, ALWAYS plug initial condition (x, y) to solve for C"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Linear Differential Equation (Most Asked)",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Integrating Factor Method",
+        "calloutFormula": "dy/dx + Py = Q   ⟹   IF = e^(∫P dx),   Solution: y(IF) = ∫ Q(IF) dx + C",
+        "calloutNote": "Remember e^(log f(x)) = f(x) when simplifying the Integrating Factor.",
+        "table": {
+          "headers": ["Type", "Substitution / Formula"],
+          "rows": [
+            ["Homogeneous dy/dx = f(y/x)", "y = vx → dy/dx = v + x(dv/dx)"],
+            ["Homogeneous dx/dy = f(x/y)", "x = vy → dx/dy = v + y(dv/dy)"],
+            ["Linear dy/dx + Py = Q", "IF = e^(∫P dx)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c12-ch9-ex1",
+          "tag": "EXAMPLE 1 • LINEAR DE",
+          "marks": "3 Marks",
+          "question": "Find the general solution of: dy/dx + y/x = x²",
+          "steps": [
+            "Step 1: P = 1/x, Q = x²",
+            "Step 2: IF = e^(∫(1/x)dx) = e^(log x) = x",
+            "Step 3: y·x = ∫ x² · x dx = ∫ x³ dx = x⁴/4 + C"
+          ],
+          "answer": "xy = x⁴/4 + C",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c12-ch9-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "2 Marks",
+          "question": "Find the sum of the order and degree of the differential equation: d/dx[(dy/dx)³] = 0.",
+          "hint": "Expand using chain rule: 3(dy/dx)² (d²y/dx²) = 0.",
+          "steps": [
+            "Order = 2 (highest derivative is d²y/dx²)",
+            "Degree = 1 (power of d²y/dx² is 1)",
+            "Sum = 2 + 1 = 3"
+          ],
+          "answer": "3"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c12-ch9-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The integrating factor of the differential equation x(dy/dx) - y = 2x² is:",
+          "options": ["e^(-x)", "e^(-y)", "1/x", "x"],
+          "correctIndex": 2,
+          "explanation": "Divide by x: dy/dx + (-1/x)y = 2x. IF = e^(∫ -1/x dx) = e^(-log x) = 1/x."
+        },
+        {
+          "id": "c12-ch9-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Solve the differential equation: dy/dx = (1 + y²) / (1 + x²).",
+          "hint": "Separate variables: dy/(1 + y²) = dx/(1 + x²).",
+          "steps": ["∫ dy/(1 + y²) = ∫ dx/(1 + x²)", "tan⁻¹y = tan⁻¹x + C"],
+          "answer": "tan⁻¹y = tan⁻¹x + C"
+        }
+      ]
+    },
+    {
+      "slug": "vectors-and-3d-geometry",
+      "code": "CH. 10-11",
+      "unit": "Vectors & 3D",
+      "marks": "14 Marks",
+      "title": "Vectors & 3D Geometry",
+      "desc": "Dot & cross products, shortest distance between skew lines, and direction cosines.",
+      "pages": "18 Pages",
+      "points": [
+        "Shortest distance: d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|",
+        "l² + m² + n² = 1 for direction cosines",
+        "Area of parallelogram = |a × b|"
+      ],
+      "quickFormulas": [
+        "a·b = |a||b|cos θ | Projection of a on b = (a·b)/|b|",
+        "Area of △ = ½ |a × b|",
+        "Skew Lines SD: d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|",
+        "Parallel Lines SD: d = |(a₂ - a₁) × b| / |b|"
+      ],
+      "conceptSection": {
+        "heading": "1. Dot/Cross Products & 3D Lines",
+        "badge": "CONCEPT",
+        "intro": "Vectors & 3D Geometry together carry 14 marks! Shortest Distance between two skew lines is virtually guaranteed as a 5-mark Board question.",
+        "boxes": [
+          {
+            "title": "Direction Cosines & Ratios",
+            "tone": "success",
+            "items": [
+              "Direction Cosines (l, m, n) satisfy l² + m² + n² = 1",
+              "Line equation: r = a + λb (passes through a, parallel to b)"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Always check if b₁ and b₂ are proportional first — if b₁ || b₂, use the PARALLEL lines shortest distance formula |(a₂ - a₁) × b| / |b|, otherwise |b₁ × b₂| = 0!",
+              "Convert Cartesian line (2x - 4)/3 to standard (x - 2)/(3/2) before reading direction ratios!"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Shortest Distance & Area Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Shortest Distance Between Skew Lines",
+        "calloutFormula": "d = | (a₂ - a₁) · (b₁ × b₂) | / | b₁ × b₂ |",
+        "calloutNote": "If the numerator is 0, the two lines intersect (d = 0).",
+        "table": {
+          "headers": ["Concept", "Formula"],
+          "rows": [
+            ["Projection of a on b", "(a · b) / |b|"],
+            ["Unit vector ⊥ to a & b", "± (a × b) / |a × b|"],
+            ["Angle between 2 lines", "cos θ = |b₁ · b₂| / (|b₁| |b₂|)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c12-ch10-ex1",
+          "tag": "EXAMPLE 1 • AREA & PROJECTION",
+          "marks": "3 Marks",
+          "question": "Find the area of a parallelogram whose adjacent sides are a = î - ĵ + 3k̂ and b = 2î - 7ĵ + k̂.",
+          "steps": [
+            "Step 1: Compute a × b = 20î + 5ĵ - 5k̂",
+            "Step 2: |a × b| = √(400 + 25 + 25) = √450 = 15√2"
+          ],
+          "answer": "15√2 sq. units",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c12-ch10-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "5 Marks",
+          "question": "Find the shortest distance between the lines r = (î + 2ĵ + k̂) + λ(î - ĵ + k̂) and r = (2î - ĵ - k̂) + μ(2î + ĵ + 2k̂).",
+          "hint": "a₂ - a₁ = î - 3ĵ - 2k̂; b₁ × b₂ = -3î + 0ĵ + 3k̂.",
+          "steps": [
+            "a₂ - a₁ = î - 3ĵ - 2k̂",
+            "b₁ × b₂ = -3î + 3k̂, |b₁ × b₂| = 3√2",
+            "d = |-3 + 0 - 6| / (3√2) = 9 / (3√2) = 3√2 / 2"
+          ],
+          "answer": "3√2 / 2 units"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c12-ch10-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If a line makes angles 90°, 135°, 45° with the x, y, and z axes respectively, its direction cosines are:",
+          "options": ["(0, -1/√2, 1/√2)", "(0, 1/√2, 1/√2)", "(1, -1/√2, 1/√2)", "(0, -1/2, 1/2)"],
+          "correctIndex": 0,
+          "explanation": "cos 90° = 0, cos 135° = -1/√2, cos 45° = 1/√2."
+        },
+        {
+          "id": "c12-ch10-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "If a + b + c = 0 and |a| = 3, |b| = 5, |c| = 7, find the angle between a and b.",
+          "hint": "Write a + b = -c and take dot product with itself: |a + b|² = |c|².",
+          "steps": [
+            "|a|² + |b|² + 2(a·b) = |c|² → 9 + 25 + 2(3)(5)cos θ = 49",
+            "30 cos θ = 15 → cos θ = 1/2 → θ = 60° (π/3)"
+          ],
+          "answer": "60° (π/3)"
+        }
+      ]
+    },
+    {
+      "slug": "probability-and-bayes-theorem",
+      "code": "CH. 13",
+      "unit": "Probability",
+      "marks": "8 Marks",
+      "title": "Probability & Bayes’ Theorem",
+      "desc": "Conditional probability, multiplication theorem, independent events, and Bayes’ theorem.",
+      "pages": "12 Pages",
+      "points": [
+        "P(A|B) = P(A ∩ B) / P(B)",
+        "Bayes’ Theorem: P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eⱼ)P(A|Eⱼ)",
+        "Mean of random variable E(X) = Σ xᵢ pᵢ"
+      ],
+      "quickFormulas": [
+        "P(A|B) = P(A ∩ B) / P(B)",
+        "Independent events: P(A ∩ B) = P(A) · P(B)",
+        "Bayes: P(E₁|A) = P(E₁)P(A|E₁) / [P(E₁)P(A|E₁) + P(E₂)P(A|E₂)]"
+      ],
+      "conceptSection": {
+        "heading": "1. Conditional Probability & Bayes' Theorem",
+        "badge": "CONCEPT",
+        "intro": "Bayes' Theorem is frequently tested as a 4-mark Case Study or 5-mark Long Answer in Class 12 Boards. Always define events E₁, E₂ and A clearly at the start!",
+        "boxes": [
+          {
+            "title": "Independent vs Mutually Exclusive",
+            "tone": "success",
+            "items": [
+              "Independent: P(A ∩ B) = P(A)P(B) (and A', B' are also independent!)",
+              "P(at least one solves) = 1 - P(none solves) = 1 - P(A')P(B')"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Independent ≠ Mutually Exclusive (for non-zero probabilities, mutually exclusive events CANNOT be independent!)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Bayes' Theorem & Probability Distribution",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Bayes' Theorem Formula",
+        "calloutFormula": "P(Eᵢ | A) = [ P(Eᵢ) · P(A | Eᵢ) ] / Σ [ P(Eⱼ) · P(A | Eⱼ) ]",
+        "calloutNote": "Total Probability Theorem is just the denominator of Bayes' Theorem.",
+        "table": {
+          "headers": ["Concept", "Formula"],
+          "rows": [
+            ["Sum of probabilities", "Σ pᵢ = 1 (for a probability distribution)"],
+            ["Mean E(X)", "Σ xᵢ pᵢ"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c12-ch13-ex1",
+          "tag": "EXAMPLE 1 • INDEPENDENT EVENTS",
+          "marks": "3 Marks",
+          "question": "Probability of solving a specific problem independently by A and B are 1/2 and 1/3 respectively. If both try to solve the problem independently, find the probability that the problem is solved.",
+          "steps": [
+            "Step 1: P(A') = 1 - 1/2 = 1/2; P(B') = 1 - 1/3 = 2/3",
+            "Step 2: P(solved) = 1 - P(none solves) = 1 - (1/2)(2/3) = 1 - 1/3 = 2/3"
+          ],
+          "answer": "2/3",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c12-ch13-pyq1",
+          "yearTag": "CBSE 2024 • SET 1",
+          "marks": "5 Marks",
+          "question": "Bag I contains 3 red and 4 black balls while Bag II contains 5 red and 6 black balls. One ball is drawn at random from one of the bags and it is found to be red. Find the probability that it was drawn from Bag II.",
+          "hint": "E₁ = Bag I (1/2), E₂ = Bag II (1/2). P(R|E₁) = 3/7, P(R|E₂) = 5/11.",
+          "steps": [
+            "P(E₁) = P(E₂) = 1/2",
+            "P(R|E₁) = 3/7, P(R|E₂) = 5/11",
+            "By Bayes: P(E₂|R) = [(1/2)(5/11)] / [(1/2)(3/7) + (1/2)(5/11)] = 35 / 68"
+          ],
+          "answer": "35/68"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c12-ch13-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If P(A) = 0.4, P(B) = 0.8, and P(B|A) = 0.6, then P(A ∩ B) is:",
+          "options": ["0.24", "0.32", "0.48", "0.12"],
+          "correctIndex": 0,
+          "explanation": "P(A ∩ B) = P(A) · P(B|A) = 0.4 × 0.6 = 0.24."
+        },
+        {
+          "id": "c12-ch13-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "A die is thrown twice and the sum of the numbers appearing is observed to be 6. What is the conditional probability that the number 4 has appeared at least once?",
+          "hint": "Sum 6 outcomes = {(1,5),(2,4),(3,3),(4,2),(5,1)} → 5 outcomes.",
+          "steps": [
+            "Sample space for sum 6: 5 outcomes",
+            "Favourable (4 appears): (2,4) and (4,2) → 2 outcomes",
+            "P = 2/5"
+          ],
+          "answer": "2/5"
+        }
+      ]
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "c12-pyq-2025",
+      "code": "2025 • SET 1-3",
+      "unit": "Maths Core (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 12 Board Paper 2025",
+      "desc": "All India & Delhi sets with official CBSE Marking Scheme and case-study solutions.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "All India & Delhi Sets 1, 2, 3",
+        "Official marking scheme with step-marks for Calculus & 3D Geometry"
+      ]
+    },
+    {
+      "id": "c12-pyq-2024",
+      "code": "2024 • SET 1-3",
+      "unit": "Maths Core (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 12 Board Paper 2024",
+      "desc": "Complete 2024 Board paper with step-by-step Calculus and 3D Geometry solutions.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "Includes Integrals, Differential Equations, Skew Lines & Bayes' Theorem solutions"
+      ]
+    },
+    {
+      "id": "c12-pyq-2023",
+      "code": "2023 • SET 1-3",
+      "unit": "Maths Core (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 12 Board Paper 2023",
+      "desc": "Official board question papers with Bayes’ Theorem & Linear Programming solutions.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "Step-by-step LPP corner-point solutions & Case Studies"
+      ]
+    },
+    {
+      "id": "c12-pyq-2022",
+      "code": "2022 • TERM 2",
+      "unit": "Maths Core (041)",
+      "marks": "40 Marks",
+      "title": "CBSE Class 12 Term 2 Paper 2022",
+      "desc": "Subjective Term 2 paper on Integrals, AOI, DE, Vectors, 3D, and Probability.",
+      "pages": "With Solutions",
+      "points": [
+        "14 purely subjective high-yield Calculus & 3D questions"
+      ]
+    },
+    {
+      "id": "c12-pyq-2020",
+      "code": "2020 • SET 1-3",
+      "unit": "Maths Core (041)",
+      "marks": "80 Marks",
+      "title": "CBSE Class 12 Board Paper 2020",
+      "desc": "Classic full-length board paper for high-difficulty 6-mark practice.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "Great for 95+ board scoring drills"
+      ]
+    },
+    {
+      "id": "c12-pyq-2019",
+      "code": "2019 • SET 1-3",
+      "unit": "Maths Core (041)",
+      "marks": "100 Marks",
+      "title": "CBSE Class 12 Board Paper 2019",
+      "desc": "Archive paper with timeless integration and differential equation problems.",
+      "pages": "3 Sets + Key",
+      "points": [
+        "Timeless indefinite/definite integration problems"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "c12-mod-1",
+      "code": "SAMPLE 2025-26",
+      "unit": "Official Pattern",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "CBSE 2026 Class 12 Model Paper 1",
+      "desc": "35-mark Calculus + 14-mark Vectors/3D + 3 Case Studies following exact 2026 blueprint.",
+      "pages": "PDF + Marking Key",
+      "points": [
+        "Section A: 18 MCQs + 2 Assertion-Reason",
+        "Section B–E: Exact CBSE 2025–26 blueprint with solutions"
+      ]
+    },
+    {
+      "id": "c12-mod-2",
+      "code": "CALCULUS MOCK",
+      "unit": "High Weightage",
+      "marks": "35 Marks • 90 Mins",
+      "title": "Calculus 35-Mark Intensive Test",
+      "desc": "Targeted mock covering Continuity, AOD, Integrals, AOI, and Differential Equations.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Covers 44% of total Class 12 Board marks in one 90-min sprint"
+      ]
+    },
+    {
+      "id": "c12-mod-3",
+      "code": "PRE-BOARD",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 12 Pre-Board Mock 2",
+      "desc": "Board-level difficulty paper curated from 2018–2025 CBSE trends.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Includes step-marking annotations by Shivam Barik"
+      ]
+    }
+  ]
+}

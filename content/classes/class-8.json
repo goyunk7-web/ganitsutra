@@ -1,0 +1,762 @@
+{
+  "classId": "8",
+  "badge": "Middle School",
+  "isBoard": false,
+  "subtitle": "13 NCERT Chapters • Term 1 & 2 Papers • 8 Model Test Papers",
+  "formulaSheet": {
+    "title": "Class 8 Complete Formula Sheet",
+    "eyebrow": "QUICK REVISION • ALL CHAPTERS",
+    "summary": "Rational number laws, polygon angle sums, compound interest, trapezium/cylinder mensuration, and algebraic identities.",
+    "points": [
+      "Sum of exterior angles of any polygon = 360° | Interior sum = (n - 2) × 180°",
+      "Compound Interest: A = P(1 + R/100)ⁿ | CI = A - P",
+      "Cylinder: CSA = 2πrh | TSA = 2πr(r + h) | Volume = πr²h",
+      "(a + b)² = a² + 2ab + b² | a² - b² = (a + b)(a - b)"
+    ]
+  },
+  "notes": [
+    {
+      "slug": "rational-numbers",
+      "code": "CH. 01",
+      "unit": "Number System",
+      "marks": "8 Marks",
+      "title": "Rational Numbers",
+      "desc": "Closure, commutativity, associativity, and finding rational numbers between any two rationals.",
+      "pages": "10 Pages",
+      "points": [
+        "Rational numbers are of the form p/q where q ≠ 0",
+        "Distributive property: a(b + c) = ab + ac",
+        "0 is additive identity; 1 is multiplicative identity"
+      ],
+      "quickFormulas": [
+        "p/q where p, q ∈ ℤ and q ≠ 0",
+        "Additive inverse of a/b is -a/b",
+        "Multiplicative inverse (reciprocal) of a/b is b/a (a ≠ 0)"
+      ],
+      "conceptSection": {
+        "heading": "1. Properties of Rational Numbers",
+        "badge": "CONCEPT",
+        "intro": "A number that can be expressed in the form p/q, where p and q are integers and q ≠ 0, is a rational number. Between any two rational numbers there exist infinitely many rational numbers.",
+        "boxes": [
+          {
+            "title": "Identities & Inverses",
+            "tone": "success",
+            "items": [
+              "0 is the additive identity: a/b + 0 = a/b",
+              "1 is the multiplicative identity: a/b × 1 = a/b",
+              "Reciprocal of -5/8 is -8/5"
+            ]
+          },
+          {
+            "title": "Watch Out in MCQs",
+            "tone": "error",
+            "items": [
+              "0 has NO reciprocal (1/0 is undefined)",
+              "1 and -1 are the only rational numbers equal to their own reciprocals"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Distributive Property Simplification",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Distributivity Over Addition & Subtraction",
+        "calloutFormula": "a × (b + c) = a×b + a×c   |   a × (b - c) = a×b - a×c",
+        "calloutNote": "Used in 2-mark and 3-mark CBSE school exam questions.",
+        "table": {
+          "headers": ["Operation", "Closure", "Commutative", "Associative"],
+          "rows": [
+            ["Addition", "Yes", "Yes", "Yes"],
+            ["Subtraction", "Yes", "No", "No"],
+            ["Multiplication", "Yes", "Yes", "Yes"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c8-ch1-ex1",
+          "tag": "EXAMPLE 1 • PROPERTIES",
+          "marks": "3 Marks",
+          "question": "Find using distributivity: {7/5 × (-3/12)} + {7/5 × 5/12}",
+          "steps": [
+            "Step 1: Factor out 7/5 → (7/5) × (-3/12 + 5/12)",
+            "Step 2: (7/5) × (2/12) = (7/5) × (1/6) = 7/30"
+          ],
+          "answer": "7/30",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c8-ch1-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "2 Marks",
+          "question": "Name the property under multiplication used in: (-19/29) × (29/-19) = 1.",
+          "hint": "A number multiplied by its reciprocal equals 1.",
+          "steps": ["Here 29/-19 is the multiplicative inverse of -19/29."],
+          "answer": "Multiplicative Inverse Property"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c8-ch1-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Which rational number does NOT have a reciprocal?",
+          "options": ["1", "-1", "0", "1/2"],
+          "correctIndex": 2,
+          "explanation": "Division by zero is undefined, so 0 has no reciprocal."
+        },
+        {
+          "id": "c8-ch1-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "Verify that -(-x) = x for x = -13/17.",
+          "hint": "Substitute x = -13/17 into LHS.",
+          "steps": ["LHS = -(-(-13/17)) = -(13/17) = -13/17 = x = RHS"],
+          "answer": "Verified: LHS = RHS = -13/17"
+        }
+      ]
+    },
+    {
+      "slug": "linear-equations-one-variable",
+      "code": "CH. 02",
+      "unit": "Algebra",
+      "marks": "10 Marks",
+      "title": "Linear Equations in One Variable",
+      "desc": "Solving equations with variables on both sides and reducing equations to linear form.",
+      "pages": "12 Pages",
+      "points": [
+        "Isolate variable terms on LHS and constants on RHS",
+        "Cross-multiplication for fractional linear equations",
+        "Age, digit-reversal, and perimeter word problems"
+      ],
+      "quickFormulas": [
+        "Standard form: ax + b = 0 (a ≠ 0)",
+        "Cross-multiply: (ax+b)/(cx+d) = p/q → q(ax+b) = p(cx+d)"
+      ],
+      "conceptSection": {
+        "heading": "1. Variables on Both Sides",
+        "badge": "CONCEPT",
+        "intro": "A linear equation in one variable has highest power 1. When variables appear on both LHS and RHS, collect all variable terms on one side and constants on the other.",
+        "boxes": [
+          {
+            "title": "Solving Strategy",
+            "tone": "success",
+            "items": [
+              "Take LCM of denominators to clear fractions in one step",
+              "Expand brackets carefully with sign distribution"
+            ]
+          },
+          {
+            "title": "Common Errors",
+            "tone": "error",
+            "items": [
+              "Watch the minus sign before a fraction: -(x - 2)/3 = (-x + 2)/3",
+              "Always check denominator ≠ 0"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Reducing Equations to Linear Form",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "LCM Clearing Method",
+        "calloutFormula": "Multiply every term by LCM of all denominators",
+        "calloutNote": "Eliminates fractions immediately and avoids sign mistakes.",
+        "table": {
+          "headers": ["Equation Type", "First Step", "Example"],
+          "rows": [
+            ["Variables on both sides", "Transpose variable to LHS", "5x - 3 = 3x + 5 → 2x = 8"],
+            ["Fractional terms", "Multiply by LCM", "x/2 - 1/5 = x/3 + 1/4 (LCM = 60)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c8-ch2-ex1",
+          "tag": "EXAMPLE 1 • FRACTIONAL EQUATION",
+          "marks": "3 Marks",
+          "question": "Solve: (x - 5)/3 = (x - 3)/5",
+          "steps": [
+            "Step 1: Cross-multiply → 5(x - 5) = 3(x - 3)",
+            "Step 2: 5x - 25 = 3x - 9",
+            "Step 3: 5x - 3x = 25 - 9 → 2x = 16 → x = 8"
+          ],
+          "answer": "x = 8",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c8-ch2-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Solve: (3t - 2)/4 - (2t + 3)/3 = 2/3 - t",
+          "hint": "Multiply the entire equation by LCM(4, 3) = 12.",
+          "steps": [
+            "Multiply by 12: 3(3t - 2) - 4(2t + 3) = 8 - 12t",
+            "9t - 6 - 8t - 12 = 8 - 12t → t - 18 = 8 - 12t",
+            "13t = 26 → t = 2"
+          ],
+          "answer": "t = 2"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c8-ch2-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Solve 8x + 4 = 3(x - 1) + 7:",
+          "options": ["x = 0", "x = 1", "x = 2", "x = -1"],
+          "correctIndex": 0,
+          "explanation": "8x + 4 = 3x - 3 + 7 → 8x + 4 = 3x + 4 → 5x = 0 → x = 0."
+        },
+        {
+          "id": "c8-ch2-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "Solve: m - (m - 1)/2 = 1 - (m - 2)/3",
+          "hint": "Multiply all terms by 6.",
+          "steps": [
+            "6m - 3(m - 1) = 6 - 2(m - 2)",
+            "6m - 3m + 3 = 6 - 2m + 4",
+            "3m + 3 = 10 - 2m → 5m = 7 → m = 7/5"
+          ],
+          "answer": "m = 7/5"
+        }
+      ]
+    },
+    {
+      "slug": "understanding-quadrilaterals",
+      "code": "CH. 03",
+      "unit": "Geometry",
+      "marks": "10 Marks",
+      "title": "Understanding Quadrilaterals",
+      "desc": "Angle sum of polygons, properties of parallelograms, rhombus, rectangle, and square.",
+      "pages": "14 Pages",
+      "points": [
+        "Sum of exterior angles of any polygon is always 360°",
+        "Interior angle sum of n-gon = (n - 2) × 180°",
+        "Diagonals of a rhombus bisect each other at 90°"
+      ],
+      "quickFormulas": [
+        "Exterior angle sum = 360° (all polygons)",
+        "Each exterior angle of regular n-gon = 360° / n",
+        "Interior angle sum = (n - 2) × 180°"
+      ],
+      "conceptSection": {
+        "heading": "1. Polygons & Special Quadrilaterals",
+        "badge": "CONCEPT",
+        "intro": "Every parallelogram has opposite sides equal & parallel, opposite angles equal, adjacent angles supplementary (180°), and diagonals bisecting each other.",
+        "boxes": [
+          {
+            "title": "Diagonal Properties (Exam Favourite)",
+            "tone": "success",
+            "items": [
+              "Parallelogram: Diagonals bisect each other",
+              "Rectangle: Diagonals are equal and bisect each other",
+              "Rhombus: Diagonals bisect each other at 90°",
+              "Square: Equal + bisect at 90°"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Every square is a rhombus, but not every rhombus is a square",
+              "Kite diagonals intersect at 90°, but only one bisects the other"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Regular Polygon Angle Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Number of Sides from Exterior Angle",
+        "calloutFormula": "n = 360° / (Each Exterior Angle)",
+        "calloutNote": "If an interior angle is given, first find Exterior = 180° - Interior, then divide 360° by it.",
+        "table": {
+          "headers": ["Polygon (n)", "Interior Sum", "Each Exterior (Regular)"],
+          "rows": [
+            ["Triangle (3)", "180°", "120°"],
+            ["Quadrilateral (4)", "360°", "90°"],
+            ["Hexagon (6)", "720°", "60°"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c8-ch3-ex1",
+          "tag": "EXAMPLE 1 • REGULAR POLYGON",
+          "marks": "2 Marks",
+          "question": "How many sides does a regular polygon have if each of its interior angles is 165°?",
+          "steps": [
+            "Step 1: Each exterior angle = 180° - 165° = 15°",
+            "Step 2: Number of sides n = 360° / 15° = 24"
+          ],
+          "answer": "24 sides",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c8-ch3-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Two adjacent angles of a parallelogram are in the ratio 3 : 2. Find the measure of each of the angles of the parallelogram.",
+          "hint": "Adjacent angles of a parallelogram sum to 180°.",
+          "steps": [
+            "Let angles be 3x and 2x",
+            "3x + 2x = 180° → 5x = 180° → x = 36°",
+            "Angles = 108°, 72°, 108°, 72°"
+          ],
+          "answer": "108°, 72°, 108°, 72°"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c8-ch3-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The sum of all exterior angles of a decagon (10 sides) is:",
+          "options": ["180°", "360°", "1440°", "1800°"],
+          "correctIndex": 1,
+          "explanation": "The sum of exterior angles of ANY convex polygon is always 360°."
+        },
+        {
+          "id": "c8-ch3-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "In a rectangle RENT, its diagonals meet at O. If OR = 2x + 4 and OT = 3x + 1, find x.",
+          "hint": "Diagonals of a rectangle are equal and bisect each other, so OR = OT.",
+          "steps": ["2x + 4 = 3x + 1 → x = 3"],
+          "answer": "x = 3"
+        }
+      ]
+    },
+    {
+      "slug": "comparing-quantities",
+      "code": "CH. 07",
+      "unit": "Commercial",
+      "marks": "10 Marks",
+      "title": "Comparing Quantities",
+      "desc": "Discounts, GST calculations, and compound interest compounded annually or half-yearly.",
+      "pages": "13 Pages",
+      "points": [
+        "Discount = Marked Price - Sale Price",
+        "Compound Interest: A = P(1 + R/100)ⁿ",
+        "CI = Amount - Principal"
+      ],
+      "quickFormulas": [
+        "Discount = MP - SP | Discount % = (Discount/MP) × 100",
+        "GST Amount = (GST% / 100) × Selling Price",
+        "Compound Interest: A = P(1 + R/100)ⁿ"
+      ],
+      "conceptSection": {
+        "heading": "1. Discount, GST & Compound Interest",
+        "badge": "CONCEPT",
+        "intro": "Discount is always calculated on Marked Price (MP), whereas GST is added on the discounted Selling Price.",
+        "boxes": [
+          {
+            "title": "Key Commercial Rules",
+            "tone": "success",
+            "items": [
+              "Sale Price = MP × (100 - Discount%) / 100",
+              "Bill Amount = Price × (100 + GST%) / 100",
+              "Half-yearly compounding: Rate = R/2, Time n = 2 × years"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Formula A = P(1 + R/100)ⁿ gives AMOUNT, not CI directly — subtract P at the end!"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Compound Interest Formulas",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Compounded Annually vs Half-Yearly",
+        "calloutFormula": "Annually: A = P(1 + R/100)ⁿ   |   Half-Yearly: A = P(1 + R/200)²ⁿ",
+        "calloutNote": "For population growth or depreciation, use +R for growth and -R for depreciation.",
+        "table": {
+          "headers": ["Case", "Formula"],
+          "rows": [
+            ["Compounded Annually", "A = P(1 + R/100)ⁿ"],
+            ["Compounded Half-Yearly", "A = P(1 + R/200)²ⁿ"],
+            ["Depreciation", "V = P(1 - R/100)ⁿ"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c8-ch7-ex1",
+          "tag": "EXAMPLE 1 • COMPOUND INTEREST",
+          "marks": "3 Marks",
+          "question": "Calculate the amount and compound interest on ₹10,800 for 2 years at 10% per annum compounded annually.",
+          "steps": [
+            "Step 1: A = 10800 × (1 + 10/100)² = 10800 × (11/10) × (11/10)",
+            "Step 2: A = 108 × 121 = ₹13,068",
+            "Step 3: CI = 13,068 - 10,800 = ₹2,268"
+          ],
+          "answer": "Amount = ₹13,068; CI = ₹2,268",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c8-ch7-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Waheeda bought an air cooler for ₹3,300 including a tax of 10%. Find the price of the air cooler before GST was added.",
+          "hint": "Original Price × 1.10 = 3300.",
+          "steps": [
+            "Let original price = x",
+            "x + 10% of x = 3300 → 1.10x = 3300 → x = ₹3,000"
+          ],
+          "answer": "₹3,000"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c8-ch7-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "An item marked at ₹840 is sold for ₹714. What is the discount percentage?",
+          "options": ["10%", "15%", "18%", "20%"],
+          "correctIndex": 1,
+          "explanation": "Discount = 840 - 714 = ₹126. Discount% = (126/840) × 100 = 15%."
+        },
+        {
+          "id": "c8-ch7-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "A scooter was bought at ₹42,000. Its value depreciated at the rate of 8% per annum. Find its value after one year.",
+          "hint": "Depreciation = 8% of 42,000.",
+          "steps": [
+            "Depreciation = (8/100) × 42,000 = ₹3,360",
+            "Value after 1 year = 42,000 - 3,360 = ₹38,640"
+          ],
+          "answer": "₹38,640"
+        }
+      ]
+    },
+    {
+      "slug": "mensuration",
+      "code": "CH. 09",
+      "unit": "Mensuration",
+      "marks": "12 Marks",
+      "title": "Mensuration",
+      "desc": "Area of trapezium, general quadrilateral, and surface area/volume of cube, cuboid, cylinder.",
+      "pages": "15 Pages",
+      "points": [
+        "Area of trapezium = ½ × (a + b) × h",
+        "TSA of cylinder = 2πr(r + h); Volume = πr²h",
+        "1 m³ = 1000 Litres"
+      ],
+      "quickFormulas": [
+        "Trapezium Area = ½ × (a + b) × h",
+        "Rhombus Area = ½ × d₁ × d₂",
+        "Cuboid: TSA = 2(lb+bh+hl), V = lbh",
+        "Cylinder: CSA = 2πrh, TSA = 2πr(r+h), V = πr²h"
+      ],
+      "conceptSection": {
+        "heading": "1. 2D Polygons & 3D Surface Areas",
+        "badge": "CONCEPT",
+        "intro": "In 3D solids, Curved/Lateral Surface Area excludes top and bottom faces, whereas Total Surface Area includes all faces.",
+        "boxes": [
+          {
+            "title": "Unit Conversions (Very Important)",
+            "tone": "success",
+            "items": [
+              "1 cm³ = 1 ml | 1000 cm³ = 1 Litre",
+              "1 m³ = 1000 Litres"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "For painting a room (4 walls + ceiling), do NOT include the floor: 2(l+b)h + lb",
+              "For an open cylindrical tank, TSA = 2πrh + πr²"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Complete 3D Formula Table",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Cylinder & Cube Summary",
+        "calloutFormula": "Cylinder: CSA = 2πrh, TSA = 2πr(r + h), V = πr²h",
+        "calloutNote": "Road roller area covered in 1 revolution = CSA of cylinder = 2πrh.",
+        "table": {
+          "headers": ["Solid", "LSA / CSA", "TSA", "Volume"],
+          "rows": [
+            ["Cube (a)", "4a²", "6a²", "a³"],
+            ["Cuboid (l,b,h)", "2(l+b)h", "2(lb+bh+hl)", "lbh"],
+            ["Cylinder (r,h)", "2πrh", "2πr(r+h)", "πr²h"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c8-ch9-ex1",
+          "tag": "EXAMPLE 1 • ROAD ROLLER",
+          "marks": "3 Marks",
+          "question": "A road roller takes 750 complete revolutions to move once over to level a road. Find the area of the road if the diameter of the road roller is 84 cm and length is 1 m.",
+          "steps": [
+            "Step 1: r = 42 cm = 0.42 m; h = 1 m",
+            "Step 2: Area in 1 rev = 2πrh = 2 × (22/7) × 0.42 × 1 = 2.64 m²",
+            "Step 3: Area in 750 revs = 750 × 2.64 = 1,980 m²"
+          ],
+          "answer": "1,980 m²",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c8-ch9-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "4 Marks",
+          "question": "The area of a trapezium is 34 cm² and the length of one of the parallel sides is 10 cm and its height is 4 cm. Find the length of the other parallel side.",
+          "hint": "34 = ½ × (10 + b) × 4.",
+          "steps": [
+            "34 = ½ × (10 + b) × 4 = 2(10 + b)",
+            "17 = 10 + b → b = 7 cm"
+          ],
+          "answer": "7 cm"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c8-ch9-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Find the area of a rhombus whose diagonals are 10 cm and 8.2 cm.",
+          "options": ["41 cm²", "82 cm²", "18.2 cm²", "20.5 cm²"],
+          "correctIndex": 0,
+          "explanation": "Area = ½ × d₁ × d₂ = ½ × 10 × 8.2 = 41 cm²."
+        },
+        {
+          "id": "c8-ch9-p2",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Water is pouring into a cuboidal reservoir at the rate of 60 litres per minute. If the volume of reservoir is 108 m³, find the number of hours it will take to fill the reservoir.",
+          "hint": "1 m³ = 1000 litres → 108 m³ = 1,08,000 litres.",
+          "steps": [
+            "Volume = 108 × 1000 = 1,08,000 litres",
+            "Minutes = 1,08,000 ÷ 60 = 1,800 minutes",
+            "Hours = 1,800 ÷ 60 = 30 hours"
+          ],
+          "answer": "30 hours"
+        }
+      ]
+    },
+    {
+      "slug": "factorisation",
+      "code": "CH. 12",
+      "unit": "Algebra",
+      "marks": "10 Marks",
+      "title": "Factorisation",
+      "desc": "Common factors, regrouping, algebraic identities, and division of algebraic expressions.",
+      "pages": "12 Pages",
+      "points": [
+        "a² - b² = (a + b)(a - b)",
+        "x² + (a + b)x + ab = (x + a)(x + b)",
+        "Verify factors by multiplying back"
+      ],
+      "quickFormulas": [
+        "(a + b)² = a² + 2ab + b²",
+        "(a - b)² = a² - 2ab + b²",
+        "a² - b² = (a + b)(a - b)",
+        "x² + (a+b)x + ab = (x+a)(x+b)"
+      ],
+      "conceptSection": {
+        "heading": "1. Four Methods of Factorisation",
+        "badge": "CONCEPT",
+        "intro": "Factorisation expresses an algebraic sum as a product of irreducible factors. Always check for a common factor across ALL terms first.",
+        "boxes": [
+          {
+            "title": "Method Sequence",
+            "tone": "success",
+            "items": [
+              "1. Common factor (e.g., 7x - 42 = 7(x - 6))",
+              "2. Regrouping terms in pairs",
+              "3. Using identities like a² - b²",
+              "4. Splitting the middle term for x² + px + q"
+            ]
+          },
+          {
+            "title": "Common Division Mistakes",
+            "tone": "error",
+            "items": [
+              "(3x + 5) / 5 ≠ 3x + 1! You must divide EVERY term by 5",
+              "(a + b)² ≠ a² + b² (missing 2ab!)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Algebraic Identities for Factorisation",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Difference of Two Squares",
+        "calloutFormula": "a² - b² = (a + b)(a - b)",
+        "calloutNote": "Often combined with common factor first: e.g., 2x² - 32 = 2(x² - 16) = 2(x + 4)(x - 4).",
+        "table": {
+          "headers": ["Expression Pattern", "Factored Form", "Example"],
+          "rows": [
+            ["a² + 2ab + b²", "(a + b)²", "x² + 8x + 16 = (x + 4)²"],
+            ["a² - b²", "(a + b)(a - b)", "49p² - 36 = (7p + 6)(7p - 6)"],
+            ["x² + (a+b)x + ab", "(x + a)(x + b)", "p² + 6p + 8 = (p + 2)(p + 4)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c8-ch12-ex1",
+          "tag": "EXAMPLE 1 • DIVISION",
+          "marks": "3 Marks",
+          "question": "Divide 44(x⁴ - 5x³ - 24x²) by 11x(x - 8).",
+          "steps": [
+            "Step 1: Factor out x² → 44x²(x² - 5x - 24)",
+            "Step 2: Split middle term → x² - 8x + 3x - 24 = (x - 8)(x + 3)",
+            "Step 3: Divide 44x²(x - 8)(x + 3) by 11x(x - 8) = 4x(x + 3)"
+          ],
+          "answer": "4x(x + 3)",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c8-ch12-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Factorise completely: p⁴ - 81",
+          "hint": "Apply a² - b² twice!",
+          "steps": [
+            "(p²)² - 9² = (p² + 9)(p² - 9)",
+            "= (p² + 9)(p + 3)(p - 3)"
+          ],
+          "answer": "(p² + 9)(p + 3)(p - 3)"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c8-ch12-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Factorised form of y² - 7y + 12 is:",
+          "options": ["(y - 3)(y - 4)", "(y + 3)(y + 4)", "(y - 6)(y - 2)", "(y - 12)(y + 1)"],
+          "correctIndex": 0,
+          "explanation": "(-3) + (-4) = -7 and (-3)(-4) = +12, so (y - 3)(y - 4)."
+        },
+        {
+          "id": "c8-ch12-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "Factorise: 4p² - 9q²",
+          "hint": "Write as (2p)² - (3q)².",
+          "steps": ["(2p)² - (3q)² = (2p + 3q)(2p - 3q)"],
+          "answer": "(2p + 3q)(2p - 3q)"
+        }
+      ]
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "c8-pyq-2025-t2",
+      "code": "2025 • TERM 2",
+      "unit": "Annual Exam",
+      "marks": "80 Marks",
+      "title": "CBSE Class 8 Annual Paper 2025",
+      "desc": "Complete 80-mark paper with Mensuration, Factorisation, and Compound Interest.",
+      "pages": "Set A + Key",
+      "points": [
+        "Section A–E CBSE blueprint with 3 Case Studies",
+        "Focuses on Cylinder/Cuboid mensuration, Factorisation, and Compound Interest"
+      ]
+    },
+    {
+      "id": "c8-pyq-2024-t2",
+      "code": "2024 • TERM 2",
+      "unit": "Annual Exam",
+      "marks": "80 Marks",
+      "title": "CBSE Class 8 Annual Paper 2024",
+      "desc": "Official-pattern annual paper with full step-by-step solutions.",
+      "pages": "Set B + Key",
+      "points": [
+        "Includes Quadrilaterals angle proofs & Direct/Inverse proportion sums",
+        "Complete marking guide"
+      ]
+    },
+    {
+      "id": "c8-pyq-2023-t2",
+      "code": "2023 • TERM 2",
+      "unit": "Annual Exam",
+      "marks": "80 Marks",
+      "title": "CBSE Class 8 Annual Paper 2023",
+      "desc": "Previous year paper with case-study questions and answer key.",
+      "pages": "With Solutions",
+      "points": [
+        "Great for practising multi-step algebraic division & mensuration",
+        "Answer key included"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "c8-mod-1",
+      "code": "MODEL 01",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 8 Full Syllabus Mock 1",
+      "desc": "NCERT-aligned full-length paper covering all 13 chapters.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "38-question CBSE pattern | 80 Marks",
+        "Includes step-by-step solution sheet"
+      ]
+    },
+    {
+      "id": "c8-mod-2",
+      "code": "MODEL 02",
+      "unit": "Mensuration + Algebra",
+      "marks": "40 Marks • 90 Mins",
+      "title": "Mensuration & Factorisation Test",
+      "desc": "High-weightage unit test with 3D surface area and identity problems.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "40 Marks | 90 Minutes",
+        "Targets top-scoring Class 8 chapters"
+      ]
+    },
+    {
+      "id": "c8-mod-3",
+      "code": "MODEL 03",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 8 Full Syllabus Mock 2",
+      "desc": "Competency-focused model paper for annual exam preparation.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Assertion-Reason & Case-Study questions included",
+        "Full solutions provided"
+      ]
+    }
+  ]
+}

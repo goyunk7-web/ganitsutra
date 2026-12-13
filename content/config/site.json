@@ -1,0 +1,56 @@
+{
+  "brand": {
+    "name": "GanitSutra",
+    "subtitle": "CBSE Maths 6–12",
+    "syllabusTag": "NCERT 2025–26 SYLLABUS • FREE & OPEN ACCESS",
+    "footerTagline": "CBSE Class 6–12 Mathematics Notes, PYQs & Model Test Papers • Aligned with NCERT 2025–26"
+  },
+  "teacher": {
+    "name": "Shivam Barik",
+    "badge": "CBSE Specialist",
+    "qualification": "B.Sc. Graduate (2025) • 2 Years Maths Teaching Experience",
+    "shortBio": "B.Sc. (2025) • Sadiq Nagar, Delhi",
+    "location": "Sadiq Nagar, New Delhi – 110049",
+    "locationShort": "SADIQ NAGAR, NEW DELHI 110049",
+    "bio": "Based in Sadiq Nagar, New Delhi (110049), dedicated to building fearless problem-solvers from Class 6 to 12. Every note, PYQ breakdown, and model paper on GanitSutra comes from Shivam Sir’s personal home-tuition and board-prep curriculum.",
+    "tuitionDescription": "Home visits available in Sadiq Nagar, New Delhi (110049) & nearby South Delhi areas, plus live online 1-on-1 batches.",
+    "phoneDisplay": "+91 97174 63533",
+    "phoneDigits": "9717463533",
+    "telHref": "tel:+919717463533",
+    "whatsappNumber": "919717463533",
+    "photoPath": "/images/shivam-barik.png"
+  },
+  "_beforeLaunchNote": "Replace sampleMetrics and sampleTestimonials below with verified student stats and parent reviews before public launch.",
+  "sampleMetrics": [
+    {
+      "isSample": true,
+      "value": "180+",
+      "label": "CBSE Students Mentored (6–12)",
+      "accent": "primary"
+    },
+    {
+      "isSample": true,
+      "value": "96%",
+      "label": "Scored 90+ in Board Exams",
+      "accent": "secondary"
+    },
+    {
+      "isSample": false,
+      "value": "1-on-1",
+      "label": "Home Tuition (South Delhi) & Online",
+      "accent": "tertiary"
+    }
+  ],
+  "sampleTestimonials": [
+    {
+      "isSample": true,
+      "quote": "Shivam Sir’s weekly PYQ tests took my son from 64% in pre-boards to 94 in Class 10 Standard Maths.",
+      "author": "Mrs. Anjali Deshmukh • Parent, Class 10"
+    },
+    {
+      "isSample": true,
+      "quote": "Calculus and 3D Geometry felt effortless with his handwritten notes and step-marking checks.",
+      "author": "Rohan Verma • Class 12 CBSE (97/100)"
+    }
+  ]
+}

@@ -1,0 +1,779 @@
+{
+  "classId": "9",
+  "badge": "Secondary",
+  "isBoard": false,
+  "subtitle": "12 NCERT Chapters • Term Papers • 8 Model Test Papers",
+  "formulaSheet": {
+    "title": "Class 9 Complete Formula Sheet",
+    "eyebrow": "QUICK REVISION • ALL CHAPTERS",
+    "summary": "Real number rationalisation, cubic polynomial identities, triangle congruence, circle theorems, Heron's formula, and cone/sphere mensuration.",
+    "points": [
+      "Factor Theorem: (x - a) is a factor of p(x) iff p(a) = 0",
+      "x³ + y³ + z³ - 3xyz = (x + y + z)(x² + y² + z² - xy - yz - zx)",
+      "Heron's Formula: Area = √[s(s - a)(s - b)(s - c)], s = (a+b+c)/2",
+      "Cone: CSA = πrl, V = ⅓πr²h | Sphere: SA = 4πr², V = (4/3)πr³"
+    ]
+  },
+  "notes": [
+    {
+      "slug": "number-systems",
+      "code": "CH. 01",
+      "unit": "Number System",
+      "marks": "10 Marks",
+      "title": "Number Systems",
+      "desc": "Irrational numbers on number line, laws of exponents for real numbers, and rationalisation.",
+      "pages": "12 Pages",
+      "points": [
+        "Rationalise denominator by multiplying with conjugate surd",
+        "Every real number is either rational or irrational",
+        "√a × √b = √(ab) for positive real numbers"
+      ],
+      "quickFormulas": [
+        "(√a + √b)(√a - √b) = a - b",
+        "aᵐ · aⁿ = aᵐ⁺ⁿ | a⁻ⁿ = 1/aⁿ",
+        "a^(p/q) = (q-th root of a)^p"
+      ],
+      "conceptSection": {
+        "heading": "1. Rational vs Irrational & Rationalisation",
+        "badge": "CONCEPT",
+        "intro": "Rational numbers have terminating or non-terminating recurring decimal expansions. Irrational numbers have non-terminating non-recurring decimals (like √2, π).",
+        "boxes": [
+          {
+            "title": "Rationalisation Conjugates",
+            "tone": "success",
+            "items": [
+              "For 1 / (a + √b), multiply numerator & denominator by (a - √b)",
+              "For 1 / (√a - √b), multiply by (√a + √b)",
+              "Always simplify final denominator using (x+y)(x-y) = x² - y²"
+            ]
+          },
+          {
+            "title": "Watch Out in Exams",
+            "tone": "error",
+            "items": [
+              "22/7 is rational, while π is irrational",
+              "Sum of two irrational numbers is NOT always irrational (e.g., √2 + (-√2) = 0)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Real Number Exponent Laws",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Fractional Exponents",
+        "calloutFormula": "a^(m/n) = (ⁿ√a)ᵐ   (for a > 0)",
+        "calloutNote": "Example: 32^(2/5) = (2⁵)^(2/5) = 2² = 4.",
+        "table": {
+          "headers": ["Identity", "Formula", "Example"],
+          "rows": [
+            ["Surd Difference", "(√a + √b)(√a - √b) = a - b", "(√5 + √2)(√5 - √2) = 3"],
+            ["Square of Sum", "(√a + √b)² = a + 2√(ab) + b", "(√3 + √2)² = 5 + 2√6"],
+            ["Negative Power", "a⁻ⁿ = 1/aⁿ", "125^(-1/3) = 1/5"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c9-ch1-ex1",
+          "tag": "EXAMPLE 1 • RATIONALISATION",
+          "marks": "3 Marks",
+          "question": "If (3 + √2)/(3 - √2) = a + b√2, find the values of rational numbers a and b.",
+          "steps": [
+            "Step 1: Multiply numerator & denominator by (3 + √2)",
+            "Step 2: Numerator = (3 + √2)² = 9 + 6√2 + 2 = 11 + 6√2",
+            "Step 3: Denominator = 3² - (√2)² = 9 - 2 = 7 → (11/7) + (6/7)√2"
+          ],
+          "answer": "a = 11/7, b = 6/7",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c9-ch1-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Express 0.47̅ (7 repeating) in the form p/q, where p and q are integers and q ≠ 0.",
+          "hint": "Let x = 0.4777... Multiply by 10 then by 100 and subtract.",
+          "steps": [
+            "10x = 4.777... and 100x = 47.777...",
+            "100x - 10x = 47.777... - 4.777... → 90x = 43",
+            "x = 43/90"
+          ],
+          "answer": "43/90"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c9-ch1-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The value of (16)^(3/4) is:",
+          "options": ["2", "4", "8", "12"],
+          "correctIndex": 2,
+          "explanation": "(2⁴)^(3/4) = 2³ = 8."
+        },
+        {
+          "id": "c9-ch1-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "Rationalising factor of √7 - √5 is:",
+          "options": ["√7 - √5", "√7 + √5", "√35", "2"],
+          "correctIndex": 1,
+          "explanation": "(√7 - √5)(√7 + √5) = 7 - 5 = 2 (rational)."
+        },
+        {
+          "id": "c9-ch1-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "If x = 2 + √3, find the value of x + 1/x.",
+          "hint": "First rationalise 1/x = 1/(2 + √3) = 2 - √3.",
+          "steps": [
+            "1/x = (2 - √3) / (4 - 3) = 2 - √3",
+            "x + 1/x = (2 + √3) + (2 - √3) = 4"
+          ],
+          "answer": "4"
+        }
+      ]
+    },
+    {
+      "slug": "polynomials",
+      "code": "CH. 02",
+      "unit": "Algebra",
+      "marks": "14 Marks",
+      "title": "Polynomials",
+      "desc": "Zeroes of a polynomial, remainder & factor theorems, and cubic algebraic identities.",
+      "pages": "15 Pages",
+      "points": [
+        "Factor Theorem: (x - a) is a factor of p(x) iff p(a) = 0",
+        "x³ + y³ + z³ - 3xyz = (x + y + z)(x² + y² + z² - xy - yz - zx)",
+        "(x + y)³ = x³ + y³ + 3xy(x + y)"
+      ],
+      "quickFormulas": [
+        "(x + y)³ = x³ + y³ + 3xy(x + y)",
+        "x³ + y³ = (x + y)(x² - xy + y²)",
+        "x³ - y³ = (x - y)(x² + xy + y²)",
+        "If x+y+z = 0, then x³+y³+z³ = 3xyz"
+      ],
+      "conceptSection": {
+        "heading": "1. Factor Theorem & Zeroes",
+        "badge": "CONCEPT",
+        "intro": "A real number 'a' is a zero of polynomial p(x) if p(a) = 0. By Factor Theorem, (x - a) is a factor of p(x) if and only if p(a) = 0.",
+        "boxes": [
+          {
+            "title": "Cubic Polynomial Identities",
+            "tone": "success",
+            "items": [
+              "(x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx",
+              "If a + b + c = 0, then a³ + b³ + c³ = 3abc (huge exam shortcut!)"
+            ]
+          },
+          {
+            "title": "Not a Polynomial",
+            "tone": "error",
+            "items": [
+              "Exponents of variables MUST be whole numbers (0, 1, 2, ...)",
+              "x + 1/x and √x + 2 are NOT polynomials"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Master Algebraic Identities",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Conditional Cubic Identity",
+        "calloutFormula": "If x + y + z = 0   ⟹   x³ + y³ + z³ = 3xyz",
+        "calloutNote": "Used to evaluate (-12)³ + (7)³ + (5)³ without cubing: since -12+7+5=0, answer = 3(-12)(7)(5) = -1260.",
+        "table": {
+          "headers": ["Identity", "Expanded / Factored Form"],
+          "rows": [
+            ["(a + b)³", "a³ + b³ + 3ab(a + b)"],
+            ["(a - b)³", "a³ - b³ - 3ab(a - b)"],
+            ["a³ + b³ + c³ - 3abc", "(a + b + c)(a² + b² + c² - ab - bc - ca)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c9-ch2-ex1",
+          "tag": "EXAMPLE 1 • FACTOR THEOREM",
+          "marks": "3 Marks",
+          "question": "Find the value of k, if x - 1 is a factor of p(x) = kx² - √2 x + 1.",
+          "steps": [
+            "Step 1: Since (x - 1) is a factor, p(1) = 0",
+            "Step 2: k(1)² - √2(1) + 1 = 0 → k - √2 + 1 = 0"
+          ],
+          "answer": "k = √2 - 1",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c9-ch2-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "4 Marks",
+          "question": "Factorise cubic polynomial: x³ - 3x² - 9x - 5",
+          "hint": "Test factors of 5: p(-1) = -1 - 3 + 9 - 5 = 0, so (x + 1) is a factor.",
+          "steps": [
+            "p(-1) = 0 → (x + 1) is a factor",
+            "Divide by (x + 1) to get x² - 4x - 5",
+            "Split middle term: (x + 1)(x - 5)(x + 1) = (x + 1)²(x - 5)"
+          ],
+          "answer": "(x + 1)²(x - 5)"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c9-ch2-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The degree of the zero polynomial is:",
+          "options": ["0", "1", "Any natural number", "Not defined"],
+          "correctIndex": 3,
+          "explanation": "The degree of the zero polynomial (0) is not defined."
+        },
+        {
+          "id": "c9-ch2-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "Without actually calculating cubes, the value of 28³ + (-15)³ + (-13)³ is:",
+          "options": ["16380", "-16380", "0", "5460"],
+          "correctIndex": 0,
+          "explanation": "28 - 15 - 13 = 0, so sum of cubes = 3 × 28 × (-15) × (-13) = +16,380."
+        },
+        {
+          "id": "c9-ch2-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "Factorise: 27x³ + y³ + z³ - 9xyz",
+          "hint": "Write 27x³ as (3x)³ and use a³ + b³ + c³ - 3abc.",
+          "steps": [
+            "(3x)³ + y³ + z³ - 3(3x)(y)(z)",
+            "= (3x + y + z)(9x² + y² + z² - 3xy - yz - 3zx)"
+          ],
+          "answer": "(3x + y + z)(9x² + y² + z² - 3xy - yz - 3zx)"
+        }
+      ]
+    },
+    {
+      "slug": "triangles",
+      "code": "CH. 07",
+      "unit": "Geometry",
+      "marks": "12 Marks",
+      "title": "Triangles",
+      "desc": "SAS, ASA, AAS, SSS, and RHS congruence criteria plus angle-side inequalities.",
+      "pages": "14 Pages",
+      "points": [
+        "Angles opposite to equal sides of an isosceles triangle are equal",
+        "SAS, ASA, SSS, RHS are valid congruence rules (SSA is not)",
+        "Sum of any two sides of a triangle > third side"
+      ],
+      "quickFormulas": [
+        "Congruence rules: SAS, ASA, AAS, SSS, RHS",
+        "CPCT: Corresponding Parts of Congruent Triangles",
+        "AB = AC ⟺ ∠B = ∠C"
+      ],
+      "conceptSection": {
+        "heading": "1. Five Congruence Criteria",
+        "badge": "CONCEPT",
+        "intro": "Two triangles are congruent (≅) if they have the exact same shape and size. Order of vertices in △ABC ≅ △PQR is critical!",
+        "boxes": [
+          {
+            "title": "Valid Criteria",
+            "tone": "success",
+            "items": [
+              "SAS: Two sides and the INCLUDED angle",
+              "ASA / AAS: Two angles and a side",
+              "SSS: Three sides equal",
+              "RHS: Right angle, Hypotenuse, one Side"
+            ]
+          },
+          {
+            "title": "Invalid Criteria (Exam Trap!)",
+            "tone": "error",
+            "items": [
+              "AAA proves similarity, NOT congruence",
+              "SSA / ASS is NOT a congruence rule"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Isosceles Triangle Theorems",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Isosceles Triangle Property",
+        "calloutFormula": "In △ABC, AB = AC   ⟺   ∠B = ∠C",
+        "calloutNote": "Always draw a neat labelled diagram and state 'Given', 'To Prove', and 'Proof' for full marks.",
+        "table": {
+          "headers": ["Theorem", "Statement"],
+          "rows": [
+            ["Theorem 7.2", "Angles opposite to equal sides of an isosceles triangle are equal."],
+            ["Theorem 7.3", "Sides opposite to equal angles of a triangle are equal."]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c9-ch7-ex1",
+          "tag": "EXAMPLE 1 • CONGRUENCE PROOF",
+          "marks": "3 Marks",
+          "question": "In △ABC, AD is the perpendicular bisector of BC. Show that △ABC is an isosceles triangle in which AB = AC.",
+          "steps": [
+            "Step 1: In △ABD and △ACD: BD = CD (given bisector)",
+            "Step 2: ∠ADB = ∠ADC = 90° and AD = AD (common)",
+            "Step 3: By SAS, △ABD ≅ △ACD → By CPCT, AB = AC"
+          ],
+          "answer": "Hence proved, △ABC is isosceles with AB = AC.",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c9-ch7-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "4 Marks",
+          "question": "BE and CF are two equal altitudes of a triangle ABC. Using RHS congruence rule, prove that the triangle ABC is isosceles.",
+          "hint": "Prove △BCF ≅ △CBE using RHS (BC common, ∠BFC=∠CEB=90°, BE=CF).",
+          "steps": [
+            "In right △BCF and △CBE: BC = CB (common hypotenuse), CF = BE (given)",
+            "By RHS, △BCF ≅ △CBE",
+            "By CPCT, ∠B = ∠C → AB = AC"
+          ],
+          "answer": "Proved △ABC is isosceles."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c9-ch7-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Which of the following is NOT a criterion for congruence of triangles?",
+          "options": ["SAS", "ASA", "SSA", "SSS"],
+          "correctIndex": 2,
+          "explanation": "SSA (or ASS) is not a valid congruence criterion."
+        },
+        {
+          "id": "c9-ch7-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "ABC is a right-angled triangle in which ∠A = 90° and AB = AC. Find ∠B and ∠C.",
+          "hint": "AB = AC implies ∠B = ∠C.",
+          "steps": [
+            "Let ∠B = ∠C = x",
+            "90° + x + x = 180° → 2x = 90° → x = 45°"
+          ],
+          "answer": "∠B = 45°, ∠C = 45°"
+        }
+      ]
+    },
+    {
+      "slug": "circles",
+      "code": "CH. 09",
+      "unit": "Geometry",
+      "marks": "10 Marks",
+      "title": "Circles",
+      "desc": "Equal chords subtend equal angles, perpendicular from centre bisects chord, cyclic quadrilaterals.",
+      "pages": "13 Pages",
+      "points": [
+        "Angle subtended by an arc at centre is double the angle at remaining circle",
+        "Angles in the same segment of a circle are equal",
+        "Sum of opposite angles of a cyclic quadrilateral is 180°"
+      ],
+      "quickFormulas": [
+        "∠AOB = 2 ∠ACB (centre vs circle)",
+        "Angle in a semicircle = 90°",
+        "Cyclic quad: ∠A + ∠C = 180°"
+      ],
+      "conceptSection": {
+        "heading": "1. Core Circle Theorems",
+        "badge": "CONCEPT",
+        "intro": "Chapter 9 is the backbone of Class 9 & 10 Geometry. Most 3-mark and 4-mark problems combine the centre-angle theorem with cyclic quadrilaterals.",
+        "boxes": [
+          {
+            "title": "Must-Know Theorems",
+            "tone": "success",
+            "items": [
+              "Perpendicular from centre to a chord bisects the chord",
+              "Equal chords are equidistant from the centre",
+              "Angle in a semicircle is 90°"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "All 4 vertices MUST lie on the circle for a quadrilateral to be cyclic",
+              "Always check whether the arc is minor or major before doubling the angle"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Angle Theorems Table",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Theorem 9.7 (Centre Angle = 2 × Circle Angle)",
+        "calloutFormula": "∠POQ = 2 × ∠PRQ",
+        "calloutNote": "Also remember: Exterior angle of a cyclic quadrilateral equals its interior opposite angle.",
+        "table": {
+          "headers": ["Theorem", "Result"],
+          "rows": [
+            ["Same Segment", "Angles subtended by a chord in the same segment are equal"],
+            ["Cyclic Quadrilateral", "Sum of either pair of opposite angles = 180°"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c9-ch9-ex1",
+          "tag": "EXAMPLE 1 • CHORD DISTANCE",
+          "marks": "3 Marks",
+          "question": "A chord of length 16 cm is drawn in a circle of radius 10 cm. Find its distance from the centre.",
+          "steps": [
+            "Step 1: Perpendicular from centre bisects chord → half-chord = 8 cm",
+            "Step 2: By Pythagoras: d² + 8² = 10² → d² = 100 - 64 = 36"
+          ],
+          "answer": "6 cm",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c9-ch9-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "ABCD is a cyclic quadrilateral whose diagonals intersect at E. If ∠DBC = 70° and ∠BAC = 30°, find ∠BCD.",
+          "hint": "Angles in the same segment: ∠BDC = ∠BAC = 30°.",
+          "steps": [
+            "∠BDC = ∠BAC = 30° (angles in same segment BC)",
+            "In △BCD: ∠BCD = 180° - (70° + 30°) = 80°"
+          ],
+          "answer": "∠BCD = 80°"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c9-ch9-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If ∠AOB = 100° at the centre, then ∠ACB on the major arc is:",
+          "options": ["200°", "100°", "50°", "80°"],
+          "correctIndex": 2,
+          "explanation": "∠ACB = ½ ∠AOB = 50°."
+        },
+        {
+          "id": "c9-ch9-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "In a cyclic quadrilateral ABCD, if ∠A = 65° and ∠B = 110°, find ∠C and ∠D.",
+          "hint": "Opposite angles of cyclic quad sum to 180°.",
+          "steps": ["∠C = 180° - 65° = 115°", "∠D = 180° - 110° = 70°"],
+          "answer": "∠C = 115°, ∠D = 70°"
+        }
+      ]
+    },
+    {
+      "slug": "herons-formula",
+      "code": "CH. 10",
+      "unit": "Mensuration",
+      "marks": "6 Marks",
+      "title": "Heron’s Formula",
+      "desc": "Finding area of a triangle when all three sides are given using semi-perimeter.",
+      "pages": "8 Pages",
+      "points": [
+        "Semi-perimeter s = (a + b + c) / 2",
+        "Area = √[s(s - a)(s - b)(s - c)]",
+        "Applicable to scalene, isosceles, and equilateral triangles"
+      ],
+      "quickFormulas": [
+        "s = (a + b + c) / 2",
+        "Area = √[s(s - a)(s - b)(s - c)]",
+        "Equilateral Triangle Area = (√3 / 4) a²"
+      ],
+      "conceptSection": {
+        "heading": "1. Semi-Perimeter & Area",
+        "badge": "CONCEPT",
+        "intro": "When the height of a triangle is unknown and all three sides a, b, c are given, Heron's formula gives the exact area directly.",
+        "boxes": [
+          {
+            "title": "Calculation Shortcut",
+            "tone": "success",
+            "items": [
+              "Do NOT multiply all four numbers under √ first!",
+              "Factor each term (s, s-a, s-b, s-c) into primes and pair them up to pull out of the square root"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "s is SEMI-perimeter (divide perimeter by 2!), not full perimeter"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Heron's Formula Summary",
+        "badge": "FORMULA",
+        "calloutTitle": "Heron's Formula",
+        "calloutFormula": "Area = √[s(s - a)(s - b)(s - c)]   where   s = (a + b + c)/2",
+        "calloutNote": "For equilateral triangle of side 'a', Area = (√3 / 4)a².",
+        "table": {
+          "headers": ["Triangle Type", "Sides", "Quick Formula"],
+          "rows": [
+            ["Scalene", "a, b, c", "√[s(s-a)(s-b)(s-c)]"],
+            ["Equilateral", "a, a, a", "(√3 / 4)a²"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c9-ch10-ex1",
+          "tag": "EXAMPLE 1 • RATIO OF SIDES",
+          "marks": "3 Marks",
+          "question": "Sides of a triangle are in the ratio 12 : 17 : 25 and its perimeter is 540 cm. Find its area.",
+          "steps": [
+            "Step 1: 12x + 17x + 25x = 540 → 54x = 540 → x = 10",
+            "Step 2: Sides = 120 cm, 170 cm, 250 cm; s = 540/2 = 270 cm",
+            "Step 3: Area = √(270 × 150 × 100 × 20) = 9,000 cm²"
+          ],
+          "answer": "9,000 cm²",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c9-ch10-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "A traffic signal board, indicating 'SCHOOL AHEAD', is an equilateral triangle with side 'a'. Find the area of the signal board if its perimeter is 180 cm.",
+          "hint": "Side a = 180/3 = 60 cm. Area = (√3/4) × 60².",
+          "steps": [
+            "a = 180 / 3 = 60 cm",
+            "Area = (√3 / 4) × 60 × 60 = 900√3 cm²"
+          ],
+          "answer": "900√3 cm²"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c9-ch10-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The area of an equilateral triangle of side 4 cm is:",
+          "options": ["4√3 cm²", "8√3 cm²", "16√3 cm²", "2√3 cm²"],
+          "correctIndex": 0,
+          "explanation": "(√3/4) × 4² = 4√3 cm²."
+        },
+        {
+          "id": "c9-ch10-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "Find the area of a triangle with sides 13 cm, 14 cm, and 15 cm.",
+          "hint": "s = 21 cm.",
+          "steps": [
+            "s = (13+14+15)/2 = 21",
+            "Area = √(21 × 8 × 7 × 6) = √(7056) = 84 cm²"
+          ],
+          "answer": "84 cm²"
+        }
+      ]
+    },
+    {
+      "slug": "surface-areas-and-volumes",
+      "code": "CH. 11",
+      "unit": "Mensuration",
+      "marks": "10 Marks",
+      "title": "Surface Areas and Volumes",
+      "desc": "Right circular cone, sphere, and hemisphere surface area and volume formulas.",
+      "pages": "12 Pages",
+      "points": [
+        "CSA of cone = πrl where l = √(r² + h²); Volume = ⅓πr²h",
+        "Surface area of sphere = 4πr²; Volume = (4/3)πr³",
+        "TSA of hemisphere = 3πr²; Volume = (2/3)πr³"
+      ],
+      "quickFormulas": [
+        "Cone: l² = r² + h², CSA = πrl, TSA = πr(l+r), V = ⅓πr²h",
+        "Sphere: SA = 4πr², V = (4/3)πr³",
+        "Hemisphere: CSA = 2πr², TSA = 3πr², V = (2/3)πr³"
+      ],
+      "conceptSection": {
+        "heading": "1. Cone, Sphere & Hemisphere",
+        "badge": "CONCEPT",
+        "intro": "NCERT 2025–26 Class 9 focuses directly on Cones, Spheres, and Hemispheres. Remember the difference between vertical height (h) and slant height (l) of a cone!",
+        "boxes": [
+          {
+            "title": "Key Reminders",
+            "tone": "success",
+            "items": [
+              "Slant height l = √(r² + h²) — never confuse l and h",
+              "Hemisphere has TWO areas: Curved = 2πr², Total = 3πr²"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "When diameter is given, divide by 2 immediately to get radius r",
+              "Volume of cone is 1/3 (not 1/2) of a cylinder with same r and h"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Complete Formula Sheet",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Cone, Sphere & Hemisphere",
+        "calloutFormula": "Cone V = ⅓πr²h  |  Sphere V = (4/3)πr³  |  Hemisphere TSA = 3πr²",
+        "calloutNote": "For conical tents, canvas required = CSA of cone = πrl.",
+        "table": {
+          "headers": ["Solid", "CSA", "TSA", "Volume"],
+          "rows": [
+            ["Right Circular Cone", "πrl", "πr(l + r)", "⅓πr²h"],
+            ["Sphere", "4πr²", "4πr²", "(4/3)πr³"],
+            ["Hemisphere", "2πr²", "3πr²", "(2/3)πr³"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c9-ch11-ex1",
+          "tag": "EXAMPLE 1 • CONICAL TENT",
+          "marks": "3 Marks",
+          "question": "A conical tent is 10 m high and the radius of its base is 24 m. Find its slant height and cost of canvas at ₹70 per m².",
+          "steps": [
+            "Step 1: l = √(24² + 10²) = √(576 + 100) = √676 = 26 m",
+            "Step 2: CSA = πrl = (22/7) × 24 × 26 m²",
+            "Step 3: Cost = (22/7) × 24 × 26 × 70 = 22 × 24 × 26 × 10 = ₹1,37,280"
+          ],
+          "answer": "l = 26 m; Cost = ₹1,37,280",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c9-ch11-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Find the total surface area of a hemisphere of radius 10 cm (Use π = 3.14).",
+          "hint": "TSA of hemisphere = 3πr².",
+          "steps": ["TSA = 3 × 3.14 × 10 × 10 = 942 cm²"],
+          "answer": "942 cm²"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c9-ch11-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If the radius of a sphere is 2r, then its volume will be:",
+          "options": ["(4/3)πr³", "4πr³", "(8/3)πr³", "(32/3)πr³"],
+          "correctIndex": 3,
+          "explanation": "V = (4/3)π(2r)³ = (4/3)π(8r³) = (32/3)πr³."
+        },
+        {
+          "id": "c9-ch11-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "Find the volume of a right circular cone with radius 6 cm and height 7 cm (π = 22/7).",
+          "hint": "V = ⅓πr²h.",
+          "steps": ["V = (1/3) × (22/7) × 6 × 6 × 7 = 22 × 12 = 264 cm³"],
+          "answer": "264 cm³"
+        }
+      ]
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "c9-pyq-2025",
+      "code": "2025 • ANNUAL",
+      "unit": "CBSE Pattern",
+      "marks": "80 Marks",
+      "title": "Class 9 Annual Question Paper 2025",
+      "desc": "Full 5-section CBSE blueprint paper with 20 MCQs, 2/3/5-mark questions, and case studies.",
+      "pages": "Set 1 + Key",
+      "points": [
+        "Aligned with rationalised NCERT 2025–26 syllabus",
+        "Includes 3 Case Studies on Coordinate Geometry, Circles, and Cones"
+      ]
+    },
+    {
+      "id": "c9-pyq-2024",
+      "code": "2024 • ANNUAL",
+      "unit": "CBSE Pattern",
+      "marks": "80 Marks",
+      "title": "Class 9 Annual Question Paper 2024",
+      "desc": "Solved paper with theorem proofs for Triangles, Quadrilaterals, and Circles.",
+      "pages": "Set 2 + Key",
+      "points": [
+        "Full step-marking guide for Geometry proofs",
+        "Polynomials factorisation & Heron's formula solved"
+      ]
+    },
+    {
+      "id": "c9-pyq-2023",
+      "code": "2023 • ANNUAL",
+      "unit": "CBSE Pattern",
+      "marks": "80 Marks",
+      "title": "Class 9 Annual Question Paper 2023",
+      "desc": "Previous year paper with official marking scheme.",
+      "pages": "With Solutions",
+      "points": [
+        "Great practice for Surface Areas & Volumes and Number Systems"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "c9-mod-1",
+      "code": "MODEL 01",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 9 Full Syllabus Mock 1",
+      "desc": "38-question CBSE blueprint model test with step-by-step solutions.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Section A: 20 MCQs | Section B–E: 2, 3, 5, 4 marks",
+        "Complete solution booklet included"
+      ]
+    },
+    {
+      "id": "c9-mod-2",
+      "code": "MODEL 02",
+      "unit": "Geometry Special",
+      "marks": "40 Marks • 90 Mins",
+      "title": "Lines, Triangles & Circles Test",
+      "desc": "Proof-heavy geometry mock paper to build Class 10 board readiness.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Focuses on theorem proofs and riders",
+        "90-minute timed practice"
+      ]
+    },
+    {
+      "id": "c9-mod-3",
+      "code": "MODEL 03",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 9 Full Syllabus Mock 2",
+      "desc": "Competency and case-study focused mock paper.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Latest competency-based CBSE pattern",
+        "Step-marking tips included"
+      ]
+    }
+  ]
+}

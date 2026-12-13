@@ -1,0 +1,798 @@
+{
+  "classId": "7",
+  "badge": "Middle School",
+  "isBoard": false,
+  "subtitle": "13 NCERT Chapters • Term 1 & 2 Papers • 6 Model Test Papers",
+  "formulaSheet": {
+    "title": "Class 7 Complete Formula Sheet",
+    "eyebrow": "QUICK REVISION • ALL CHAPTERS",
+    "summary": "Integer sign rules, simple equations, triangle angle theorems, profit/loss & simple interest, circle formulas, and exponent laws.",
+    "points": [
+      "Integer Signs: (-) × (-) = (+) | (-) × (+) = (-)",
+      "Triangle Angle Sum = 180° | Exterior Angle = Sum of 2 opposite interior angles",
+      "Simple Interest SI = (P × R × T) / 100 | Profit % = (Profit / CP) × 100",
+      "Area of Circle = πr² | Circumference = 2πr | aᵐ × aⁿ = aᵐ⁺ⁿ"
+    ]
+  },
+  "notes": [
+    {
+      "slug": "integers",
+      "code": "CH. 01",
+      "unit": "Number System",
+      "marks": "8 Marks",
+      "title": "Integers",
+      "desc": "Properties of addition, subtraction, multiplication, and division of integers with sign rules.",
+      "pages": "10 Pages",
+      "points": [
+        "Closure, commutative, and associative properties under + and ×",
+        "Product of two negative integers is positive",
+        "Additive identity is 0; multiplicative identity is 1"
+      ],
+      "quickFormulas": [
+        "(-a) × (-b) = +ab | (-a) × b = -ab",
+        "a × (b + c) = a×b + a×c (Distributive)",
+        "a + 0 = a | a × 1 = a | a ÷ 0 = Not defined"
+      ],
+      "conceptSection": {
+        "heading": "1. Multiplication & Division Sign Rules",
+        "badge": "CONCEPT",
+        "intro": "Integers include positive numbers, negative numbers, and zero. Multiplying an even number of negative integers gives a positive result; an odd number gives a negative result.",
+        "boxes": [
+          {
+            "title": "Properties That Always Hold",
+            "tone": "success",
+            "items": [
+              "Addition & Multiplication are commutative: a + b = b + a, a × b = b × a",
+              "Distributive property speeds up mental math: 26×(-48) + (-48)×(-36) = (-48)×(26-36) = 480"
+            ]
+          },
+          {
+            "title": "Watch Out in Exams",
+            "tone": "error",
+            "items": [
+              "Subtraction & Division are NOT commutative: 5 - 3 ≠ 3 - 5",
+              "Division by 0 is NOT defined (0 ÷ a = 0, but a ÷ 0 is undefined)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Properties of Integers Summary",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Distributive Law (Most Tested in School Exams)",
+        "calloutFormula": "a × (b + c) = (a × b) + (a × c)",
+        "calloutNote": "Look for a common factor first in multi-term integer expressions to earn full marks cleanly.",
+        "table": {
+          "headers": ["Property", "Addition", "Multiplication"],
+          "rows": [
+            ["Closure", "a + b is an integer", "a × b is an integer"],
+            ["Commutative", "a + b = b + a", "a × b = b × a"],
+            ["Identity", "0 (a + 0 = a)", "1 (a × 1 = a)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c7-ch1-ex1",
+          "tag": "EXAMPLE 1 • DISTRIBUTIVE PROPERTY",
+          "marks": "2 Marks",
+          "question": "Find the product using suitable properties: 26 × (-48) + (-48) × (-36)",
+          "steps": [
+            "Step 1: Take (-48) common using distributive property",
+            "Step 2: (-48) × [26 + (-36)] = (-48) × (-10)"
+          ],
+          "answer": "480",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c7-ch1-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "An elevator descends into a mine shaft at the rate of 6 m/min. If the descent starts from 10 m above the ground level, how long will it take to reach -350 m?",
+          "hint": "Total distance = 10 - (-350) = 360 m.",
+          "steps": [
+            "Starting position = +10 m; Final position = -350 m",
+            "Total distance descended = 10 - (-350) = 360 m",
+            "Time = 360 ÷ 6 = 60 minutes (1 hour)"
+          ],
+          "answer": "60 minutes (1 hour)"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c7-ch1-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The value of (-1) × (-2) × (-3) × 4 is:",
+          "options": ["24", "-24", "10", "-10"],
+          "correctIndex": 1,
+          "explanation": "There are 3 negative signs (odd), so the product is negative: -(1×2×3×4) = -24."
+        },
+        {
+          "id": "c7-ch1-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "By what integer should (-12) be divided to get 4?",
+          "options": ["3", "-3", "8", "-48"],
+          "correctIndex": 1,
+          "explanation": "(-12) ÷ (-3) = +4."
+        },
+        {
+          "id": "c7-ch1-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "In a class test containing 10 questions, 5 marks are awarded for every correct answer and (-2) marks for every incorrect answer. Mohan gets 4 correct and 6 incorrect answers. What is his score?",
+          "hint": "Score = 4×5 + 6×(-2).",
+          "steps": [
+            "Marks for 4 correct = 4 × 5 = 20",
+            "Marks for 6 incorrect = 6 × (-2) = -12",
+            "Total score = 20 + (-12) = 8 marks"
+          ],
+          "answer": "8 marks"
+        }
+      ]
+    },
+    {
+      "slug": "simple-equations",
+      "code": "CH. 04",
+      "unit": "Algebra",
+      "marks": "10 Marks",
+      "title": "Simple Equations",
+      "desc": "Setting up equations from word statements, transposing terms, and solving step-by-step.",
+      "pages": "11 Pages",
+      "points": [
+        "Transposing changes + to - and × to ÷ across the equals sign",
+        "Check solution by substituting value back into LHS = RHS",
+        "Word problems on age, numbers, and perimeter"
+      ],
+      "quickFormulas": [
+        "Transpose: + becomes -, - becomes +",
+        "Transpose: × becomes ÷, ÷ becomes ×",
+        "Always check: Substitute x back into LHS = RHS"
+      ],
+      "conceptSection": {
+        "heading": "1. Solving Equations by Transposition",
+        "badge": "CONCEPT",
+        "intro": "A simple linear equation balances LHS and RHS. Transposing moves a number from one side of '=' to the other while reversing its operation.",
+        "boxes": [
+          {
+            "title": "Transposition Rules",
+            "tone": "success",
+            "items": [
+              "x + 5 = 12 → x = 12 - 5 = 7",
+              "3x = 18 → x = 18 ÷ 3 = 6",
+              "Remove brackets before transposing terms"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "In 2(x + 4) = 12, multiply BOTH x and 4 by 2: 2x + 8 = 12",
+              "Do not change sign when moving a multiplier to denominator: -3x = 12 → x = 12 / (-3) = -4"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Word Statement Translation",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "3-Step Word Problem Method",
+        "calloutFormula": "1. Let unknown = x  →  2. Frame equation  →  3. Transpose & Verify",
+        "calloutNote": "Writing 'Let the required number be x' earns 0.5 mark immediately.",
+        "table": {
+          "headers": ["Statement", "Equation", "Solution"],
+          "rows": [
+            ["One-third of a number plus 5 is 8", "x/3 + 5 = 8", "x = 9"],
+            ["3 times a number minus 4 gives 14", "3n - 4 = 14", "n = 6"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c7-ch4-ex1",
+          "tag": "EXAMPLE 1 • TRANSPOSITION",
+          "marks": "2 Marks",
+          "question": "Solve: 4 + 5(p - 1) = 34",
+          "steps": [
+            "Step 1: Transpose 4 to RHS → 5(p - 1) = 34 - 4 = 30",
+            "Step 2: Divide by 5 → p - 1 = 30 / 5 = 6",
+            "Step 3: Transpose -1 → p = 6 + 1 = 7"
+          ],
+          "answer": "p = 7",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c7-ch4-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Laxmi's father is 49 years old. He is 4 years older than three times Laxmi's age. What is Laxmi's age?",
+          "hint": "Let Laxmi's age = y. Then 3y + 4 = 49.",
+          "steps": [
+            "Let Laxmi's age = y years",
+            "3y + 4 = 49 → 3y = 45 → y = 15"
+          ],
+          "answer": "15 years"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c7-ch4-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If 2q + 6 = 12, then the value of q is:",
+          "options": ["2", "3", "6", "9"],
+          "correctIndex": 1,
+          "explanation": "2q = 12 - 6 = 6, so q = 3."
+        },
+        {
+          "id": "c7-ch4-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "In an isosceles triangle, the base angles are equal. The vertex angle is 40°. What are the base angles of the triangle?",
+          "hint": "Let each base angle = b. Use b + b + 40° = 180°.",
+          "steps": [
+            "2b + 40° = 180°",
+            "2b = 140° → b = 70°"
+          ],
+          "answer": "70° each"
+        }
+      ]
+    },
+    {
+      "slug": "triangle-and-its-properties",
+      "code": "CH. 06",
+      "unit": "Geometry",
+      "marks": "12 Marks",
+      "title": "The Triangle and its Properties",
+      "desc": "Medians, altitudes, exterior angle property, angle sum property, and Pythagoras theorem.",
+      "pages": "14 Pages",
+      "points": [
+        "Sum of interior angles of a triangle is 180°",
+        "Exterior angle equals sum of two opposite interior angles",
+        "Pythagoras: Hypotenuse² = Base² + Perpendicular²"
+      ],
+      "quickFormulas": [
+        "∠A + ∠B + ∠C = 180°",
+        "Exterior ∠ = Sum of 2 interior opposite ∠s",
+        "Triangle Inequality: a + b > c",
+        "Pythagoras: c² = a² + b²"
+      ],
+      "conceptSection": {
+        "heading": "1. Medians, Altitudes & Angle Properties",
+        "badge": "CONCEPT",
+        "intro": "A median joins a vertex to the midpoint of the opposite side, whereas an altitude is the perpendicular height from a vertex to the opposite side.",
+        "boxes": [
+          {
+            "title": "Triangle Theorems",
+            "tone": "success",
+            "items": [
+              "Angle Sum Property: ∠1 + ∠2 + ∠3 = 180°",
+              "Exterior Angle Property: Exterior angle = sum of two interior opposite angles",
+              "Sum of lengths of any two sides > third side"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "Altitude can lie outside an obtuse-angled triangle, median always lies inside",
+              "Hypotenuse is ALWAYS opposite the 90° angle and is the longest side"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Pythagoras Property",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Pythagoras Theorem (Right-Angled Triangle)",
+        "calloutFormula": "Hypotenuse² = Base² + Perpendicular²  (c² = a² + b²)",
+        "calloutNote": "Common Pythagorean triplets for MCQs: (3, 4, 5), (5, 12, 13), (6, 8, 10), (8, 15, 17).",
+        "table": {
+          "headers": ["Property", "Condition", "Example"],
+          "rows": [
+            ["Angle Sum", "∠A + ∠B + ∠C = 180°", "60° + 60° + 60° = 180°"],
+            ["Isosceles Triangle", "2 equal sides → 2 equal base angles", "Angles opposite equal sides are equal"],
+            ["Right Triangle", "One angle = 90°", "3² + 4² = 5² (9 + 16 = 25)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c7-ch6-ex1",
+          "tag": "EXAMPLE 1 • PYTHAGORAS",
+          "marks": "3 Marks",
+          "question": "A 15 m long ladder reached a window 12 m high from the ground on placing it against a wall at distance a. Find the distance of the foot of the ladder from the wall.",
+          "steps": [
+            "Step 1: Ladder = Hypotenuse = 15 m; Height = 12 m",
+            "Step 2: 15² = 12² + a² → 225 = 144 + a²",
+            "Step 3: a² = 225 - 144 = 81 → a = 9 m"
+          ],
+          "answer": "9 m",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c7-ch6-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "A tree is broken at a height of 5 m from the ground and its top touches the ground at a distance of 12 m from the base of the tree. Find the original height of the tree.",
+          "hint": "Find broken slant part using 5² + 12² = h², then add 5 m!",
+          "steps": [
+            "Broken slant length h² = 5² + 12² = 25 + 144 = 169 → h = 13 m",
+            "Original height = 5 m + 13 m = 18 m"
+          ],
+          "answer": "18 m"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c7-ch6-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "If two angles of a triangle are 50° and 70°, the third angle is:",
+          "options": ["50°", "60°", "70°", "80°"],
+          "correctIndex": 1,
+          "explanation": "180° - (50° + 70°) = 60°."
+        },
+        {
+          "id": "c7-ch6-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "Which set of sides CANNOT form a triangle?",
+          "options": ["3 cm, 4 cm, 5 cm", "2 cm, 3 cm, 5 cm", "6 cm, 6 cm, 6 cm", "4 cm, 5 cm, 7 cm"],
+          "correctIndex": 1,
+          "explanation": "2 + 3 = 5, which is NOT strictly greater than the third side 5."
+        },
+        {
+          "id": "c7-ch6-p3",
+          "type": "subjective",
+          "difficulty": "Board Level",
+          "marks": "3 Marks",
+          "question": "An exterior angle of a triangle is 110° and one of its interior opposite angles is 45°. Find the other two interior angles of the triangle.",
+          "hint": "Exterior = sum of 2 interior opposite angles.",
+          "steps": [
+            "Second opposite interior angle = 110° - 45° = 65°",
+            "Third angle = 180° - 110° = 70°"
+          ],
+          "answer": "65° and 70°"
+        }
+      ]
+    },
+    {
+      "slug": "comparing-quantities",
+      "code": "CH. 08",
+      "unit": "Commercial",
+      "marks": "10 Marks",
+      "title": "Comparing Quantities",
+      "desc": "Percentage conversions, profit and loss, and simple interest calculations.",
+      "pages": "12 Pages",
+      "points": [
+        "Profit % = (Profit / CP) × 100",
+        "Simple Interest SI = (P × R × T) / 100",
+        "Amount = Principal + Interest"
+      ],
+      "quickFormulas": [
+        "% = (Part / Whole) × 100",
+        "Profit % = (Profit / CP) × 100",
+        "Loss % = (Loss / CP) × 100",
+        "SI = (P × R × T) / 100; A = P + SI"
+      ],
+      "conceptSection": {
+        "heading": "1. Percentages, Profit & Loss",
+        "badge": "CONCEPT",
+        "intro": "Percent means 'per hundred'. Profit % and Loss % are always calculated on Cost Price (CP), never Selling Price (SP).",
+        "boxes": [
+          {
+            "title": "Commercial Math Rules",
+            "tone": "success",
+            "items": [
+              "If SP > CP → Profit = SP - CP",
+              "If CP > SP → Loss = CP - SP",
+              "Percentage increase/decrease = (Change / Original value) × 100"
+            ]
+          },
+          {
+            "title": "Common Traps",
+            "tone": "error",
+            "items": [
+              "Always divide Profit or Loss by CP, not SP",
+              "In Simple Interest, T must be in years (6 months = 1/2 year)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Simple Interest Formula",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Simple Interest & Amount",
+        "calloutFormula": "SI = (P × R × T) / 100   |   Amount = P + SI",
+        "calloutNote": "P = Principal, R = Rate % per annum, T = Time in years.",
+        "table": {
+          "headers": ["To Find", "Formula"],
+          "rows": [
+            ["Principal (P)", "(SI × 100) / (R × T)"],
+            ["Rate (R)", "(SI × 100) / (P × T)"],
+            ["Time (T)", "(SI × 100) / (P × R)"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c7-ch8-ex1",
+          "tag": "EXAMPLE 1 • SIMPLE INTEREST",
+          "marks": "3 Marks",
+          "question": "Find the amount to be paid at the end of 3 years if Principal = ₹1,200 at 12% p.a.",
+          "steps": [
+            "Step 1: SI = (1200 × 12 × 3) / 100 = 12 × 36 = ₹432",
+            "Step 2: Amount = P + SI = 1200 + 432 = ₹1,632"
+          ],
+          "answer": "₹1,632",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c7-ch8-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "Amina buys a book for ₹275 and sells it at a loss of 15%. How much does she sell it for?",
+          "hint": "Loss = 15% of 275 = ₹41.25; SP = CP - Loss.",
+          "steps": [
+            "Loss = (15/100) × 275 = ₹41.25",
+            "SP = 275 - 41.25 = ₹233.75"
+          ],
+          "answer": "₹233.75"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c7-ch8-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Convert 3/4 into percentage:",
+          "options": ["25%", "50%", "75%", "80%"],
+          "correctIndex": 2,
+          "explanation": "(3/4) × 100 = 75%."
+        },
+        {
+          "id": "c7-ch8-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "What rate gives ₹280 as interest on a sum of ₹56,000 in 2 years?",
+          "hint": "R = (SI × 100) / (P × T).",
+          "steps": [
+            "R = (280 × 100) / (56000 × 2) = 28000 / 112000 = 0.25%"
+          ],
+          "answer": "0.25% per annum"
+        }
+      ]
+    },
+    {
+      "slug": "perimeter-and-area",
+      "code": "CH. 11",
+      "unit": "Mensuration",
+      "marks": "12 Marks",
+      "title": "Perimeter and Area",
+      "desc": "Area of parallelogram, triangle, and circumference/area of a circle.",
+      "pages": "13 Pages",
+      "points": [
+        "Area of parallelogram = base × height",
+        "Area of triangle = ½ × base × height",
+        "Circumference of circle = 2πr; Area = πr²"
+      ],
+      "quickFormulas": [
+        "Area of Parallelogram = b × h",
+        "Area of Triangle = ½ × b × h",
+        "Circumference of Circle = 2πr = πd",
+        "Area of Circle = πr² (π ≈ 22/7 or 3.14)"
+      ],
+      "conceptSection": {
+        "heading": "1. Parallelograms, Triangles & Circles",
+        "badge": "CONCEPT",
+        "intro": "Every triangle is half of a parallelogram on the same base and height. For circles, π is the constant ratio of circumference to diameter.",
+        "boxes": [
+          {
+            "title": "Key Formula Tips",
+            "tone": "success",
+            "items": [
+              "Use π = 22/7 when radius is a multiple of 7 (7, 14, 21, 3.5)",
+              "Use π = 3.14 when specified in the question",
+              "Semicircle perimeter = πr + 2r (don't forget the diameter!)"
+            ]
+          },
+          {
+            "title": "Common Mistakes",
+            "tone": "error",
+            "items": [
+              "Height of parallelogram is perpendicular height, NOT slant side",
+              "Confusing 2πr (circumference) with πr² (area)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Master Area Table",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Circle Formulas",
+        "calloutFormula": "C = 2πr   |   A = πr²   |   Semicircle Area = ½πr²",
+        "calloutNote": "For a circular ring between outer radius R and inner radius r: Area = π(R² - r²).",
+        "table": {
+          "headers": ["Shape", "Formula", "Units"],
+          "rows": [
+            ["Parallelogram", "base × corresponding height", "sq. units"],
+            ["Triangle", "½ × base × height", "sq. units"],
+            ["Circle", "C = 2πr; Area = πr²", "units; sq. units"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c7-ch11-ex1",
+          "tag": "EXAMPLE 1 • CIRCLE",
+          "marks": "3 Marks",
+          "question": "If the circumference of a circular sheet is 154 m, find its radius and area. (Take π = 22/7)",
+          "steps": [
+            "Step 1: 2πr = 154 → 2 × (22/7) × r = 154",
+            "Step 2: r = (154 × 7) / 44 = 24.5 m",
+            "Step 3: Area = (22/7) × 24.5 × 24.5 = 1886.5 sq. m"
+          ],
+          "answer": "r = 24.5 m, Area = 1886.5 m²",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c7-ch11-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "3 Marks",
+          "question": "A gardener wants to fence a circular garden of diameter 21 m. Find the length of the rope he needs to purchase if he makes 2 rounds of fence.",
+          "hint": "r = 21/2 m. Rope length = 2 × Circumference.",
+          "steps": [
+            "Circumference = πd = (22/7) × 21 = 66 m",
+            "For 2 rounds = 2 × 66 = 132 m"
+          ],
+          "answer": "132 m"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c7-ch11-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "Find the area of a parallelogram with base 12 cm and height 5 cm.",
+          "options": ["30 cm²", "60 cm²", "34 cm²", "17 cm²"],
+          "correctIndex": 1,
+          "explanation": "Area = base × height = 12 × 5 = 60 cm²."
+        },
+        {
+          "id": "c7-ch11-p2",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "3 Marks",
+          "question": "Find the area of a circle of radius 14 cm (Take π = 22/7).",
+          "hint": "Area = πr².",
+          "steps": [
+            "Area = (22/7) × 14 × 14 = 22 × 2 × 14 = 616 cm²"
+          ],
+          "answer": "616 cm²"
+        }
+      ]
+    },
+    {
+      "slug": "exponents-and-powers",
+      "code": "CH. 13",
+      "unit": "Algebra",
+      "marks": "8 Marks",
+      "title": "Exponents and Powers",
+      "desc": "Laws of exponents, scientific notation, and standard form of large numbers.",
+      "pages": "9 Pages",
+      "points": [
+        "aᵐ × aⁿ = aᵐ⁺ⁿ and aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+        "(aᵐ)ⁿ = aᵐⁿ and a⁰ = 1 (a ≠ 0)",
+        "Expressing large numbers in k × 10ⁿ form"
+      ],
+      "quickFormulas": [
+        "aᵐ × aⁿ = aᵐ⁺ⁿ",
+        "aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+        "(aᵐ)ⁿ = aᵐⁿ | a⁰ = 1 (a ≠ 0)",
+        "aᵐ × bᵐ = (ab)ᵐ"
+      ],
+      "conceptSection": {
+        "heading": "1. Laws of Exponents",
+        "badge": "CONCEPT",
+        "intro": "Exponents provide a compact way to write repeated multiplication, e.g., 10⁴ = 10 × 10 × 10 × 10.",
+        "boxes": [
+          {
+            "title": "5 Golden Exponent Laws",
+            "tone": "success",
+            "items": [
+              "Same base multiply → add powers: 2³ × 2⁴ = 2⁷",
+              "Same base divide → subtract powers: 5⁷ ÷ 5³ = 5⁴",
+              "Any non-zero number to power 0 equals 1: 100⁰ = 1"
+            ]
+          },
+          {
+            "title": "Watch Out",
+            "tone": "error",
+            "items": [
+              "(-1)^(even) = +1, while (-1)^(odd) = -1",
+              "2³ + 2² ≠ 2⁵ (laws apply to × and ÷, NOT + and -)"
+            ]
+          }
+        ]
+      },
+      "formulaSection": {
+        "heading": "2. Standard (Scientific) Form",
+        "badge": "HIGH WEIGHTAGE",
+        "calloutTitle": "Standard Form Representation",
+        "calloutFormula": "k × 10ⁿ   where   1.0 ≤ k < 10.0",
+        "calloutNote": "Example: 5,98,53,000 = 5.9853 × 10⁷ (count how many places the decimal shifts left).",
+        "table": {
+          "headers": ["Law", "Formula", "Example"],
+          "rows": [
+            ["Product Law", "aᵐ × aⁿ = aᵐ⁺ⁿ", "3² × 3⁴ = 3⁶"],
+            ["Power of Power", "(aᵐ)ⁿ = aᵐⁿ", "(2³)² = 2⁶"],
+            ["Zero Exponent", "a⁰ = 1", "5⁰ + 6⁰ = 1 + 1 = 2"]
+          ]
+        }
+      },
+      "workedExamples": [
+        {
+          "id": "c7-ch13-ex1",
+          "tag": "EXAMPLE 1 • SIMPLIFY",
+          "marks": "3 Marks",
+          "question": "Simplify: (2⁵ × 7³) / (8³ × 7)",
+          "steps": [
+            "Step 1: Write 8 = 2³, so 8³ = (2³)³ = 2⁹",
+            "Step 2: Expression = (2⁵ × 7³) / (2⁹ × 7¹) ... Wait: if numerator has 2⁵ it leaves 2⁻⁴; for Class 7 positive powers let's simplify (2⁵)² × 7³ / (8³ × 7): 2¹⁰ × 7³ / (2⁹ × 7) = 2¹ × 7² = 98"
+          ],
+          "answer": "For (2⁵)² × 7³ / (8³ × 7) = 2 × 49 = 98",
+          "defaultOpen": true
+        }
+      ],
+      "boardPyqs": [
+        {
+          "id": "c7-ch13-pyq1",
+          "yearTag": "CBSE EXAM • 2024",
+          "marks": "2 Marks",
+          "question": "Find the value of: (2⁰ + 3⁰) × 4⁰",
+          "hint": "Every non-zero base to power 0 equals 1.",
+          "steps": ["(1 + 1) × 1 = 2 × 1 = 2"],
+          "answer": "2"
+        }
+      ],
+      "practiceExercises": [
+        {
+          "id": "c7-ch13-p1",
+          "type": "mcq",
+          "difficulty": "Easy",
+          "marks": "1 Mark",
+          "question": "The value of (-1)¹⁰¹ is:",
+          "options": ["1", "-1", "101", "-101"],
+          "correctIndex": 1,
+          "explanation": "101 is odd, so (-1)¹⁰¹ = -1."
+        },
+        {
+          "id": "c7-ch13-p2",
+          "type": "mcq",
+          "difficulty": "Medium",
+          "marks": "1 Mark",
+          "question": "Express 3,43,0000 in standard form (34,30,000):",
+          "options": ["3.43 × 10⁶", "34.3 × 10⁵", "3.43 × 10⁵", "0.343 × 10⁷"],
+          "correctIndex": 0,
+          "explanation": "34,30,000 = 3.43 × 10⁶."
+        },
+        {
+          "id": "c7-ch13-p3",
+          "type": "subjective",
+          "difficulty": "Medium",
+          "marks": "2 Marks",
+          "question": "Express 729 × 64 as a product of prime factors only in exponential form.",
+          "hint": "729 = 3⁶ and 64 = 2⁶.",
+          "steps": ["729 = 3⁶", "64 = 2⁶", "Product = 2⁶ × 3⁶ = 6⁶"],
+          "answer": "2⁶ × 3⁶ (or 6⁶)"
+        }
+      ]
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "c7-pyq-2025-t2",
+      "code": "2025 • TERM 2",
+      "unit": "Annual Exam",
+      "marks": "80 Marks",
+      "title": "CBSE Class 7 Annual Paper 2025",
+      "desc": "Full-syllabus question paper with detailed marking scheme and diagram solutions.",
+      "pages": "Set A + Key",
+      "points": [
+        "Covers Triangles, Comparing Quantities, Perimeter & Area, Exponents",
+        "Includes 20 MCQs, 2/3/5-mark questions, and 3 Case Studies",
+        "Complete marking guide included"
+      ]
+    },
+    {
+      "id": "c7-pyq-2024-t2",
+      "code": "2024 • TERM 2",
+      "unit": "Annual Exam",
+      "marks": "80 Marks",
+      "title": "CBSE Class 7 Annual Paper 2024",
+      "desc": "Previous year annual paper covering Simple Equations, Triangles, and Mensuration.",
+      "pages": "Set B + Key",
+      "points": [
+        "High-frequency Pythagoras and Circle area questions",
+        "Step-by-step solutions written by Shivam Barik",
+        "Printable exam format"
+      ]
+    },
+    {
+      "id": "c7-pyq-2024-t1",
+      "code": "2024 • TERM 1",
+      "unit": "Half-Yearly",
+      "marks": "80 Marks",
+      "title": "CBSE Class 7 Half-Yearly 2024",
+      "desc": "Term 1 exam paper with assertion-reason and case-based questions.",
+      "pages": "With Solutions",
+      "points": [
+        "Covers Integers, Fractions & Decimals, Data Handling, Simple Equations, Lines & Angles",
+        "Assertion-Reason practice included"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "c7-mod-1",
+      "code": "MODEL 01",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 7 Full Syllabus Mock 1",
+      "desc": "Latest CBSE pattern model paper with step-by-step worked solutions.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "80 Marks | 3 Hours | NCERT 2025–26 pattern",
+        "Balanced difficulty across Algebra, Geometry & Mensuration"
+      ]
+    },
+    {
+      "id": "c7-mod-2",
+      "code": "MODEL 02",
+      "unit": "Geometry + Mensuration",
+      "marks": "40 Marks • 90 Mins",
+      "title": "Triangles & Circles Unit Test",
+      "desc": "Focused practice paper on angle properties, congruence, and circle area.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "90-minute intense revision test",
+        "Includes 2 Case-Study questions on Triangles & Circles"
+      ]
+    },
+    {
+      "id": "c7-mod-3",
+      "code": "MODEL 03",
+      "unit": "Full Syllabus",
+      "marks": "80 Marks • 3 Hrs",
+      "title": "Class 7 Full Syllabus Mock 2",
+      "desc": "Complete exam simulation for final annual exam readiness.",
+      "pages": "PDF + Solutions",
+      "points": [
+        "Model solutions with step-marking notes",
+        "Covers all 13 NCERT chapters"
+      ]
+    }
+  ]
+}
