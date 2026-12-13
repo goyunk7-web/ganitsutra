@@ -530,7 +530,9 @@ export function ChapterReaderClient({
                 </div>
               </div>
               <p className="font-body text-body-sm text-light-on-surface-variant text-pretty">
-                Need 1-on-1 help with {chapter.title} or Class {classContent.classId} Maths prep? Book a home tuition trial in South Delhi or online.
+                {Number(classContent.classId) <= 10
+                  ? `Need 1-on-1 help with ${chapter.title} or Class ${classContent.classId} Maths prep? Book a home tuition trial in South Delhi or online.`
+                  : 'Looking for 1-on-1 CBSE Maths home tuition (Classes 6–10) in South Delhi or online? Book a trial class with Shivam Sir.'}
               </p>
               <div className="flex flex-col gap-gutter-xs">
                 <Link

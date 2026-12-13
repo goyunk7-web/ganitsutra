@@ -12,8 +12,8 @@
     "shortBio": "B.Sc. (2025) • Sadiq Nagar, Delhi",
     "location": "Sadiq Nagar, New Delhi – 110049",
     "locationShort": "SADIQ NAGAR, NEW DELHI 110049",
-    "bio": "Based in Sadiq Nagar, New Delhi (110049), dedicated to building fearless problem-solvers from Class 6 to 12. Every note, PYQ breakdown, and model paper on GanitSutra comes from Shivam Sir’s personal home-tuition and board-prep curriculum.",
-    "tuitionDescription": "Home visits available in Sadiq Nagar, New Delhi (110049) & nearby South Delhi areas, plus live online 1-on-1 batches.",
+    "bio": "Based in Sadiq Nagar, New Delhi (110049), teaching CBSE Class 6 to 10 Mathematics in 1-on-1 home tuitions and online batches—while providing free Class 6 to 12 notes, PYQs, and model papers on GanitSutra.",
+    "tuitionDescription": "Home visits available for Classes 6–10 in Sadiq Nagar, New Delhi (110049) & nearby South Delhi areas, plus live online 1-on-1 batches.",
     "phoneDisplay": "+91 97174 63533",
     "phoneDigits": "9717463533",
     "telHref": "tel:+919717463533",
@@ -25,7 +25,7 @@
     {
       "isSample": false,
       "value": "5+",
-      "label": "CBSE Students Taught (6–12)",
+      "label": "CBSE Students Taught (6–10)",
       "accent": "primary"
     },
     {
